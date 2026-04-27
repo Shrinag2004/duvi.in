@@ -1,0 +1,85 @@
+"use client";
+
+import Image from "next/image";
+import Link from "next/link";
+import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
+import { SectionHeader } from "@/components/shared/SectionHeader";
+
+export function AboutSection() {
+  return (
+    <section id="about" className="py-16 md:py-24 bg-background" aria-label="About SDV Ventures">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+          {/* Left — image */}
+          <motion.div
+            initial={{ opacity: 0, x: -24 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+            className="relative h-[460px] rounded-2xl overflow-hidden shadow-xl bg-primary/10 order-2 lg:order-1"
+          >
+            <Image
+              src="/images/hero/about.jpg"
+              alt="SDV Ventures — corporate gifting experts"
+              fill
+              className="object-cover"
+            />
+            {/* Accent tag */}
+            <div className="absolute top-6 left-6 bg-accent text-white text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full">
+              Since 2016
+            </div>
+          </motion.div>
+
+          {/* Right — content */}
+          <motion.div
+            initial={{ opacity: 0, x: 24 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+            className="order-1 lg:order-2"
+          >
+            <SectionHeader
+              label="About Us"
+              title="Gifting Excellence, Built Over 8+ Years"
+              centered={false}
+            />
+
+            <div className="mt-6 space-y-4 text-text-muted text-base leading-relaxed">
+              <p>
+                SDV Ventures was founded with one belief: that a well-chosen gift, delivered at the right moment, has the power to transform a professional relationship.
+              </p>
+              <p>
+                Over 8 years, we have partnered with 200+ organisations — from fast-growing startups to Fortune 500 enterprises — to design and deliver gifting experiences that reflect their brand values and make recipients feel genuinely valued.
+              </p>
+              <p>
+                Our team of gifting consultants, designers, and logistics specialists work together to ensure every order — whether it&apos;s 25 kits or 25,000 — meets the same standard of precision and care.
+              </p>
+            </div>
+
+            <div className="mt-8 grid grid-cols-3 gap-6">
+              {[
+                { value: "200+", label: "Brands Served" },
+                { value: "8+", label: "Years Experience" },
+                { value: "500K+", label: "Gifts Delivered" },
+              ].map((stat) => (
+                <div key={stat.label} className="text-center">
+                  <p className="font-heading font-bold text-2xl text-primary">{stat.value}</p>
+                  <p className="text-text-muted text-xs mt-1">{stat.label}</p>
+                </div>
+              ))}
+            </div>
+
+            <Link
+              href="/about-us"
+              className="mt-8 inline-flex items-center gap-2 px-7 py-3.5 bg-primary text-white font-semibold rounded-xl hover:bg-primary/90 transition-colors text-sm"
+              aria-label="Learn more about SDV Ventures"
+            >
+              Learn More About Us <ArrowRight size={16} />
+            </Link>
+          </motion.div>
+        </div>
+      </div>
+    </section>
+  );
+}

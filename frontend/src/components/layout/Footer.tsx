@@ -1,0 +1,270 @@
+"use client";
+
+import { useState } from "react";
+import Link from "next/link";
+import { Phone, Mail, MapPin } from "lucide-react";
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { z } from "zod";
+import emailjs from "@emailjs/browser";
+import { solutions } from "@/data/solutions";
+
+// ── Contact details ────────────────────────────────────────────────────────
+const CONTACT = {
+  address: "SDV Ventures, 4th Floor, Business Tower, Bandra Kurla Complex, Mumbai — 400 051",
+  phone: { label: "+91 98765 43210", href: "tel:+919876543210" },
+  email: { label: "hello@sdvventures.com", href: "mailto:hello@sdvventures.com" },
+};
+
+const SOCIAL_LINKS = [
+  {
+    label: "LinkedIn",
+    href: "https://linkedin.com",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4" aria-hidden="true">
+        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+        <rect x="2" y="9" width="4" height="12" />
+        <circle cx="4" cy="4" r="2" />
+      </svg>
+    ),
+  },
+  {
+    label: "Instagram",
+    href: "https://instagram.com",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+      </svg>
+    ),
+  },
+  {
+    label: "Facebook",
+    href: "https://facebook.com",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4" aria-hidden="true">
+        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+      </svg>
+    ),
+  },
+  {
+    label: "Twitter / X",
+    href: "https://twitter.com",
+    icon: (
+      <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4" aria-hidden="true">
+        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+      </svg>
+    ),
+  },
+];
+
+// ── Quick Quote Form schema ────────────────────────────────────────────────
+const quoteSchema = z.object({
+  name: z.string().min(2, "Name is required"),
+  email: z.string().email("Enter a valid email"),
+  category: z.string().min(1, "Please select a category"),
+});
+
+type QuoteFormValues = z.infer<typeof quoteSchema>;
+
+// ── Sub-component: Quick Quote Form ───────────────────────────────────────
+function QuickQuoteForm() {
+  const [submitted, setSubmitted] = useState(false);
+
+  const {
+    register,
+    handleSubmit,
+    reset,
+    formState: { errors },
+  } = useForm<QuoteFormValues>({ resolver: zodResolver(quoteSchema) });
+
+  const onSubmit = async (data: QuoteFormValues) => {
+    try {
+      await emailjs.send(
+        process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!,
+        process.env.NEXT_PUBLIC_EMAILJS_QUICK_TEMPLATE_ID!,
+        {
+          from_name: data.name,
+          reply_to: data.email,
+          category: data.category,
+        },
+        process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!
+      );
+      setSubmitted(true);
+      reset();
+    } catch {
+      // silent fail — user can use the full contact form
+    }
+  };
+
+  return (
+    <div>
+      <h3 className="font-heading font-semibold text-white text-base mb-4">Quick Quote</h3>
+      {submitted ? (
+        <p className="text-sm text-accent font-medium">Thanks! We&apos;ll be in touch shortly.</p>
+      ) : (
+        <div className="space-y-3" onSubmit={() => {}}>
+          {/* Name */}
+          <div>
+            <input
+              {...register("name")}
+              placeholder="Your Name"
+              aria-label="Your name"
+              className="w-full px-3 py-2 rounded-lg bg-white/10 border border-white/20 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-accent transition-colors"
+            />
+            {errors.name && (
+              <p className="mt-1 text-xs text-accent/90">{errors.name.message}</p>
+            )}
+          </div>
+
+          {/* Email */}
+          <div>
+            <input
+              {...register("email")}
+              type="email"
+              placeholder="Work Email"
+              aria-label="Work email"
+              className="w-full px-3 py-2 rounded-lg bg-white/10 border border-white/20 text-sm text-white placeholder:text-white/40 focus:outline-none focus:border-accent transition-colors"
+            />
+            {errors.email && (
+              <p className="mt-1 text-xs text-accent/90">{errors.email.message}</p>
+            )}
+          </div>
+
+          {/* Category */}
+          <div>
+            <select
+              {...register("category")}
+              aria-label="Product category"
+              defaultValue=""
+              className="w-full px-3 py-2 rounded-lg bg-white/10 border border-white/20 text-sm text-white focus:outline-none focus:border-accent transition-colors appearance-none"
+            >
+              <option value="" disabled className="bg-primary text-white/50">
+                Product Category
+              </option>
+              {solutions.map((s) => (
+                <option key={s.id} value={s.slug} className="bg-primary text-white">
+                  {s.title}
+                </option>
+              ))}
+            </select>
+            {errors.category && (
+              <p className="mt-1 text-xs text-accent/90">{errors.category.message}</p>
+            )}
+          </div>
+
+          <button
+            type="button"
+            onClick={handleSubmit(onSubmit)}
+            aria-label="Submit quick quote request"
+            className="w-full py-2.5 bg-accent text-white text-sm font-semibold rounded-lg hover:bg-accent/90 transition-colors"
+          >
+            Get a Quote
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
+
+// ── Main Footer ────────────────────────────────────────────────────────────
+export function Footer() {
+  return (
+    <footer className="bg-primary text-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-8">
+
+          {/* Col 1 — Brand */}
+          <div>
+            <Link href="/" aria-label="SDV Ventures home">
+              <span className="font-heading font-bold text-2xl text-white leading-none">
+                SDV<span className="text-accent">.</span>
+              </span>
+              <span className="font-sans text-white/60 text-sm ml-1">Ventures</span>
+            </Link>
+            <p className="mt-4 text-white/70 text-sm leading-relaxed">
+              India&apos;s trusted partner for premium corporate gifting, new joiner kits, luxury CXO gifts, and event merchandise. Serving 200+ brands.
+            </p>
+            <div className="flex items-center gap-3 mt-6">
+              {SOCIAL_LINKS.map(({ label, href, icon }) => (
+                <a
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={label}
+                  className="p-2 rounded-lg bg-white/10 hover:bg-accent/80 transition-colors text-white"
+                >
+                  {icon}
+                </a>
+              ))}
+            </div>
+          </div>
+
+          {/* Col 2 — Useful Links (solutions) */}
+          <div>
+            <h3 className="font-heading font-semibold text-white text-base mb-4">Our Solutions</h3>
+            <ul className="space-y-2.5">
+              {solutions.map((s) => (
+                <li key={s.id}>
+                  <Link
+                    href={`/solutions/${s.slug}`}
+                    className="text-sm text-white/70 hover:text-accent transition-colors"
+                  >
+                    {s.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Col 3 — Get In Touch */}
+          <div>
+            <h3 className="font-heading font-semibold text-white text-base mb-4">Get In Touch</h3>
+            <ul className="space-y-4">
+              <li className="flex items-start gap-3">
+                <MapPin size={15} className="text-accent mt-0.5 shrink-0" aria-hidden="true" />
+                <span className="text-sm text-white/70 leading-relaxed">{CONTACT.address}</span>
+              </li>
+              <li className="flex items-center gap-3">
+                <Phone size={15} className="text-accent shrink-0" aria-hidden="true" />
+                <a
+                  href={CONTACT.phone.href}
+                  aria-label={`Call us at ${CONTACT.phone.label}`}
+                  className="text-sm text-white/70 hover:text-accent transition-colors"
+                >
+                  {CONTACT.phone.label}
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <Mail size={15} className="text-accent shrink-0" aria-hidden="true" />
+                <a
+                  href={CONTACT.email.href}
+                  aria-label={`Email us at ${CONTACT.email.label}`}
+                  className="text-sm text-white/70 hover:text-accent transition-colors"
+                >
+                  {CONTACT.email.label}
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          {/* Col 4 — Quick Quote Form */}
+          <QuickQuoteForm />
+        </div>
+      </div>
+
+      {/* Bottom bar */}
+      <div className="border-t border-white/10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-white/50">
+          <span>&copy; {new Date().getFullYear()} SDV Ventures. All rights reserved.</span>
+          <div className="flex items-center gap-4">
+            <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
+            <Link href="/terms" className="hover:text-white transition-colors">Terms of Use</Link>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}

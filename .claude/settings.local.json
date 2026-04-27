@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npx shadcn-ui@latest init --yes)",
+      "Bash(npx shadcn@latest init --defaults)",
+      "Bash(__NEW_LINE_8067bc30acd91705__ BASE=\"/c/Users/Vaibhav/OneDrive/Desktop/sdv-corporate/frontend/src/app/solutions\")",
+      "Bash(mkdir -p \"$BASE/new-joiner-kits\" \"$BASE/curated-gift-boxes\" \"$BASE/customised-tshirts\" \"$BASE/swag-packs\" \"$BASE/luxury-cxo-gifting\" \"$BASE/sustainable-eco-friendly\" \"$BASE/events-conference-gifts\" \"$BASE/special-custom-projects\")",
+      "Bash(npm run:*)",
+      "Bash(claude mcp:*)",
+      "Bash(npx tsc:*)",
+      "Bash(python3 -c ':*)",
+      "Bash(python -c ':*)",
+      "Bash(python:*)",
+      "Bash(taskkill:*)",
+      "Bash(cmd:*)",
+      "Bash(powershell:*)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ]
+  }
+}

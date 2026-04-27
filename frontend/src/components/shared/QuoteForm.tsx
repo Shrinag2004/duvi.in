@@ -1,0 +1,224 @@
+"use client";
+
+import { useForm } from "react-hook-form";
+import { zodResolver } from "@hookform/resolvers/zod";
+import { z } from "zod";
+import { useState } from "react";
+import emailjs from "@emailjs/browser";
+import { Send, CheckCircle, AlertCircle } from "lucide-react";
+import { cn } from "@/lib/utils";
+
+const schema = z.object({
+  name: z.string().min(2, "Name must be at least 2 characters"),
+  company: z.string().min(2, "Company name is required"),
+  email: z.string().email("Please enter a valid email"),
+  phone: z.string().min(10, "Please enter a valid phone number"),
+  category: z.string().min(1, "Please select a category"),
+  message: z.string().min(10, "Message must be at least 10 characters"),
+});
+
+type FormData = z.infer<typeof schema>;
+
+const categories = [
+  "New Joiner Kits",
+  "Curated Gift Boxes",
+  "Customised T-Shirts",
+  "Swag Packs",
+  "Luxury CXO Gifting",
+  "Sustainable & Eco-Friendly",
+  "Events & Conference Gifts",
+  "Special Custom Projects",
+  "Other",
+];
+
+interface QuoteFormProps {
+  dark?: boolean;
+}
+
+export function QuoteForm({ dark = false }: QuoteFormProps) {
+  const [submitted, setSubmitted] = useState(false);
+  const [sendError, setSendError] = useState<string | null>(null);
+
+  const {
+    register,
+    handleSubmit,
+    reset,
+    formState: { errors, isSubmitting },
+  } = useForm<FormData>({ resolver: zodResolver(schema) });
+
+  const onSubmit = async (data: FormData) => {
+    try {
+      setSendError(null);
+      await emailjs.send(
+        process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!,
+        process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID!,
+        {
+          from_name: data.name,
+          company: data.company,
+          reply_to: data.email,
+          phone: data.phone,
+          category: data.category,
+          message: data.message,
+        },
+        process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!
+      );
+      setSubmitted(true);
+      reset();
+    } catch {
+      setSendError(
+        "Something went wrong sending your request. Please email us directly at hello@sdvventures.com"
+      );
+    }
+  };
+
+  const inputCls = cn(
+    "w-full px-4 py-3 rounded-xl border text-sm focus:outline-none focus:ring-2 transition-colors",
+    dark
+      ? "bg-white/10 border-white/20 text-white placeholder:text-white/40 focus:ring-accent focus:border-accent"
+      : "bg-background border-border text-text-primary placeholder:text-text-muted focus:ring-accent/30 focus:border-accent"
+  );
+
+  const labelCls = cn(
+    "block text-xs font-semibold uppercase tracking-wide mb-1.5",
+    dark ? "text-white/70" : "text-text-muted"
+  );
+
+  const errorCls = "text-red-400 text-xs mt-1";
+
+  if (submitted) {
+    return (
+      <div className="flex flex-col items-center justify-center py-12 text-center">
+        <CheckCircle size={48} className="text-accent mb-4" />
+        <h3
+          className={cn(
+            "font-heading font-bold text-xl mb-2",
+            dark ? "text-white" : "text-text-primary"
+          )}
+        >
+          Request Received!
+        </h3>
+        <p className={cn("text-sm", dark ? "text-white/70" : "text-text-muted")}>
+          We&apos;ll get back to you within 24 hours with a tailored proposal.
+        </p>
+        <button
+          onClick={() => setSubmitted(false)}
+          className="mt-6 text-sm text-accent underline underline-offset-4 hover:no-underline"
+        >
+          Submit another request
+        </button>
+      </div>
+    );
+  }
+
+  return (
+    <div className="space-y-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label htmlFor="qf-name" className={labelCls}>
+            Full Name
+          </label>
+          <input
+            id="qf-name"
+            placeholder="Your name"
+            {...register("name")}
+            className={inputCls}
+          />
+          {errors.name && <p className={errorCls}>{errors.name.message}</p>}
+        </div>
+        <div>
+          <label htmlFor="qf-company" className={labelCls}>
+            Company
+          </label>
+          <input
+            id="qf-company"
+            placeholder="Company name"
+            {...register("company")}
+            className={inputCls}
+          />
+          {errors.company && <p className={errorCls}>{errors.company.message}</p>}
+        </div>
+      </div>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label htmlFor="qf-email" className={labelCls}>
+            Email
+          </label>
+          <input
+            id="qf-email"
+            type="email"
+            placeholder="you@company.com"
+            {...register("email")}
+            className={inputCls}
+          />
+          {errors.email && <p className={errorCls}>{errors.email.message}</p>}
+        </div>
+        <div>
+          <label htmlFor="qf-phone" className={labelCls}>
+            Phone
+          </label>
+          <input
+            id="qf-phone"
+            type="tel"
+            placeholder="+91 98765 43210"
+            {...register("phone")}
+            className={inputCls}
+          />
+          {errors.phone && <p className={errorCls}>{errors.phone.message}</p>}
+        </div>
+      </div>
+
+      <div>
+        <label htmlFor="qf-category" className={labelCls}>
+          Product Category
+        </label>
+        <select id="qf-category" {...register("category")} className={inputCls}>
+          <option value="">Select a category</option>
+          {categories.map((c) => (
+            <option key={c} value={c}>
+              {c}
+            </option>
+          ))}
+        </select>
+        {errors.category && <p className={errorCls}>{errors.category.message}</p>}
+      </div>
+
+      <div>
+        <label htmlFor="qf-message" className={labelCls}>
+          Message
+        </label>
+        <textarea
+          id="qf-message"
+          rows={4}
+          placeholder="Tell us about your requirements — quantity, timeline, budget..."
+          {...register("message")}
+          className={cn(inputCls, "resize-none")}
+        />
+        {errors.message && <p className={errorCls}>{errors.message.message}</p>}
+      </div>
+
+      {sendError && (
+        <div className="flex items-start gap-2 p-3 rounded-xl bg-red-500/10 border border-red-500/20">
+          <AlertCircle size={16} className="text-red-400 mt-0.5 shrink-0" aria-hidden="true" />
+          <p className="text-red-400 text-xs leading-relaxed">{sendError}</p>
+        </div>
+      )}
+
+      <button
+        type="button"
+        onClick={handleSubmit(onSubmit)}
+        disabled={isSubmitting}
+        aria-label="Submit quote request"
+        className="w-full flex items-center justify-center gap-2 px-6 py-3.5 bg-accent text-white font-bold rounded-xl hover:bg-accent/90 transition-colors disabled:opacity-60 text-sm"
+      >
+        {isSubmitting ? (
+          "Sending…"
+        ) : (
+          <>
+            <Send size={16} aria-hidden="true" /> Request a Quote
+          </>
+        )}
+      </button>
+    </div>
+  );
+}
