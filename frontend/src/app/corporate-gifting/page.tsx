@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/shared/PageHero";
 import { CategoryTile } from "@/components/shared/CategoryTile";
 import { CTASection } from "@/components/home/CTASection";
+import { BrandsSection } from "@/components/brands/BrandsSection";
 
 export const metadata: Metadata = {
   title: "Corporate Gifting Solutions — SDV Ventures",
@@ -71,6 +72,8 @@ export default function CorporateGiftingPage() {
           </div>
         </div>
       </section>
+
+      <BrandsSection section="corporate-gifting" />
 
       <CTASection />
     </>

@@ -1,0 +1,30 @@
+HERO SECTION — IMAGES NEEDED
+==============================
+Folder: /public/images/hero/
+Used in: HeroSlider (carousel), AboutSection, WhyUs page section
+
+HERO SLIDER (4 slides — full-width banner)
+  Recommended size : 1920 × 1080 px  |  Format: JPG  |  Max: 300 KB
+  -----------------------------------------------------------------------
+  new-joiner-kits.jpg         → Slide 1: New Joiner Kits hero image
+  luxury-gifting.jpg          → Slide 2: Luxury CXO Gifting hero image
+  events.jpg                  → Slide 3: Events & Conference Gifts hero image
+  swag-packs.jpg              → Slide 4: Branded Swag Packs hero image
+
+INNER SECTION IMAGES
+  Recommended size : 800 × 600 px  |  Format: JPG  |  Max: 150 KB
+  -----------------------------------------------------------------------
+  about.jpg                   → About Section (homepage + About Us page)
+  why-us.jpg                  → Why Us section (homepage)
+
+HOW TO REPLACE:
+1. Drop the .jpg files into this folder (/public/images/hero/)
+2. Open src/data/heroSlides.ts and change imagePath values:
+     "https://picsum.photos/seed/.../1920/1080"
+   → "/images/hero/new-joiner-kits.jpg"  (and so on for each slide)
+3. Open src/components/home/AboutSection.tsx and change:
+     src="https://picsum.photos/seed/.../800/600"
+   → src="/images/hero/about.jpg"
+4. Open src/components/home/WhyUs.tsx and change:
+     src="https://picsum.photos/seed/.../800/600"
+   → src="/images/hero/why-us.jpg"

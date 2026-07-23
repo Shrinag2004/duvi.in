@@ -1,0 +1,23 @@
+BLOG POST COVER IMAGES — IMAGES NEEDED
+========================================
+Folder: /public/images/blog/
+Used in: Blog listing page, Blog detail page, Related posts section
+
+  Recommended size : 1200 × 630 px  |  Format: JPG  |  Max: 250 KB
+  Landscape format (16:9 or 1.91:1) works best for blog covers.
+  -----------------------------------------------------------------------
+  corporate-gifting-matters.jpg    → "Why Corporate Gifting Matters in 2026"
+  new-joiner-kits-guide.jpg        → "The Ultimate Guide to New Joiner Kit Curation"
+  gifting-trends.jpg               → "10 Corporate Gifting Trends to Watch in 2026"
+  gifting-budget.jpg               → "How to Set a Corporate Gifting Budget"
+  sustainable-gifting.jpg          → "Sustainable Corporate Gifting: A Complete Guide"
+  psychology-gifting.jpg           → "The Psychology of Gifting: Why It Works in Business"
+  briefing-vendor.jpg              → "How to Brief a Corporate Gifting Vendor"
+  roi-onboarding.jpg               → "New Joiner Kit ROI: Measuring What Matters"
+  festive-gifting.jpg              → "Festive Gifting Done Right: A B2B Playbook"
+
+HOW TO REPLACE:
+1. Drop all .jpg files into this folder (/public/images/blog/)
+2. Open src/data/blogPosts.ts and for each post change imagePath:
+     "https://picsum.photos/seed/.../1200/630"
+   → "/images/blog/corporate-gifting-matters.jpg"  (and so on for each)

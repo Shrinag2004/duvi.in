@@ -103,7 +103,7 @@ const sections = [
   {
     title: "11. Governing Law and Disputes",
     content: [
-      "These Terms of Use are governed by and construed in accordance with the laws of India. Any disputes arising from or relating to these terms or our services shall be subject to the exclusive jurisdiction of the courts of Mumbai, Maharashtra.",
+      "These Terms of Use are governed by and construed in accordance with the laws of India. Any disputes arising from or relating to these terms or our services shall be subject to the exclusive jurisdiction of the courts of Bangalore, Karnataka.",
       "In the event of a dispute, both parties agree to first attempt resolution through good-faith negotiation. If unresolved within 30 days, disputes may be referred to arbitration under the Arbitration and Conciliation Act, 1996.",
     ],
   },
@@ -118,8 +118,8 @@ const sections = [
     title: "13. Contact Us",
     content: [
       "If you have any questions about these Terms of Use, please contact us:",
-      "**SDV Ventures**\n4th Floor, Business Tower, Bandra Kurla Complex\nMumbai — 400 051, Maharashtra, India",
-      "Email: hello@sdvventures.com\nPhone: +91 98765 43210",
+      "**SDV Ventures Pvt Ltd**\n#132, 1st Floor, “Kantha Court”, Lalbag Main Road, Sudhama Nagar\nBangalore — 560 027, Karnataka, India",
+      "Email: design@duvi.in\nPhone: +91 88840 00789",
     ],
   },
 ];

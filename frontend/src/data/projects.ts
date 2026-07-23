@@ -3,58 +3,74 @@ import type { RecentProject } from "@/types";
 export const recentProjects: RecentProject[] = [
   {
     id: "1",
-    title: "Diwali Gifting — Infosys BPM",
+    title: "Diwali Gifting",
     category: "Festive Gifting",
-    imagePath: "/images/works/project-1.jpg",
+    // Diyas arranged in a rangoli — festive Diwali
+    imagePath:
+      "https://images.unsplash.com/photo-1635192592106-77a5aacbe1a3?auto=format&fit=crop&w=1200&q=80",
     span: "lg:col-span-2 lg:row-span-2",
   },
   {
     id: "2",
-    title: "New Joiner Kits — HDFC Bank",
+    title: "New Joiner Kits",
     category: "Onboarding",
-    imagePath: "/images/works/project-2.jpg",
+    // Desk stationery flat lay — welcome kit contents
+    imagePath:
+      "https://images.unsplash.com/photo-1505744386214-51dba16a26fc?auto=format&fit=crop&w=800&q=80",
     span: "",
   },
   {
     id: "3",
-    title: "Swag Packs — Flipkart Launch",
+    title: "Product Launch Swag Packs",
     category: "Swag Packs",
-    imagePath: "/images/works/project-3.jpg",
+    // Branded carry bags — swag packs
+    imagePath:
+      "https://images.unsplash.com/photo-1672826979174-4b3e775e5b03?auto=format&fit=crop&w=800&q=80",
     span: "",
   },
   {
     id: "4",
-    title: "CXO Hampers — Tata Group",
+    title: "CXO Hampers",
     category: "Luxury Gifting",
-    imagePath: "/images/works/project-4.jpg",
+    // Curated gift basket — premium hamper
+    imagePath:
+      "https://images.unsplash.com/photo-1508899203029-1c9eb493c9bd?auto=format&fit=crop&w=800&q=80",
     span: "",
   },
   {
     id: "5",
-    title: "Conference Kits — Deloitte Summit",
+    title: "Conference Kits",
     category: "Events",
-    imagePath: "/images/works/project-5.jpg",
+    // Conference audience — event gifting
+    imagePath:
+      "https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80",
     span: "",
   },
   {
     id: "6",
-    title: "Eco Kits — Airtel ESG Initiative",
+    title: "Eco-Friendly Kits",
     category: "Sustainable",
-    imagePath: "/images/works/project-6.jpg",
+    // Bamboo and wooden goods — sustainable gifting
+    imagePath:
+      "https://images.unsplash.com/photo-1633878353628-5fc8b983325c?auto=format&fit=crop&w=800&q=80",
     span: "",
   },
   {
     id: "7",
-    title: "Branded Apparel — Wipro Tech",
+    title: "Branded Apparel",
     category: "Apparel",
-    imagePath: "/images/works/project-7.jpg",
+    // Folded shirts stack — custom apparel
+    imagePath:
+      "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=800&q=80",
     span: "",
   },
   {
     id: "8",
-    title: "Awards Night — Bajaj Finserv",
+    title: "Awards Night",
     category: "Recognition",
-    imagePath: "/images/works/project-8.jpg",
+    // Trophy — recognition and awards
+    imagePath:
+      "https://images.unsplash.com/photo-1578269174936-2709b6aeb913?auto=format&fit=crop&w=800&q=80",
     span: "",
   },
 ];

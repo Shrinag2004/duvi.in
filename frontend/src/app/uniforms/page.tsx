@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/shared/PageHero";
 import { CategoryTile } from "@/components/shared/CategoryTile";
 import { CTASection } from "@/components/home/CTASection";
+import { BrandsSection } from "@/components/brands/BrandsSection";
 
 export const metadata: Metadata = {
   title: "Uniforms & Custom Apparel — SDV Ventures",
@@ -71,6 +72,8 @@ export default function UniformsPage() {
           </div>
         </div>
       </section>
+
+      <BrandsSection section="uniforms" />
 
       <CTASection />
     </>

@@ -1,0 +1,20 @@
+SOLUTIONS GRID — IMAGES NEEDED
+================================
+Folder: /public/images/solutions/
+Used in: SolutionsGrid (homepage), SolutionPageContent (each solution detail page)
+
+STATUS: All 9 images already uploaded ✓
+
+  Recommended size : 800 × 600 px  |  Format: JPEG  |  Max: 200 KB
+  -----------------------------------------------------------------------
+  solution-new-joiner-kit.jpeg              ✓ Uploaded
+  solution-curated-gift-box.jpeg            ✓ Uploaded
+  solution-the-unified-pack.jpeg            ✓ Uploaded
+  solution-customized-apparel.jpeg          ✓ Uploaded
+  solution-sustainable-and-eco-friendly.jpeg ✓ Uploaded
+  solution-events-and-conference-gifts.jpeg  ✓ Uploaded
+  solution-travel-gear.jpeg                 ✓ Uploaded
+  solution-luxury-gifting.jpeg              ✓ Uploaded
+  solution-special-custom-projects.jpeg     ✓ Uploaded
+
+No action needed — these images are live on the site.

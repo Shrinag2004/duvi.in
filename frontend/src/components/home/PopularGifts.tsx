@@ -9,11 +9,11 @@ import { SectionHeader } from "@/components/shared/SectionHeader";
 const categories = ["All", "Apparel", "Tech", "Drinkware", "Hampers", "Eco"];
 
 const categoryMap: Record<string, string[]> = {
-  Apparel: ["apparel-clothing"],
-  Tech: ["tech-accessories"],
+  Apparel: ["apparel", "bags"],
+  Tech: ["tech"],
   Drinkware: ["drinkware"],
-  Hampers: ["luxury-hampers", "confectionery-food"],
-  Eco: ["eco-sustainable"],
+  Hampers: ["hampers"],
+  Eco: ["eco"],
 };
 
 const bgColors = [
@@ -28,7 +28,7 @@ export function PopularGifts() {
   const filtered =
     active === "All"
       ? products.slice(0, 8)
-      : products.filter((p) => categoryMap[active]?.includes(p.slug)).slice(0, 8);
+      : products.filter((p) => categoryMap[active]?.includes(p.category ?? "")).slice(0, 8);
 
   const displayed = filtered.length ? filtered : products.slice(0, 8);
 
@@ -75,6 +75,7 @@ export function PopularGifts() {
                   src={product.imagePath}
                   alt={product.title}
                   fill
+                  sizes="(max-width: 640px) 50vw, (max-width: 768px) 33vw, 25vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>

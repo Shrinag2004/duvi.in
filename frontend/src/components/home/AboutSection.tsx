@@ -20,9 +20,10 @@ export function AboutSection() {
             className="relative h-[460px] rounded-2xl overflow-hidden shadow-xl bg-primary/10 order-2 lg:order-1"
           >
             <Image
-              src="/images/hero/about.jpg"
+              src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80"
               alt="SDV Ventures — corporate gifting experts"
               fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
             />
             {/* Accent tag */}

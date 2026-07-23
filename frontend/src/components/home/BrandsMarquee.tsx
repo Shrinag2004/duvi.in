@@ -1,8 +1,11 @@
 import { brands } from "@/data/brands";
 import { SectionHeader } from "@/components/shared/SectionHeader";
 
-// Duplicate for seamless infinite scroll
-const doubled = [...brands, ...brands];
+// Split across the two rows so each shows a different set of brands,
+// then duplicate each half — the -50% keyframe needs exactly two copies to loop seamlessly.
+const midpoint = Math.ceil(brands.length / 2);
+const rowOne = [...brands.slice(0, midpoint), ...brands.slice(0, midpoint)];
+const rowTwo = [...brands.slice(midpoint), ...brands.slice(midpoint)];
 
 export function BrandsMarquee() {
   return (
@@ -20,10 +23,10 @@ export function BrandsMarquee() {
         <div className="absolute left-0 top-0 bottom-0 w-20 z-10 bg-gradient-to-r from-surface to-transparent pointer-events-none" />
         <div className="absolute right-0 top-0 bottom-0 w-20 z-10 bg-gradient-to-l from-surface to-transparent pointer-events-none" />
         <div
-          className="flex w-max gap-6 animate-marquee-left hover:[animation-play-state:paused]"
+          className="flex w-max gap-6 animate-marquee-left [animation-duration:75s] hover:[animation-play-state:paused]"
           aria-hidden="true"
         >
-          {doubled.slice(0, 20).map((brand, i) => (
+          {rowOne.map((brand, i) => (
             <div
               key={`${brand.id}-a-${i}`}
               className="flex items-center justify-center px-6 py-3 bg-background rounded-xl border border-border min-w-[140px] h-14 shadow-sm"
@@ -41,10 +44,10 @@ export function BrandsMarquee() {
         <div className="absolute left-0 top-0 bottom-0 w-20 z-10 bg-gradient-to-r from-surface to-transparent pointer-events-none" />
         <div className="absolute right-0 top-0 bottom-0 w-20 z-10 bg-gradient-to-l from-surface to-transparent pointer-events-none" />
         <div
-          className="flex w-max gap-6 animate-marquee-right hover:[animation-play-state:paused]"
+          className="flex w-max gap-6 animate-marquee-right [animation-duration:75s] hover:[animation-play-state:paused]"
           aria-hidden="true"
         >
-          {doubled.slice(0, 20).map((brand, i) => (
+          {rowTwo.map((brand, i) => (
             <div
               key={`${brand.id}-b-${i}`}
               className="flex items-center justify-center px-6 py-3 bg-background rounded-xl border border-border min-w-[140px] h-14 shadow-sm"

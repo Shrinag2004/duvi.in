@@ -48,9 +48,10 @@ export function WhyUs() {
             className="relative h-[480px] rounded-2xl overflow-hidden shadow-xl bg-primary/10"
           >
             <Image
-              src="/images/hero/why-us.jpg"
+              src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=900&q=80"
               alt="SDV Ventures team curating corporate gifts"
               fill
+              sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
             />
             {/* Floating stat card */}

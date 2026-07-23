@@ -11,9 +11,9 @@ import { solutions } from "@/data/solutions";
 
 // ── Contact details ────────────────────────────────────────────────────────
 const CONTACT = {
-  address: "SDV Ventures, 4th Floor, Business Tower, Bandra Kurla Complex, Mumbai — 400 051",
-  phone: { label: "+91 98765 43210", href: "tel:+919876543210" },
-  email: { label: "hello@sdvventures.com", href: "mailto:hello@sdvventures.com" },
+  address: "SDV Ventures Pvt Ltd, #132, 1st Floor, “Kantha Court”, Lalbag Main Road, Sudhama Nagar, Bangalore, Karnataka — 560 027",
+  phone: { label: "+91 88840 00789", href: "tel:+918884000789" },
+  email: { label: "design@duvi.in", href: "mailto:design@duvi.in" },
 };
 
 const SOCIAL_LINKS = [

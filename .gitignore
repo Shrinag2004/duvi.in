@@ -18,3 +18,8 @@ Thumbs.db
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# raw source assets / oversized files (not for deployment; >100MB is rejected by GitHub)
+Adidas-20260614T091657Z-3-001/
+SDV Group Company profile editable.pdf
+SDV Group Company profile OB (1).pdf

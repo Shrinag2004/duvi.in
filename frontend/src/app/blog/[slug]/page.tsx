@@ -74,20 +74,29 @@ export default function BlogPostPage({ params }: Props) {
             />
           </div>
 
-          {/* Article body placeholder */}
-          <div className="prose prose-lg max-w-none">
-            <p className="text-text-muted text-base leading-relaxed mb-6">
-              {post.excerpt}
-            </p>
-            <div className="p-6 rounded-2xl border border-border bg-surface text-center">
-              <p className="text-text-muted text-sm">
-                Full article content coming soon. In the meantime,{" "}
-                <Link href="/contact-us" className="text-accent underline underline-offset-4 hover:no-underline">
-                  get in touch with our team
-                </Link>{" "}
-                to discuss your corporate gifting needs.
-              </p>
-            </div>
+          {/* Article body */}
+          <div className="space-y-5">
+            {post.body.split("\n\n").map((block, idx) => {
+              const isBold = block.startsWith("**") && block.includes("**");
+              if (isBold) {
+                const rendered = block.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+                return (
+                  <p
+                    key={idx}
+                    className="text-text-primary text-base leading-relaxed"
+                    dangerouslySetInnerHTML={{ __html: rendered }}
+                  />
+                );
+              }
+              const rendered = block.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+              return (
+                <p
+                  key={idx}
+                  className="text-text-muted text-base leading-relaxed"
+                  dangerouslySetInnerHTML={{ __html: rendered }}
+                />
+              );
+            })}
           </div>
 
           {/* Back link */}

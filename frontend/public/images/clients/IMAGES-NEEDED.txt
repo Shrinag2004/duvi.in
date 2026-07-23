@@ -1,0 +1,33 @@
+CLIENT LOGOS — IMAGES NEEDED
+==============================
+Folder: /public/images/clients/
+Used in: ClientLogos marquee (homepage — "Trusted by India's Leading Brands")
+
+NOTE: The marquee currently shows client names as styled text.
+      Uploading logos will upgrade each tile to show the actual client logo.
+
+  Recommended size : 200 × 80 px  |  Format: PNG (transparent background)
+  Use grayscale or dark-coloured logos — tile background is white.
+  -----------------------------------------------------------------------
+  tata.png          → Tata Group logo
+  infosys.png       → Infosys logo
+  wipro.png         → Wipro logo
+  hdfc.png          → HDFC Bank logo
+  reliance.png      → Reliance Industries logo
+  flipkart.png      → Flipkart logo
+  bajaj.png         → Bajaj Finserv logo
+  airtel.png        → Airtel logo
+  deloitte.png      → Deloitte logo
+  icici.png         → ICICI Bank logo
+  amazon.png        → Amazon India logo
+  godrej.png        → Godrej Group logo
+  mahindra.png      → Mahindra logo
+  hcl.png           → HCL Technologies logo
+  zomato.png        → Zomato logo
+
+HOW TO ADD LOGOS:
+1. Drop .png files into this folder (/public/images/clients/)
+2. Open src/components/home/ClientLogos.tsx
+3. Inside each client tile <div>, add:
+     <Image src={client.logoPath} alt={client.name} width={100} height={36} className="object-contain" />
+4. The data/clients.ts file already has the correct logoPath values.

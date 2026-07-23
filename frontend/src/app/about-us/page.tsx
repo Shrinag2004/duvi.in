@@ -27,6 +27,45 @@ const stats = [
   { value: "20+", label: "Cities Covered" },
 ];
 
+const milestones = [
+  {
+    year: "2016",
+    title: "Founded in Bangalore",
+    description:
+      "SDV Ventures launched as a boutique corporate gifting consultancy, serving 12 clients in its first year with a focus on premium new joiner kits.",
+  },
+  {
+    year: "2018",
+    title: "100 Clients Milestone",
+    description:
+      "Crossed the 100-client mark, expanded into luxury CXO gifting, and built our first in-house design studio for custom branding and packaging.",
+  },
+  {
+    year: "2020",
+    title: "Pan-India Logistics Network",
+    description:
+      "Established a pan-India logistics and fulfilment network, enabling direct-to-employee delivery across 20+ cities — critical as remote work accelerated.",
+  },
+  {
+    year: "2022",
+    title: "Sustainable Gifting Line",
+    description:
+      "Launched our ESG-aligned sustainable gifting range — bamboo, recycled materials, and organic cotton — in response to growing corporate sustainability mandates.",
+  },
+  {
+    year: "2024",
+    title: "200+ Brands, 500K+ Gifts",
+    description:
+      "Reached the milestones we're proudest of: 200+ corporate partners across BFSI, tech, healthcare, and FMCG, and over half a million gifts delivered.",
+  },
+  {
+    year: "2026",
+    title: "Expanding Into Uniforms",
+    description:
+      "Officially launched SDV Apparel, our uniforms and custom apparel division, serving corporate, hospitality, healthcare, and institutional clients.",
+  },
+];
+
 export default function AboutPage() {
   return (
     <>
@@ -43,7 +82,7 @@ export default function AboutPage() {
             {/* Image */}
             <div className="relative h-[480px] rounded-2xl overflow-hidden shadow-xl bg-surface">
               <Image
-                src="/images/hero/about.jpg"
+                src="https://picsum.photos/seed/sdv-about-team/800/600"
                 alt="SDV Ventures team curating corporate gifts"
                 fill
                 className="object-cover"
@@ -86,8 +125,43 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Timeline */}
+      <section id="milestones" className="py-16 md:py-24 bg-surface" aria-label="Our milestones">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionHeader
+            label="Our Journey"
+            title="Eight Years of Gifting Excellence"
+            subtitle="From a 12-client startup to India's trusted gifting partner — here's how we got here."
+          />
+
+          <div className="mt-14 relative">
+            {/* Vertical line */}
+            <div className="absolute left-[28px] top-0 bottom-0 w-px bg-border hidden sm:block" aria-hidden="true" />
+
+            <div className="space-y-10">
+              {milestones.map((m) => (
+                <div key={m.year} className="flex gap-6 items-start">
+                  {/* Year badge */}
+                  <div className="shrink-0 w-14 h-14 rounded-full bg-primary flex items-center justify-center shadow-md z-10">
+                    <span className="text-white text-xs font-bold leading-tight text-center">{m.year}</span>
+                  </div>
+
+                  {/* Content */}
+                  <div className="flex-1 pb-2">
+                    <h3 className="font-heading font-semibold text-text-primary text-lg mb-1">
+                      {m.title}
+                    </h3>
+                    <p className="text-text-muted text-sm leading-relaxed">{m.description}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Why Us checklist */}
-      <section id="why-us" className="py-16 md:py-24 bg-surface" aria-label="Why choose SDV Ventures">
+      <section id="why-us" className="py-16 md:py-24 bg-background" aria-label="Why choose SDV Ventures">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             label="The SDV Difference"

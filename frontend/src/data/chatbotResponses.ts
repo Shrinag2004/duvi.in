@@ -4,7 +4,7 @@ export interface BotEntry {
 }
 
 export const FALLBACK_RESPONSE =
-  "I'm not sure about that — but I'd love to help! Please email us at design@duvi.in or call +91 8884000789 and our team will assist you.";
+  "I'm not sure about that — but I'd love to help! Please email us at design@duvi.in or call +91 88840 00789 and our team will assist you.";
 
 export const botEntries: BotEntry[] = [
   {
@@ -15,12 +15,12 @@ export const botEntries: BotEntry[] = [
   {
     keywords: ["location", "address", "where", "office", "bangalore", "bengaluru", "sudhama", "vasanthnagar", "find us", "visit"],
     response:
-      "We are centrally located in Bangalore. Our Head Office is in Sudhama Nagar and our Registered Office is in Vasanthnagar. Feel free to reach out before visiting — call us at +91 8884000789.",
+      "We are centrally located in Bangalore. Our Head Office is in Sudhama Nagar and our Registered Office is in Vasanthnagar. Feel free to reach out before visiting — call us at +91 88840 00789.",
   },
   {
     keywords: ["contact", "phone", "call", "email", "reach", "touch", "number", "mail", "write"],
     response:
-      "You can reach us through:\n📞 Phone: +91 8884000789\n📧 Email: design@duvi.in\n\nOur team typically responds within a few business hours.",
+      "You can reach us through:\n📞 Phone: +91 88840 00789\n📧 Email: design@duvi.in\n\nOur team typically responds within a few business hours.",
   },
   {
     keywords: ["uniform", "apparel", "school", "hospital", "hotel", "workwear", "industrial", "staff", "clothing", "wear", "garment"],
@@ -45,7 +45,7 @@ export const botEntries: BotEntry[] = [
   {
     keywords: ["quote", "enquir", "order", "price", "cost", "how much", "pricing", "get started", "sample", "bulk", "procure"],
     response:
-      "To get a custom quote, please use our Quote Request form on the website or reach us directly:\n📧 design@duvi.in\n📞 +91 8884000789\n\nShare your requirements (product type, quantity, branding needs) and we'll get back to you promptly!",
+      "To get a custom quote, please use our Quote Request form on the website or reach us directly:\n📧 design@duvi.in\n📞 +91 88840 00789\n\nShare your requirements (product type, quantity, branding needs) and we'll get back to you promptly!",
   },
   {
     keywords: ["thank", "thanks", "appreciate", "great", "awesome", "perfect", "helpful", "bye", "goodbye"],

@@ -1,0 +1,23 @@
+RECENT PROJECTS GALLERY — IMAGES NEEDED
+=========================================
+Folder: /public/images/works/
+Used in: RecentProjects section (homepage)
+
+  Recommended size : 800 × 600 px  |  Format: JPG  |  Max: 200 KB
+  NOTE: project-1.jpg displays larger (spans 2 cols × 2 rows) — use a
+        landscape-oriented image with strong visual impact for this slot.
+  -----------------------------------------------------------------------
+  project-1.jpg     → Diwali Gifting — Infosys BPM         (LARGE TILE)
+  project-2.jpg     → New Joiner Kits — HDFC Bank
+  project-3.jpg     → Swag Packs — Flipkart Launch
+  project-4.jpg     → CXO Hampers — Tata Group
+  project-5.jpg     → Conference Kits — Deloitte Summit
+  project-6.jpg     → Eco Kits — Airtel ESG Initiative
+  project-7.jpg     → Branded Apparel — Wipro Tech
+  project-8.jpg     → Awards Night — Bajaj Finserv
+
+HOW TO REPLACE:
+1. Drop all .jpg files into this folder (/public/images/works/)
+2. Open src/data/projects.ts and for each project change imagePath:
+     "https://picsum.photos/seed/.../800/600"
+   → "/images/works/project-1.jpg"  (and so on for each)

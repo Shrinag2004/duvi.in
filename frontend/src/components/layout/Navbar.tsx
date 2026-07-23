@@ -30,6 +30,21 @@ const solutionLinks = [
   { label: "Special Custom Projects", href: "/solutions/special-custom-projects", icon: Sparkles, description: "Fully bespoke solutions" },
 ];
 
+const brandLinks = [
+  {
+    label: "Corporate Gifting",
+    href: "/corporate-gifting",
+    icon: Gift,
+    description: "Premium branded gifts for every occasion",
+  },
+  {
+    label: "Uniforms & Apparel",
+    href: "/uniforms",
+    icon: Shirt,
+    description: "Custom uniforms for teams & enterprises",
+  },
+];
+
 const navLinks = [
   { label: "Home", href: "/" },
   { label: "Products", href: "/products" },
@@ -41,10 +56,13 @@ const navLinks = [
 export function Navbar() {
   const pathname = usePathname();
   const [solutionsOpen, setSolutionsOpen] = useState(false);
+  const [brandsOpen, setBrandsOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mobileExpanded, setMobileExpanded] = useState(false);
+  const [mobileBrandsExpanded, setMobileBrandsExpanded] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
+  const brandsDropdownRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 8);
@@ -56,6 +74,9 @@ export function Navbar() {
     const handleClickOutside = (e: MouseEvent) => {
       if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
         setSolutionsOpen(false);
+      }
+      if (brandsDropdownRef.current && !brandsDropdownRef.current.contains(e.target as Node)) {
+        setBrandsOpen(false);
       }
     };
     document.addEventListener("mousedown", handleClickOutside);
@@ -153,6 +174,65 @@ export function Navbar() {
                                 {s.label}
                               </p>
                               <p className="text-xs text-text-muted">{s.description}</p>
+                            </div>
+                          </Link>
+                        );
+                      })}
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+
+              {/* Brands (Corporate Gifting + Uniforms) Dropdown */}
+              <div ref={brandsDropdownRef} className="relative">
+                <button
+                  aria-label="Brands menu"
+                  aria-expanded={brandsOpen}
+                  aria-haspopup="true"
+                  onClick={() => { setBrandsOpen((v) => !v); setSolutionsOpen(false); }}
+                  className={cn(
+                    "flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium transition-colors",
+                    pathname.startsWith("/corporate-gifting") || pathname.startsWith("/uniforms")
+                      ? "text-primary bg-surface"
+                      : "text-text-primary hover:text-primary hover:bg-surface"
+                  )}
+                >
+                  Brands
+                  <motion.span
+                    animate={{ rotate: brandsOpen ? 180 : 0 }}
+                    transition={{ duration: 0.2 }}
+                    className="inline-flex"
+                  >
+                    <ChevronDown size={14} aria-hidden="true" />
+                  </motion.span>
+                </button>
+
+                <AnimatePresence>
+                  {brandsOpen && (
+                    <motion.div
+                      initial={{ opacity: 0, y: 8 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: 8 }}
+                      transition={{ duration: 0.2, ease: "easeOut" }}
+                      className="absolute top-full left-1/2 -translate-x-1/2 mt-2 w-72 bg-background border border-border rounded-2xl shadow-xl p-3 flex flex-col gap-1"
+                    >
+                      {brandLinks.map((b) => {
+                        const Icon = b.icon;
+                        return (
+                          <Link
+                            key={b.href}
+                            href={b.href}
+                            onClick={() => setBrandsOpen(false)}
+                            className="flex items-start gap-3 p-3 rounded-xl hover:bg-surface transition-colors group"
+                          >
+                            <span className="mt-0.5 p-1.5 rounded-lg bg-accent/10 text-accent group-hover:bg-accent group-hover:text-white transition-colors">
+                              <Icon size={14} aria-hidden="true" />
+                            </span>
+                            <div>
+                              <p className="text-sm font-medium text-text-primary group-hover:text-primary transition-colors">
+                                {b.label}
+                              </p>
+                              <p className="text-xs text-text-muted">{b.description}</p>
                             </div>
                           </Link>
                         );
@@ -286,6 +366,47 @@ export function Navbar() {
                             className="block px-3 py-2 rounded-lg text-sm text-text-muted hover:text-primary hover:bg-surface transition-colors"
                           >
                             {s.label}
+                          </Link>
+                        ))}
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </div>
+
+              {/* Brands accordion */}
+              <div>
+                <button
+                  aria-expanded={mobileBrandsExpanded}
+                  onClick={() => setMobileBrandsExpanded((v) => !v)}
+                  className="w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-text-primary hover:bg-surface transition-colors"
+                >
+                  Brands
+                  <motion.span
+                    animate={{ rotate: mobileBrandsExpanded ? 180 : 0 }}
+                    transition={{ duration: 0.2 }}
+                    className="inline-flex"
+                  >
+                    <ChevronDown size={14} aria-hidden="true" />
+                  </motion.span>
+                </button>
+                <AnimatePresence>
+                  {mobileBrandsExpanded && (
+                    <motion.div
+                      initial={{ height: 0, opacity: 0 }}
+                      animate={{ height: "auto", opacity: 1 }}
+                      exit={{ height: 0, opacity: 0 }}
+                      transition={{ duration: 0.25, ease: "easeInOut" }}
+                      className="overflow-hidden"
+                    >
+                      <div className="mt-1 ml-3 space-y-1 border-l border-border pl-3">
+                        {brandLinks.map((b) => (
+                          <Link
+                            key={b.href}
+                            href={b.href}
+                            className="block px-3 py-2 rounded-lg text-sm text-text-muted hover:text-primary hover:bg-surface transition-colors"
+                          >
+                            {b.label}
                           </Link>
                         ))}
                       </div>

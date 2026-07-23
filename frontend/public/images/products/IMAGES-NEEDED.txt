@@ -1,0 +1,31 @@
+PRODUCT CATEGORIES — IMAGES NEEDED
+====================================
+Folder: /public/images/products/
+Used in: ProductCategories (homepage), PopularGifts (homepage), Products page
+
+  Recommended size : 500 × 500 px  |  Format: JPG  |  Max: 100 KB
+  Square format preferred (1:1 ratio)
+  -----------------------------------------------------------------------
+  notebooks-journals.jpg      → Notebooks & Journals category
+  tech-accessories.jpg        → Tech Accessories category
+  apparel-clothing.jpg        → Apparel & Clothing category
+  drinkware.jpg               → Drinkware category
+  bags-totes.jpg              → Bags & Totes category
+  desk-accessories.jpg        → Desk Accessories category
+  luxury-hampers.jpg          → Luxury Hampers category
+  wellness-products.jpg       → Wellness Products category
+  eco-sustainable.jpg         → Eco & Sustainable category
+  confectionery-food.jpg      → Confectionery & Food category
+  office-stationery.jpg       → Office Stationery category
+  award-trophies.jpg          → Award Trophies category
+  calendars-planners.jpg      → Calendars & Planners category
+  sports-outdoor.jpg          → Sports & Outdoor category
+  packaging-boxes.jpg         → Packaging & Boxes category
+  digital-gifting.jpg         → Digital Gifting category
+  festive-special.jpg         → Festive Special Gifts category
+
+HOW TO REPLACE:
+1. Drop all .jpg files into this folder (/public/images/products/)
+2. Open src/data/products.ts and for each product change imagePath:
+     "https://picsum.photos/seed/.../500/500"
+   → "/images/products/notebooks-journals.jpg"  (and so on for each)

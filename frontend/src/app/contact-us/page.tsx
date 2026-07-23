@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Mail, MapPin, Phone, Clock } from "lucide-react";
+import { Mail, MapPin, Phone, Clock, User, ExternalLink } from "lucide-react";
 import { PageHero } from "@/components/shared/PageHero";
 import { QuoteForm } from "@/components/shared/QuoteForm";
 import { SectionHeader } from "@/components/shared/SectionHeader";
@@ -17,28 +17,34 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://sdvventures.com/contact-us" },
 };
 
-const contactDetails = [
+const offices = [
   {
-    icon: MapPin,
-    label: "Our Office",
-    lines: ["SDV Ventures, 4th Floor, Business Tower,", "Bandra Kurla Complex, Mumbai — 400 051"],
+    name: "SDV Ventures Pvt Ltd",
+    phone: { label: "+91 88840 00789", href: "tel:+918884000789" },
+    email: { label: "design@duvi.in", href: "mailto:design@duvi.in" },
+    registered:
+      "#23, ‘Ace Space’, 8th Main, Vasanthnagar, Bangalore, Karnataka — 560 052",
+    head: "#132, 1st Floor, “Kantha Court”, Lalbag Main Road, Sudhama Nagar, Bangalore, Karnataka — 560 027",
+    map: "https://maps.app.goo.gl/etBrDLHma5Hz4x9EA",
   },
   {
-    icon: Phone,
-    label: "Phone",
-    lines: ["+91 98765 43210", "+91 91234 56789"],
-  },
-  {
-    icon: Mail,
-    label: "Email",
-    lines: ["hello@sdvventures.com"],
-  },
-  {
-    icon: Clock,
-    label: "Business Hours",
-    lines: ["Monday – Saturday: 9:00 AM – 7:00 PM", "Sunday: Closed"],
+    name: "SDV Enterprises (DUVI)",
+    phone: { label: "+91 88840 06400", href: "tel:+918884006400" },
+    email: { label: "office@duvi.in", href: "mailto:office@duvi.in" },
+    registered: "#8, (8/87), Prabath Complex, KG Road, Bangalore, Karnataka — 560 009",
+    head: "#23, ‘Ace Space’, 8th Main, Vasanthnagar, Bangalore, Karnataka — 560 052",
+    map: "https://maps.app.goo.gl/whxWa1scorLjZkbV9",
   },
 ];
+
+const managingDirector = {
+  name: "Mr. Shrinag MV",
+  role: "Managing Director",
+  email: { label: "shrinag@duvi.in", href: "mailto:shrinag@duvi.in" },
+  phone: { label: "+91 99862 27674", href: "tel:+919986227674" },
+};
+
+const businessHours = ["Monday – Saturday: 9:00 AM – 7:00 PM", "Sunday: Closed"];
 
 export default function ContactPage() {
   return (
@@ -64,23 +70,104 @@ export default function ContactPage() {
                 Whether you have a clear brief or just a rough idea, our gifting consultants are ready to help. No order is too large or too small.
               </p>
 
-              <div className="mt-10 space-y-8">
-                {contactDetails.map((detail) => {
-                  const Icon = detail.icon;
-                  return (
-                    <div key={detail.label} className="flex items-start gap-4">
-                      <span className="p-3 rounded-xl bg-accent/10 text-accent shrink-0 mt-0.5">
-                        <Icon size={18} aria-hidden="true" />
-                      </span>
-                      <div>
-                        <p className="font-semibold text-text-primary text-sm mb-1">{detail.label}</p>
-                        {detail.lines.map((line) => (
-                          <p key={line} className="text-text-muted text-sm leading-relaxed">{line}</p>
-                        ))}
+              {/* Office cards */}
+              <div className="mt-10 space-y-6">
+                {offices.map((office) => (
+                  <div
+                    key={office.name}
+                    className="p-6 rounded-2xl border border-border bg-surface"
+                  >
+                    <h3 className="font-heading font-bold text-text-primary text-lg mb-4">
+                      {office.name}
+                    </h3>
+
+                    <div className="space-y-3">
+                      <div className="flex items-center gap-3">
+                        <Phone size={16} className="text-accent shrink-0" aria-hidden="true" />
+                        <a
+                          href={office.phone.href}
+                          aria-label={`Call ${office.name} at ${office.phone.label}`}
+                          className="text-text-muted text-sm hover:text-accent transition-colors"
+                        >
+                          {office.phone.label}
+                        </a>
                       </div>
+
+                      <div className="flex items-center gap-3">
+                        <Mail size={16} className="text-accent shrink-0" aria-hidden="true" />
+                        <a
+                          href={office.email.href}
+                          aria-label={`Email ${office.name} at ${office.email.label}`}
+                          className="text-text-muted text-sm hover:text-accent transition-colors"
+                        >
+                          {office.email.label}
+                        </a>
+                      </div>
+
+                      <div className="flex items-start gap-3">
+                        <MapPin size={16} className="text-accent shrink-0 mt-0.5" aria-hidden="true" />
+                        <div className="space-y-2">
+                          <div>
+                            <p className="text-text-primary text-xs font-semibold uppercase tracking-wide">Registered Office</p>
+                            <p className="text-text-muted text-sm leading-relaxed">{office.registered}</p>
+                          </div>
+                          <div>
+                            <p className="text-text-primary text-xs font-semibold uppercase tracking-wide">Head Office</p>
+                            <p className="text-text-muted text-sm leading-relaxed">{office.head}</p>
+                          </div>
+                        </div>
+                      </div>
+
+                      <a
+                        href={office.map}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label={`Open ${office.name} location on Google Maps`}
+                        className="inline-flex items-center gap-1.5 text-accent text-sm font-medium hover:underline underline-offset-4"
+                      >
+                        View on Google Maps
+                        <ExternalLink size={13} aria-hidden="true" />
+                      </a>
                     </div>
-                  );
-                })}
+                  </div>
+                ))}
+              </div>
+
+              {/* Managing Director + Business hours */}
+              <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div className="flex items-start gap-4">
+                  <span className="p-3 rounded-xl bg-accent/10 text-accent shrink-0 mt-0.5">
+                    <User size={18} aria-hidden="true" />
+                  </span>
+                  <div>
+                    <p className="font-semibold text-text-primary text-sm mb-1">{managingDirector.role}</p>
+                    <p className="text-text-muted text-sm leading-relaxed">{managingDirector.name}</p>
+                    <a
+                      href={managingDirector.email.href}
+                      className="block text-text-muted text-sm hover:text-accent transition-colors"
+                    >
+                      {managingDirector.email.label}
+                    </a>
+                    <a
+                      href={managingDirector.phone.href}
+                      className="block text-text-muted text-sm hover:text-accent transition-colors"
+                    >
+                      {managingDirector.phone.label}
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-start gap-4">
+                  <span className="p-3 rounded-xl bg-accent/10 text-accent shrink-0 mt-0.5">
+                    <Clock size={18} aria-hidden="true" />
+                  </span>
+                  <div>
+                    <p className="font-semibold text-text-primary text-sm mb-1">Business Hours</p>
+                    {businessHours.map((line) => (
+                      <p key={line} className="text-text-muted text-sm leading-relaxed">{line}</p>
+                    ))}
+                  </div>
+                </div>
               </div>
 
               {/* Trust badge */}

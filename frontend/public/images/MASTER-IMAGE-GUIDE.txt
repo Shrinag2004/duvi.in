@@ -1,0 +1,119 @@
+SDV VENTURES — COMPLETE IMAGE NAMING GUIDE
+============================================
+Generated for: SDV Corporate Website (Next.js)
+Dev folder: /frontend/public/images/
+
+This guide lists every image the website needs.
+Images marked ✓ are already uploaded and live.
+Images marked ○ are showing sample images (will replace when real images arrive).
+
+Share this file with the company/photographer and ask them to provide
+images with the EXACT filenames listed below.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FOLDER 1: /images/solutions/   (800×600 px, JPEG)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ✓  solution-new-joiner-kit.jpeg
+  ✓  solution-curated-gift-box.jpeg
+  ✓  solution-the-unified-pack.jpeg
+  ✓  solution-customized-apparel.jpeg
+  ✓  solution-sustainable-and-eco-friendly.jpeg
+  ✓  solution-events-and-conference-gifts.jpeg
+  ✓  solution-travel-gear.jpeg
+  ✓  solution-luxury-gifting.jpeg
+  ✓  solution-special-custom-projects.jpeg
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FOLDER 2: /images/hero/   (varies — see notes)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  Hero Slider (1920×1080 px, JPG)
+  ○  new-joiner-kits.jpg      ← slide 1 background
+  ○  luxury-gifting.jpg       ← slide 2 background
+  ○  events.jpg               ← slide 3 background
+  ○  swag-packs.jpg           ← slide 4 background
+
+  Section Images (800×600 px, JPG)
+  ○  about.jpg                ← About section image (homepage + About page)
+  ○  why-us.jpg               ← Why Us section image (homepage)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FOLDER 3: /images/products/   (500×500 px, JPG)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ○  notebooks-journals.jpg
+  ○  tech-accessories.jpg
+  ○  apparel-clothing.jpg
+  ○  drinkware.jpg
+  ○  bags-totes.jpg
+  ○  desk-accessories.jpg
+  ○  luxury-hampers.jpg
+  ○  wellness-products.jpg
+  ○  eco-sustainable.jpg
+  ○  confectionery-food.jpg
+  ○  office-stationery.jpg
+  ○  award-trophies.jpg
+  ○  calendars-planners.jpg
+  ○  sports-outdoor.jpg
+  ○  packaging-boxes.jpg
+  ○  digital-gifting.jpg
+  ○  festive-special.jpg
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FOLDER 4: /images/works/   (800×600 px, JPG)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ○  project-1.jpg    ← LARGE TILE — use best/widest shot
+  ○  project-2.jpg
+  ○  project-3.jpg
+  ○  project-4.jpg
+  ○  project-5.jpg
+  ○  project-6.jpg
+  ○  project-7.jpg
+  ○  project-8.jpg
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FOLDER 5: /images/blog/   (1200×630 px, JPG)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ○  corporate-gifting-matters.jpg
+  ○  new-joiner-kits-guide.jpg
+  ○  gifting-trends.jpg
+  ○  gifting-budget.jpg
+  ○  sustainable-gifting.jpg
+  ○  psychology-gifting.jpg
+  ○  briefing-vendor.jpg
+  ○  roi-onboarding.jpg
+  ○  festive-gifting.jpg
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FOLDER 6: /images/brands/   (200×80 px, PNG transparent)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ○  moleskine.png   ○  pilot.png       ○  anker.png
+  ○  belkin.png      ○  stanley.png     ○  thermos.png
+  ○  samsonite.png   ○  levis.png       ○  forest-essentials.png
+  ○  kama-ayurveda.png  ○  fabindia.png ○  godiva.png
+  ○  toblerone.png   ○  bombay-shirt.png ○ house-of-ratan.png
+  ○  logitech.png    ○  jbl.png         ○  parker.png
+  ○  cross.png       ○  titan.png
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FOLDER 7: /images/clients/   (200×80 px, PNG transparent)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ○  tata.png       ○  infosys.png   ○  wipro.png
+  ○  hdfc.png       ○  reliance.png  ○  flipkart.png
+  ○  bajaj.png      ○  airtel.png    ○  deloitte.png
+  ○  icici.png      ○  amazon.png    ○  godrej.png
+  ○  mahindra.png   ○  hcl.png       ○  zomato.png
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+HOW TO REPLACE SAMPLE IMAGES WITH REAL ONES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+For each section, open the corresponding data file and update imagePath:
+
+  HERO SLIDES   → src/data/heroSlides.ts
+  PRODUCTS      → src/data/products.ts
+  WORKS/PROJECTS → src/data/projects.ts
+  BLOG COVERS   → src/data/blogPosts.ts
+  ABOUT IMAGE   → src/components/home/AboutSection.tsx  (src= prop)
+  WHY US IMAGE  → src/components/home/WhyUs.tsx         (src= prop)
+
+Change each picsum URL to the local path, e.g.:
+  "https://picsum.photos/seed/.../800/600"
+  → "/images/works/project-1.jpg"

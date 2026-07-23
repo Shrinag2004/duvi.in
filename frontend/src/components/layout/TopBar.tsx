@@ -2,10 +2,10 @@ import { Phone, Mail } from "lucide-react";
 
 const CONTACT_INFO = {
   phones: [
-    { label: "+91 98765 43210", href: "tel:+919876543210" },
-    { label: "+91 91234 56789", href: "tel:+919123456789" },
+    { label: "+91 88840 00789", href: "tel:+918884000789" },
+    { label: "+91 88840 06400", href: "tel:+918884006400" },
   ],
-  email: { label: "hello@sdvventures.com", href: "mailto:hello@sdvventures.com" },
+  email: { label: "design@duvi.in", href: "mailto:design@duvi.in" },
 };
 
 export function TopBar() {

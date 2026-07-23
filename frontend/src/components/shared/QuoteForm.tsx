@@ -14,6 +14,8 @@ const schema = z.object({
   email: z.string().email("Please enter a valid email"),
   phone: z.string().min(10, "Please enter a valid phone number"),
   category: z.string().min(1, "Please select a category"),
+  quantity: z.string().min(1, "Please select an approximate quantity"),
+  budget: z.string().optional(),
   message: z.string().min(10, "Message must be at least 10 characters"),
 });
 
@@ -29,6 +31,25 @@ const categories = [
   "Events & Conference Gifts",
   "Special Custom Projects",
   "Other",
+];
+
+const quantityRanges = [
+  "1 – 50",
+  "51 – 100",
+  "101 – 250",
+  "251 – 500",
+  "501 – 1,000",
+  "1,000 – 5,000",
+  "5,000+",
+];
+
+const budgetRanges = [
+  "Under ₹50,000",
+  "₹50,000 – ₹1,00,000",
+  "₹1,00,000 – ₹5,00,000",
+  "₹5,00,000 – ₹10,00,000",
+  "₹10,00,000+",
+  "Not sure yet",
 ];
 
 interface QuoteFormProps {
@@ -58,6 +79,8 @@ export function QuoteForm({ dark = false }: QuoteFormProps) {
           reply_to: data.email,
           phone: data.phone,
           category: data.category,
+          quantity: data.quantity,
+          budget: data.budget || "Not specified",
           message: data.message,
         },
         process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!
@@ -66,7 +89,7 @@ export function QuoteForm({ dark = false }: QuoteFormProps) {
       reset();
     } catch {
       setSendError(
-        "Something went wrong sending your request. Please email us directly at hello@sdvventures.com"
+        "Something went wrong sending your request. Please email us directly at design@duvi.in"
       );
     }
   };
@@ -160,7 +183,7 @@ export function QuoteForm({ dark = false }: QuoteFormProps) {
           <input
             id="qf-phone"
             type="tel"
-            placeholder="+91 98765 43210"
+            placeholder="+91 88840 00789"
             {...register("phone")}
             className={inputCls}
           />
@@ -181,6 +204,37 @@ export function QuoteForm({ dark = false }: QuoteFormProps) {
           ))}
         </select>
         {errors.category && <p className={errorCls}>{errors.category.message}</p>}
+      </div>
+
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label htmlFor="qf-quantity" className={labelCls}>
+            Quantity
+          </label>
+          <select id="qf-quantity" {...register("quantity")} className={inputCls}>
+            <option value="">Select quantity</option>
+            {quantityRanges.map((q) => (
+              <option key={q} value={q}>
+                {q}
+              </option>
+            ))}
+          </select>
+          {errors.quantity && <p className={errorCls}>{errors.quantity.message}</p>}
+        </div>
+        <div>
+          <label htmlFor="qf-budget" className={labelCls}>
+            Budget <span className="normal-case font-normal opacity-60">(optional)</span>
+          </label>
+          <select id="qf-budget" {...register("budget")} className={inputCls}>
+            <option value="">Select budget</option>
+            {budgetRanges.map((b) => (
+              <option key={b} value={b}>
+                {b}
+              </option>
+            ))}
+          </select>
+          {errors.budget && <p className={errorCls}>{errors.budget.message}</p>}
+        </div>
       </div>
 
       <div>

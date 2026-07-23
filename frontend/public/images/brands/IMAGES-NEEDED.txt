@@ -1,0 +1,38 @@
+BRAND PARTNER LOGOS — IMAGES NEEDED
+=====================================
+Folder: /public/images/brands/
+Used in: BrandsMarquee section (homepage)
+
+NOTE: The marquee currently shows brand names as styled text.
+      Uploading logos will upgrade each tile to show the actual logo image.
+
+  Recommended size : 200 × 80 px  |  Format: PNG (transparent background)
+  Keep logos on white/transparent — the tile background is white.
+  -----------------------------------------------------------------------
+  moleskine.png           → Moleskine logo
+  pilot.png               → Pilot (pens) logo
+  anker.png               → Anker logo
+  belkin.png              → Belkin logo
+  stanley.png             → Stanley logo
+  thermos.png             → Thermos logo
+  samsonite.png           → Samsonite logo
+  levis.png               → Levi's logo
+  forest-essentials.png   → Forest Essentials logo
+  kama-ayurveda.png       → Kama Ayurveda logo
+  fabindia.png            → Fabindia logo
+  godiva.png              → Godiva logo
+  toblerone.png           → Toblerone logo
+  bombay-shirt.png        → Bombay Shirt Company logo
+  house-of-ratan.png      → The House of Ratan logo
+  logitech.png            → Logitech logo
+  jbl.png                 → JBL logo
+  parker.png              → Parker (pens) logo
+  cross.png               → Cross (pens) logo
+  titan.png               → Titan logo
+
+HOW TO ADD LOGOS:
+1. Drop .png files into this folder (/public/images/brands/)
+2. Open src/components/home/BrandsMarquee.tsx
+3. Inside each brand tile <div>, add:
+     <Image src={brand.logoPath} alt={brand.name} width={120} height={40} className="object-contain" />
+4. The data/brands.ts file already has the correct logoPath values.

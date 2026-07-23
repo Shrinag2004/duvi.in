@@ -80,7 +80,7 @@ const sections = [
       "• **Correction:** Request that we correct inaccurate or incomplete data.",
       "• **Deletion:** Request that we delete your personal data, subject to legal obligations.",
       "• **Opt-Out:** Unsubscribe from marketing communications at any time by clicking 'unsubscribe' in any email or contacting us directly.",
-      "To exercise any of these rights, please contact us at hello@sdvventures.com.",
+      "To exercise any of these rights, please contact us at design@duvi.in.",
     ],
   },
   {
@@ -106,8 +106,8 @@ const sections = [
     title: "11. Contact Us",
     content: [
       "If you have any questions, concerns, or requests regarding this Privacy Policy or our data practices, please contact us:",
-      "**SDV Ventures**\n4th Floor, Business Tower, Bandra Kurla Complex\nMumbai — 400 051, Maharashtra, India",
-      "Email: hello@sdvventures.com\nPhone: +91 98765 43210",
+      "**SDV Ventures Pvt Ltd**\n#132, 1st Floor, “Kantha Court”, Lalbag Main Road, Sudhama Nagar\nBangalore — 560 027, Karnataka, India",
+      "Email: design@duvi.in\nPhone: +91 88840 00789",
     ],
   },
 ];
