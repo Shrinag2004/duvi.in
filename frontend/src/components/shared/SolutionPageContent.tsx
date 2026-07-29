@@ -43,18 +43,20 @@ export function SolutionPageContent({ slug }: SolutionPageContentProps) {
               <Link
                 href="/contact-us"
                 aria-label="Get a custom quote"
-                className="mt-8 inline-flex items-center gap-2 px-7 py-3.5 bg-accent text-white font-semibold rounded-xl hover:bg-accent/90 transition-colors text-sm"
+                className="mt-8 inline-flex items-center gap-2 px-7 py-3.5 bg-accent text-accent-foreground font-semibold rounded-xl hover:bg-accent/90 transition-colors text-sm"
               >
                 Get a Custom Quote <ChevronRight size={16} aria-hidden="true" />
               </Link>
             </div>
 
-            <div className="relative h-[400px] rounded-2xl overflow-hidden bg-surface shadow-xl">
+            {/* Match the source images' native 2573x1230 ratio so nothing is cropped */}
+            <div className="relative w-full aspect-[2573/1230] rounded-2xl overflow-hidden bg-surface shadow-xl">
               <Image
                 src={solution.imagePath}
                 alt={solution.title}
                 fill
-                className="object-cover"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover object-center"
               />
             </div>
           </div>

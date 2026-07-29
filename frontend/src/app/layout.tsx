@@ -5,6 +5,7 @@ import { TopBar } from "@/components/layout/TopBar";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { ChatBot } from "@/components/chatbot/ChatBot";
+import { SITE_URL } from "@/lib/utils";
 
 const organizationSchema = {
   "@context": "https://schema.org",
@@ -12,8 +13,8 @@ const organizationSchema = {
   name: "SDV Ventures",
   description:
     "India's trusted partner for premium corporate gifting, new joiner kits, luxury CXO gifts, swag packs, and event merchandise.",
-  url: "https://sdvventures.com",
-  logo: "https://sdvventures.com/logo.png",
+  url: SITE_URL,
+  logo: `${SITE_URL}/logo.png`,
   telephone: "+91-88840-00789",
   email: "design@duvi.in",
   address: {
@@ -47,15 +48,24 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "SDV Ventures — Corporate Gifting & Event Management",
     template: "%s | SDV Ventures",
   },
   description:
-    "SDV Ventures is India's trusted partner for premium corporate gifting, new joiner kits, luxury CXO gifts, and event merchandise. Serving 200+ brands.",
+    "SDV Ventures is India's trusted partner for premium corporate gifting, new joiner kits, luxury CXO gifts, and event merchandise. Serving 100+ brands.",
   openGraph: {
     siteName: "SDV Ventures",
     type: "website",
+    locale: "en_IN",
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
+  robots: {
+    index: true,
+    follow: true,
   },
 };
 

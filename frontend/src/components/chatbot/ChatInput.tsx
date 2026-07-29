@@ -42,7 +42,7 @@ export function ChatInput({ onSend, disabled }: ChatInputProps) {
         onClick={handleSend}
         disabled={disabled || !value.trim()}
         aria-label="Send message"
-        className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-xl bg-accent text-white transition-opacity hover:bg-accent/90 disabled:opacity-40"
+        className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-xl bg-accent text-accent-foreground transition-opacity hover:bg-accent/90 disabled:opacity-40"
       >
         <Send size={16} />
       </button>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/shared/PageHero";
 import { CategoryTile } from "@/components/shared/CategoryTile";
 import { CTASection } from "@/components/home/CTASection";
-import { BrandsSection } from "@/components/brands/BrandsSection";
+// import { BrandsSection } from "@/components/brands/BrandsSection";
 
 export const metadata: Metadata = {
   title: "Uniforms & Custom Apparel — SDV Ventures",
@@ -19,17 +19,32 @@ export const metadata: Metadata = {
   },
 };
 
-const CATEGORIES = [
-  { title: "Corporate Uniforms",              imageUrl: null },
-  { title: "Medical & Healthcare Wear",       imageUrl: null },
-  { title: "School & College Uniforms",       imageUrl: null },
-  { title: "Hotel & Hospitality Uniforms",    imageUrl: null },
-  { title: "Industrial & Work Wear",          imageUrl: null },
-  { title: "Corporate Sarees",               imageUrl: null },
-  { title: "Varsity Jackets & Hoodies",       imageUrl: null },
-  { title: "Promotional Event T-Shirts",      imageUrl: null },
-  { title: "Sublimation & Printed Apparel",   imageUrl: null },
-] as const;
+/* Titles mirror the text baked into each artwork so the accessible name
+   matches what is actually rendered. `href` defaults to the quote form; the
+   Corporate Gifts tile instead cross-links to the gifting solutions page. */
+interface UniformCategory {
+  title: string;
+  imageUrl: string;
+  href: string;
+  ariaLabel?: string;
+}
+
+const CATEGORIES: UniformCategory[] = [
+  { title: "Corporate Uniforms",     imageUrl: "/images/uniforms/uniform-corporate-uniforms.jpeg",       href: "/contact-us" },
+  { title: "Branded Apparels",         imageUrl: "/images/uniforms/uniform-branded-apparels.jpeg",         href: "/contact-us" },
+  { title: "Custom Branded Apparels",  imageUrl: "/images/uniforms/uniform-custom-branded-apparels.jpeg",  href: "/contact-us" },
+  { title: "Men’s T-Shirts",           imageUrl: "/images/uniforms/uniform-mens-t-shirts.jpeg",            href: "/contact-us" },
+  { title: "Women’s T-Shirts",         imageUrl: "/images/uniforms/uniform-womens-t-shirts.jpeg",          href: "/contact-us" },
+  { title: "Custom Team Jersey",       imageUrl: "/images/uniforms/uniform-custom-team-jersey.jpeg",       href: "/contact-us" },
+  { title: "Winter Wear",              imageUrl: "/images/uniforms/uniform-winter-wear.jpeg",              href: "/contact-us" },
+  { title: "Accessories",              imageUrl: "/images/uniforms/uniform-accessories.jpeg",              href: "/contact-us" },
+  {
+    title: "Corporate Gifts",
+    imageUrl: "/images/uniforms/uniform-corporate-gifts.jpeg",
+    href: "/corporate-gifting",
+    ariaLabel: "Explore corporate gifting solutions",
+  },
+];
 
 export default function UniformsPage() {
   return (
@@ -59,21 +74,24 @@ export default function UniformsPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {CATEGORIES.map((cat, i) => (
               <CategoryTile
                 key={cat.title}
                 title={cat.title}
                 imageUrl={cat.imageUrl}
+                aspectClassName="aspect-[2555/1203]"
                 index={i}
-                catalogueHref="/contact-us"
+                catalogueHref={cat.href}
+                ariaLabel={cat.ariaLabel}
               />
             ))}
           </div>
         </div>
       </section>
 
-      <BrandsSection section="uniforms" />
+      {/* Temporarily hidden — restore when brand logo assets are ready.
+          <BrandsSection section="uniforms" /> */}
 
       <CTASection />
     </>

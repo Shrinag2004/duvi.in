@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { PageHero } from "@/components/shared/PageHero";
 import { CategoryTile } from "@/components/shared/CategoryTile";
 import { CTASection } from "@/components/home/CTASection";
-import { BrandsSection } from "@/components/brands/BrandsSection";
+import { solutions } from "@/data/solutions";
+// import { BrandsSection } from "@/components/brands/BrandsSection";
 
 export const metadata: Metadata = {
   title: "Corporate Gifting Solutions — SDV Ventures",
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Corporate Gifting Solutions — SDV Ventures",
     description:
-      "New joiner kits, curated gift boxes, luxury gifting, sustainable gifts & custom projects. Trusted by 200+ brands.",
+      "New joiner kits, curated gift boxes, luxury gifting, sustainable gifts & custom projects. Trusted by 100+ brands.",
     type: "website",
   },
   alternates: {
@@ -19,17 +20,12 @@ export const metadata: Metadata = {
   },
 };
 
-const CATEGORIES = [
-  { title: "New Joiner Kit",              imageUrl: null },
-  { title: "Curated Gift Box",            imageUrl: null },
-  { title: "The Unified Pack",            imageUrl: null },
-  { title: "Customized Apparel",          imageUrl: null },
-  { title: "Sustainable & Eco Friendly",  imageUrl: null },
-  { title: "Events & Conference Gifts",   imageUrl: null },
-  { title: "Travel Gear",                 imageUrl: null },
-  { title: "Luxury Gifting",             imageUrl: null },
-  { title: "Special Custom Projects",     imageUrl: null },
-] as const;
+/* Categories mirror the nine solutions 1:1 — reuse their imagery rather than
+   maintaining a second list of paths. */
+const CATEGORIES = solutions.map((s) => ({
+  title: s.title,
+  imageUrl: s.imagePath,
+}));
 
 export default function CorporateGiftingPage() {
   return (
@@ -59,7 +55,7 @@ export default function CorporateGiftingPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5 lg:gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {CATEGORIES.map((cat, i) => (
               <CategoryTile
                 key={cat.title}
@@ -73,7 +69,8 @@ export default function CorporateGiftingPage() {
         </div>
       </section>
 
-      <BrandsSection section="corporate-gifting" />
+      {/* Temporarily hidden — restore when brand logo assets are ready.
+          <BrandsSection section="corporate-gifting" /> */}
 
       <CTASection />
     </>

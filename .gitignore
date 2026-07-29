@@ -23,3 +23,8 @@ yarn-error.log*
 Adidas-20260614T091657Z-3-001/
 SDV Group Company profile editable.pdf
 SDV Group Company profile OB (1).pdf
+
+# unprocessed uniform source photos — the web-ready copies live in
+# frontend/public/images/uniforms/ and are the ones that get deployed
+Uniform/
+WhatsApp Image*.jpeg

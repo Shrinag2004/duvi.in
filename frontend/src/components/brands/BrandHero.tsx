@@ -80,7 +80,7 @@ export function BrandHero({ brand, section, sectionLabel }: BrandHeroProps) {
 
             <a
               {...catalogueLinkProps(brand.mainCataloguePdf, `${brand.name}-Master-Catalogue.pdf`)}
-              className="inline-flex items-center gap-2.5 bg-accent text-white px-7 py-3.5 rounded-xl font-semibold text-sm hover:bg-accent/90 active:scale-95 transition-all shadow-lg"
+              className="inline-flex items-center gap-2.5 bg-accent text-accent-foreground px-7 py-3.5 rounded-xl font-semibold text-sm hover:bg-accent/90 active:scale-95 transition-all shadow-lg"
             >
               <Download size={16} />
               Download Master Catalogue

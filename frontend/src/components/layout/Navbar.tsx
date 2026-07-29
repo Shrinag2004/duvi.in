@@ -166,7 +166,7 @@ export function Navbar() {
                             onClick={() => setSolutionsOpen(false)}
                             className="flex items-start gap-3 p-3 rounded-xl hover:bg-surface transition-colors group"
                           >
-                            <span className="mt-0.5 p-1.5 rounded-lg bg-accent/10 text-accent group-hover:bg-accent group-hover:text-white transition-colors">
+                            <span className="mt-0.5 p-1.5 rounded-lg bg-accent/10 text-accent group-hover:bg-accent group-hover:text-accent-foreground transition-colors">
                               <Icon size={14} aria-hidden="true" />
                             </span>
                             <div>
@@ -225,7 +225,7 @@ export function Navbar() {
                             onClick={() => setBrandsOpen(false)}
                             className="flex items-start gap-3 p-3 rounded-xl hover:bg-surface transition-colors group"
                           >
-                            <span className="mt-0.5 p-1.5 rounded-lg bg-accent/10 text-accent group-hover:bg-accent group-hover:text-white transition-colors">
+                            <span className="mt-0.5 p-1.5 rounded-lg bg-accent/10 text-accent group-hover:bg-accent group-hover:text-accent-foreground transition-colors">
                               <Icon size={14} aria-hidden="true" />
                             </span>
                             <div>
@@ -260,7 +260,7 @@ export function Navbar() {
               <Link
                 href="/contact-us"
                 aria-label="Get a quote from SDV Ventures"
-                className="ml-2 px-5 py-2 bg-accent text-white text-sm font-semibold rounded-lg hover:bg-accent/90 transition-colors"
+                className="ml-2 px-5 py-2 bg-accent text-accent-foreground text-sm font-semibold rounded-lg hover:bg-accent/90 transition-colors"
               >
                 Book a Call
               </Link>
@@ -434,7 +434,7 @@ export function Navbar() {
               <Link
                 href="/contact-us"
                 aria-label="Book a call with SDV Ventures"
-                className="block w-full text-center px-5 py-3 bg-accent text-white text-sm font-semibold rounded-xl hover:bg-accent/90 transition-colors"
+                className="block w-full text-center px-5 py-3 bg-accent text-accent-foreground text-sm font-semibold rounded-xl hover:bg-accent/90 transition-colors"
               >
                 Book a Call
               </Link>

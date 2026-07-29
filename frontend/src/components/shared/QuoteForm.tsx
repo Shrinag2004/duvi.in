@@ -43,12 +43,15 @@ const quantityRanges = [
   "5,000+",
 ];
 
-const budgetRanges = [
-  "Under ₹50,000",
-  "₹50,000 – ₹1,00,000",
-  "₹1,00,000 – ₹5,00,000",
-  "₹5,00,000 – ₹10,00,000",
-  "₹10,00,000+",
+/* Per-recipient spend, not total order value. Tiers mirror the kit price
+   bands used across our gifting guidance. */
+const perHeadBudgets = [
+  "Under ₹500",
+  "₹500 – ₹1,000",
+  "₹1,000 – ₹2,500",
+  "₹2,500 – ₹5,000",
+  "₹5,000 – ₹10,000",
+  "₹10,000+",
   "Not sure yet",
 ];
 
@@ -107,6 +110,10 @@ export function QuoteForm({ dark = false }: QuoteFormProps) {
   );
 
   const errorCls = "text-red-400 text-xs mt-1";
+
+  // Native <option> elements render in an OS-drawn popup that does not inherit the
+  // select's colours — without this the dark variant shows white text on a white list.
+  const optionCls = dark ? "bg-primary text-white" : "bg-background text-text-primary";
 
   if (submitted) {
     return (
@@ -196,9 +203,9 @@ export function QuoteForm({ dark = false }: QuoteFormProps) {
           Product Category
         </label>
         <select id="qf-category" {...register("category")} className={inputCls}>
-          <option value="">Select a category</option>
+          <option value="" className={optionCls}>Select a category</option>
           {categories.map((c) => (
-            <option key={c} value={c}>
+            <option key={c} value={c} className={optionCls}>
               {c}
             </option>
           ))}
@@ -212,9 +219,9 @@ export function QuoteForm({ dark = false }: QuoteFormProps) {
             Quantity
           </label>
           <select id="qf-quantity" {...register("quantity")} className={inputCls}>
-            <option value="">Select quantity</option>
+            <option value="" className={optionCls}>Select quantity</option>
             {quantityRanges.map((q) => (
-              <option key={q} value={q}>
+              <option key={q} value={q} className={optionCls}>
                 {q}
               </option>
             ))}
@@ -223,12 +230,13 @@ export function QuoteForm({ dark = false }: QuoteFormProps) {
         </div>
         <div>
           <label htmlFor="qf-budget" className={labelCls}>
-            Budget <span className="normal-case font-normal opacity-60">(optional)</span>
+            Per Head Budget{" "}
+            <span className="normal-case font-normal opacity-60">(optional)</span>
           </label>
           <select id="qf-budget" {...register("budget")} className={inputCls}>
-            <option value="">Select budget</option>
-            {budgetRanges.map((b) => (
-              <option key={b} value={b}>
+            <option value="" className={optionCls}>Select per head budget</option>
+            {perHeadBudgets.map((b) => (
+              <option key={b} value={b} className={optionCls}>
                 {b}
               </option>
             ))}
@@ -263,7 +271,7 @@ export function QuoteForm({ dark = false }: QuoteFormProps) {
         onClick={handleSubmit(onSubmit)}
         disabled={isSubmitting}
         aria-label="Submit quote request"
-        className="w-full flex items-center justify-center gap-2 px-6 py-3.5 bg-accent text-white font-bold rounded-xl hover:bg-accent/90 transition-colors disabled:opacity-60 text-sm"
+        className="w-full flex items-center justify-center gap-2 px-6 py-3.5 bg-accent text-accent-foreground font-bold rounded-xl hover:bg-accent/90 transition-colors disabled:opacity-60 text-sm"
       >
         {isSubmitting ? (
           "Sending…"

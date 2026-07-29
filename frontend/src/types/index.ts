@@ -7,6 +7,17 @@ export interface Solution {
   icon: string;
 }
 
+export interface AboutDivision {
+  title: string;
+  description: string;
+  highlights: string[];
+}
+
+export interface UniformSegment {
+  name: string;
+  description: string;
+}
+
 export interface Product {
   id: string;
   title: string;
@@ -19,8 +30,6 @@ export interface Product {
 export interface Testimonial {
   id: string;
   name: string;
-  company: string;
-  role: string;
   review: string;
   rating: number;
 }

@@ -71,7 +71,7 @@ export function HeroSlider() {
                       <div className="flex flex-wrap gap-3">
                         <Link
                           href={slide.href}
-                          className="px-7 py-3.5 bg-accent text-white font-semibold rounded-xl hover:bg-accent/90 transition-colors text-sm"
+                          className="px-7 py-3.5 bg-accent text-accent-foreground font-semibold rounded-xl hover:bg-accent/90 transition-colors text-sm"
                           aria-label={slide.cta}
                         >
                           {slide.cta}

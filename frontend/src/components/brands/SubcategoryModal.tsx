@@ -98,7 +98,7 @@ export function SubcategoryModal({
             {cataloguePdf && (
               <a
                 {...catalogueLinkProps(cataloguePdf, `Adidas-${subcategory.name}-Catalogue.pdf`)}
-                className="inline-flex items-center gap-1.5 px-4 py-2 bg-accent text-white text-sm font-semibold rounded-lg hover:bg-accent/90 transition-colors"
+                className="inline-flex items-center gap-1.5 px-4 py-2 bg-accent text-accent-foreground text-sm font-semibold rounded-lg hover:bg-accent/90 transition-colors"
               >
                 <Download size={13} />
                 Download Catalogue

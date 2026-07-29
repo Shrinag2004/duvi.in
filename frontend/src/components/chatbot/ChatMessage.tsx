@@ -27,7 +27,7 @@ export function ChatMessage({ message }: ChatMessageProps) {
         className={cn(
           "max-w-[80%] rounded-2xl px-4 py-2.5 text-sm leading-relaxed whitespace-pre-line",
           isUser
-            ? "bg-accent text-white rounded-br-sm"
+            ? "bg-accent text-accent-foreground rounded-br-sm"
             : "bg-surface text-text-primary rounded-bl-sm border border-border"
         )}
       >

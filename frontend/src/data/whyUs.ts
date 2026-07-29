@@ -1,5 +1,5 @@
 export const reasons: string[] = [
-  "200+ corporate clients across India",
+  "100+ corporate clients across India",
   "Dedicated account manager for every client",
   "100% on-time delivery guarantee",
   "Custom branding with 10+ print techniques",

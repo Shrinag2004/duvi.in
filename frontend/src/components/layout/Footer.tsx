@@ -158,7 +158,7 @@ function QuickQuoteForm() {
             type="button"
             onClick={handleSubmit(onSubmit)}
             aria-label="Submit quick quote request"
-            className="w-full py-2.5 bg-accent text-white text-sm font-semibold rounded-lg hover:bg-accent/90 transition-colors"
+            className="w-full py-2.5 bg-accent text-accent-foreground text-sm font-semibold rounded-lg hover:bg-accent/90 transition-colors"
           >
             Get a Quote
           </button>
@@ -184,7 +184,7 @@ export function Footer() {
               <span className="font-sans text-white/60 text-sm ml-1">Ventures</span>
             </Link>
             <p className="mt-4 text-white/70 text-sm leading-relaxed">
-              India&apos;s trusted partner for premium corporate gifting, new joiner kits, luxury CXO gifts, and event merchandise. Serving 200+ brands.
+              India&apos;s trusted partner for premium corporate gifting, new joiner kits, luxury CXO gifts, and event merchandise. Serving 100+ brands.
             </p>
             <div className="flex items-center gap-3 mt-6">
               {SOCIAL_LINKS.map(({ label, href, icon }) => (
@@ -194,7 +194,7 @@ export function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label={label}
-                  className="p-2 rounded-lg bg-white/10 hover:bg-accent/80 transition-colors text-white"
+                  className="p-2 rounded-lg bg-white/10 hover:bg-accent transition-colors text-white hover:text-accent-foreground"
                 >
                   {icon}
                 </a>

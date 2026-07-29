@@ -10,9 +10,9 @@ interface Stat {
 }
 
 const stats: Stat[] = [
-  { value: 200, suffix: "+", label: "Brands Served" },
-  { value: 500, suffix: "K+", label: "Gifts Delivered" },
-  { value: 8, suffix: "+", label: "Years of Excellence" },
+  { value: 100, suffix: "+", label: "Brands Served" },
+  { value: 1, suffix: "M+", label: "Products Delivered" },
+  { value: 17, suffix: "+", label: "Years of Excellence" },
   { value: 20, suffix: "+", label: "Cities Covered" },
 ];
 

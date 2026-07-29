@@ -1,6 +1,15 @@
 import { clsx, type ClassValue } from "clsx"
 import { twMerge } from "tailwind-merge"
 
+/**
+ * Canonical origin for the live site — the single source of truth for
+ * metadata, sitemap, robots and JSON-LD absolute URLs.
+ * Override per environment with NEXT_PUBLIC_SITE_URL (no trailing slash).
+ */
+export const SITE_URL = (
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://sdvventures.com"
+).replace(/\/$/, "")
+
 export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }

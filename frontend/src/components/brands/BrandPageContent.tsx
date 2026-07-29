@@ -129,8 +129,8 @@ export function BrandPageContent({
                 <div className={cn(
                   "p-5 rounded-2xl transition-all duration-300 group-hover:scale-105",
                   activeTab === "download-all"
-                    ? "bg-accent text-white"
-                    : "bg-accent/10 text-accent group-hover:bg-accent group-hover:text-white"
+                    ? "bg-accent text-accent-foreground"
+                    : "bg-accent/10 text-accent group-hover:bg-accent group-hover:text-accent-foreground"
                 )}>
                   <Download size={30} />
                 </div>

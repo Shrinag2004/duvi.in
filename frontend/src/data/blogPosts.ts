@@ -23,7 +23,7 @@ Third, the personalisation expectation. The consumer gifting market has trained 
 
 For B2B procurement teams, this creates both a challenge and an opportunity. Sourcing gifts that feel genuinely premium, that arrive on time, and that carry the brand with integrity requires a vendor who understands all three dimensions simultaneously.
 
-At SDV Ventures, we've seen this evolution firsthand across 200+ corporate clients. The briefs have become more specific, the expectations higher, and the results — when gifting is done right — more measurable than ever. Companies that invest in thoughtful gifting don't just make people happy. They build the kind of loyalty that shows up in retention rates, NPS scores, and referral pipelines.
+At SDV Ventures, we've seen this evolution firsthand across 100+ corporate clients. The briefs have become more specific, the expectations higher, and the results — when gifting is done right — more measurable than ever. Companies that invest in thoughtful gifting don't just make people happy. They build the kind of loyalty that shows up in retention rates, NPS scores, and referral pipelines.
 
 The question in 2026 is not whether corporate gifting matters. It's whether your gifting programme is intentional enough to matter.`,
     author: "Priya Sharma",

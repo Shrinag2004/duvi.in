@@ -44,8 +44,7 @@ export function SolutionsGrid() {
               <Link
                 href={`/solutions/${solution.slug}`}
                 aria-label={`Learn more about ${solution.title}`}
-                className="relative block w-full overflow-hidden"
-                style={{ aspectRatio: "2573 / 1160" }}
+                className="relative block w-full overflow-hidden aspect-[2573/1230]"
               >
                 <Image
                   src={solution.imagePath}

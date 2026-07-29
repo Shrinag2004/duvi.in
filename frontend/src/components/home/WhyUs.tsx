@@ -56,8 +56,8 @@ export function WhyUs() {
             />
             {/* Floating stat card */}
             <div className="absolute bottom-6 left-6 bg-white rounded-2xl shadow-xl p-5">
-              <p className="font-heading font-bold text-3xl text-primary">500K+</p>
-              <p className="text-text-muted text-sm mt-0.5">Gifts delivered across India</p>
+              <p className="font-heading font-bold text-3xl text-primary">1M+</p>
+              <p className="text-text-muted text-sm mt-0.5">Products delivered across India</p>
             </div>
           </motion.div>
         </div>

@@ -11,10 +11,11 @@
 @layer base {
   :root {
     /* ── SDV Ventures Brand Tokens ─────────────────────────────────── */
-    --sdv-primary: #1B3A5C;
+    --sdv-primary: #124A5B;
     --sdv-primary-foreground: #FFFFFF;
-    --sdv-accent: #C47B1E;
-    --sdv-accent-foreground: #FFFFFF;
+    --sdv-accent: #FAAC40;
+    /* Dark teal on amber = 5.1:1 (WCAG AA). White would only reach 1.9:1. */
+    --sdv-accent-foreground: #124A5B;
     --sdv-background: #FFFFFF;
     --sdv-surface: #F6F3EE;
     --sdv-text-primary: #111827;
@@ -30,19 +31,19 @@
     --card-foreground: 222 47% 11%;
     --popover: 0 0% 100%;
     --popover-foreground: 222 47% 11%;
-    --primary: 213 53% 23%;
+    --primary: 194 67% 21%;
     --primary-foreground: 0 0% 100%;
     --secondary: 36 24% 94%;
-    --secondary-foreground: 213 53% 23%;
+    --secondary-foreground: 194 67% 21%;
     --muted: 36 24% 94%;
     --muted-foreground: 215 16% 47%;
-    --accent: 36 90% 90%;
-    --accent-foreground: 30 60% 30%;
+    --accent: 35 95% 90%;
+    --accent-foreground: 194 67% 21%;
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
     --border: 36 18% 87%;
     --input: 36 18% 87%;
-    --ring: 213 53% 23%;
+    --ring: 194 67% 21%;
     --radius: 0.75rem;
   }
 

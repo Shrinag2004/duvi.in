@@ -172,7 +172,7 @@ export default function ContactPage() {
 
               {/* Trust badge */}
               <div className="mt-10 p-5 rounded-2xl border border-border bg-surface">
-                <p className="font-heading font-semibold text-text-primary text-sm mb-1">Trusted by 200+ brands</p>
+                <p className="font-heading font-semibold text-text-primary text-sm mb-1">Trusted by 100+ brands</p>
                 <p className="text-text-muted text-xs leading-relaxed">
                   From startups to Fortune 500s — we deliver on time, every time. Our team will respond to your enquiry within 24 hours.
                 </p>

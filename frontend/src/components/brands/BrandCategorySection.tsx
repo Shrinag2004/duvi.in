@@ -112,7 +112,7 @@ export function BrandCategorySection({
         {category.cataloguePdf && (
           <a
             {...catalogueLinkProps(category.cataloguePdf, `Adidas-${category.name}-Catalogue.pdf`)}
-            className="inline-flex items-center gap-2 px-5 py-2.5 border border-accent text-accent font-semibold text-sm rounded-xl hover:bg-accent hover:text-white transition-all flex-shrink-0"
+            className="inline-flex items-center gap-2 px-5 py-2.5 border border-accent text-accent font-semibold text-sm rounded-xl hover:bg-accent hover:text-accent-foreground transition-all flex-shrink-0"
           >
             <Download size={14} />
             Download {category.name} Catalogue

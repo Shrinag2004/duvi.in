@@ -50,7 +50,7 @@ export function BenefitsGrid() {
                 transition={{ duration: 0.4, delay: i * 0.05 }}
                 className="flex items-start gap-4 p-6 rounded-2xl border border-border bg-background shadow-md hover:shadow-xl transition-shadow group"
               >
-                <span className="mt-0.5 p-3 rounded-xl bg-accent/10 text-accent group-hover:bg-accent group-hover:text-white transition-colors shrink-0">
+                <span className="mt-0.5 p-3 rounded-xl bg-accent/10 text-accent group-hover:bg-accent group-hover:text-accent-foreground transition-colors shrink-0">
                   <Icon size={20} aria-hidden="true" />
                 </span>
                 <div>

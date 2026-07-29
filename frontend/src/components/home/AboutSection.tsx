@@ -27,8 +27,8 @@ export function AboutSection() {
               className="object-cover"
             />
             {/* Accent tag */}
-            <div className="absolute top-6 left-6 bg-accent text-white text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full">
-              Since 2016
+            <div className="absolute top-6 left-6 bg-accent text-accent-foreground text-xs font-bold uppercase tracking-widest px-4 py-2 rounded-full">
+              Since 2009
             </div>
           </motion.div>
 
@@ -42,7 +42,7 @@ export function AboutSection() {
           >
             <SectionHeader
               label="About Us"
-              title="Gifting Excellence, Built Over 8+ Years"
+              title="Gifting Excellence, Built Over 17+ Years"
               centered={false}
             />
 
@@ -51,7 +51,7 @@ export function AboutSection() {
                 SDV Ventures was founded with one belief: that a well-chosen gift, delivered at the right moment, has the power to transform a professional relationship.
               </p>
               <p>
-                Over 8 years, we have partnered with 200+ organisations — from fast-growing startups to Fortune 500 enterprises — to design and deliver gifting experiences that reflect their brand values and make recipients feel genuinely valued.
+                Over 17 years, we have partnered with 100+ organisations — from fast-growing startups to Fortune 500 enterprises — to design and deliver gifting experiences that reflect their brand values and make recipients feel genuinely valued.
               </p>
               <p>
                 Our team of gifting consultants, designers, and logistics specialists work together to ensure every order — whether it&apos;s 25 kits or 25,000 — meets the same standard of precision and care.
@@ -60,9 +60,9 @@ export function AboutSection() {
 
             <div className="mt-8 grid grid-cols-3 gap-6">
               {[
-                { value: "200+", label: "Brands Served" },
-                { value: "8+", label: "Years Experience" },
-                { value: "500K+", label: "Gifts Delivered" },
+                { value: "100+", label: "Brands Served" },
+                { value: "17+", label: "Years Experience" },
+                { value: "1M+", label: "Products Delivered" },
               ].map((stat) => (
                 <div key={stat.label} className="text-center">
                   <p className="font-heading font-bold text-2xl text-primary">{stat.value}</p>

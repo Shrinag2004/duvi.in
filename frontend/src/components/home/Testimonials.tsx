@@ -71,9 +71,6 @@ export function Testimonials() {
                     </div>
                     <div>
                       <p className="font-semibold text-text-primary text-sm">{t.name}</p>
-                      <p className="text-text-muted text-xs">
-                        {t.role}, {t.company}
-                      </p>
                     </div>
                   </div>
                 </div>

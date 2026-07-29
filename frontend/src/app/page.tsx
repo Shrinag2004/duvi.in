@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "SDV Ventures — Premium Corporate Gifting & Event Management",
     description:
-      "Trusted by 200+ brands. New joiner kits, luxury CXO gifts, swag packs, conference merchandise, and more.",
+      "Trusted by 100+ brands. New joiner kits, luxury CXO gifts, swag packs, conference merchandise, and more.",
     type: "website",
   },
 };

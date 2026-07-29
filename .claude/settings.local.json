@@ -48,7 +48,11 @@
       "Bash(curl -s -o /dev/null -w \"adidas-2: %{http_code}\\\\n\" http://localhost:3000/corporate-gifting/brands/adidas-2)",
       "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; cd \"C:\\\\Users\\\\Vaibhav\\\\OneDrive\\\\Desktop\\\\sdv-corporate\\\\frontend\"; & \"C:\\\\Program Files\\\\nodejs\\\\node.exe\" \".\\\\node_modules\\\\typescript\\\\bin\\\\tsc\" --noEmit 2>&1 | Select-Object -First 40)",
       "WebSearch",
-      "WebFetch(domain:unsplash.com)"
+      "WebFetch(domain:unsplash.com)",
+      "Bash(curl -s -o /dev/null -w \"status=%{http_code} type=%{content_type} size=%{size_download}\\\\n\" \"http://localhost:3000/_next/image?url=%2Fimages%2Fsolutions%2Fsolution-new-joiner-kit.jpeg&w=640&q=75\")",
+      "Bash(curl -s -o /dev/null -w \"raw status=%{http_code} type=%{content_type} size=%{size_download}\\\\n\" \"http://localhost:3000/images/solutions/solution-new-joiner-kit.jpeg\")",
+      "Bash(cd \"C:/Users/Vaibhav/OneDrive/Desktop/sdv-corporate/frontend\" && echo \"=== corporate-gifting images ===\" && grep -o 'solution-[a-z-]*\\\\.jpeg' /tmp/cg2.html | sort -u | wc -l && echo \"=== uniforms fallback still intact ===\" && curl -s \"http://localhost:3000/uniforms\" -o /tmp/un.html && echo \"gradient overlays: $\\(grep -o 'bg-gradient-to-br' /tmp/un.html | wc -l\\)\" && echo \"'Get Catalogue' buttons: $\\(grep -o '>Get Catalogue<' /tmp/un.html | wc -l\\)\" && echo \"headings: $\\(grep -oc 'Corporate Uniforms' /tmp/un.html\\)\")",
+      "Bash(PYTHONIOENCODING=utf-8 python -c ' *)"
     ]
   }
 }
