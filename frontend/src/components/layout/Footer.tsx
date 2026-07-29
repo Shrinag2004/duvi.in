@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Phone, Mail, MapPin } from "lucide-react";
+import { Phone, Mail, MapPin, AlertCircle } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -71,16 +71,18 @@ type QuoteFormValues = z.infer<typeof quoteSchema>;
 // ── Sub-component: Quick Quote Form ───────────────────────────────────────
 function QuickQuoteForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [sendError, setSendError] = useState<string | null>(null);
 
   const {
     register,
     handleSubmit,
     reset,
-    formState: { errors },
+    formState: { errors, isSubmitting },
   } = useForm<QuoteFormValues>({ resolver: zodResolver(quoteSchema) });
 
   const onSubmit = async (data: QuoteFormValues) => {
     try {
+      setSendError(null);
       await emailjs.send(
         process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!,
         process.env.NEXT_PUBLIC_EMAILJS_QUICK_TEMPLATE_ID!,
@@ -94,7 +96,7 @@ function QuickQuoteForm() {
       setSubmitted(true);
       reset();
     } catch {
-      // silent fail — user can use the full contact form
+      setSendError("Couldn't send that request. Please email us at");
     }
   };
 
@@ -154,13 +156,33 @@ function QuickQuoteForm() {
             )}
           </div>
 
+          {sendError && (
+            <div
+              role="alert"
+              className="flex items-start gap-2 p-2.5 rounded-lg bg-red-500/10 border border-red-500/20"
+            >
+              <AlertCircle
+                size={14}
+                className="text-red-400 mt-0.5 shrink-0"
+                aria-hidden="true"
+              />
+              <p className="text-red-400 text-xs leading-relaxed">
+                {sendError}{" "}
+                <a href={CONTACT.email.href} className="underline hover:text-red-300">
+                  {CONTACT.email.label}
+                </a>
+              </p>
+            </div>
+          )}
+
           <button
             type="button"
             onClick={handleSubmit(onSubmit)}
+            disabled={isSubmitting}
             aria-label="Submit quick quote request"
-            className="w-full py-2.5 bg-accent text-accent-foreground text-sm font-semibold rounded-lg hover:bg-accent/90 transition-colors"
+            className="w-full py-2.5 bg-accent text-accent-foreground text-sm font-semibold rounded-lg hover:bg-accent/90 transition-colors disabled:opacity-60"
           >
-            Get a Quote
+            {isSubmitting ? "Sending…" : "Get a Quote"}
           </button>
         </div>
       )}
