@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_DEFAULTS } from "@/lib/utils";
 import Image from "next/image";
 import Link from "next/link";
 import { Clock, User } from "lucide-react";
@@ -14,9 +15,10 @@ export const metadata: Metadata = {
     title: "Blog | SDV Ventures",
     description:
       "Expert insights on corporate gifting — trends, strategy, sustainability, and more from SDV Ventures.",
-    type: "website",
+    ...OG_DEFAULTS,
+    url: "/blog",
   },
-  alternates: { canonical: "https://sdvventures.com/blog" },
+  alternates: { canonical: "/blog" },
 };
 
 const categoryColors: Record<string, string> = {

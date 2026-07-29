@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_DEFAULTS } from "@/lib/utils";
 import { SolutionPageContent } from "@/components/shared/SolutionPageContent";
 import { solutionDetails } from "@/data/solutionDetails";
 
@@ -12,9 +13,10 @@ export function generateMetadata(): Metadata {
     openGraph: {
       title: "Customised T-Shirts | SDV Ventures",
       description: detail.metaDescription,
-      type: "website",
+      ...OG_DEFAULTS,
+      url: `/solutions/${SLUG}`,
     },
-    alternates: { canonical: `https://sdvventures.com/solutions/${SLUG}` },
+    alternates: { canonical: `/solutions/${SLUG}` },
   };
 }
 

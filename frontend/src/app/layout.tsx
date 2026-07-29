@@ -14,7 +14,9 @@ const organizationSchema = {
   description:
     "India's trusted partner for premium corporate gifting, new joiner kits, luxury CXO gifts, swag packs, and event merchandise.",
   url: SITE_URL,
-  logo: `${SITE_URL}/logo.png`,
+  // NOTE: `logo` is omitted deliberately — there is no logo asset in public/
+  // yet, and pointing Google's structured-data crawler at a 404 is worse than
+  // leaving the field out. Add public/logo.png, then restore it here.
   telephone: "+91-88840-00789",
   email: "design@duvi.in",
   address: {

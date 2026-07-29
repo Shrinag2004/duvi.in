@@ -52,7 +52,12 @@
       "Bash(curl -s -o /dev/null -w \"status=%{http_code} type=%{content_type} size=%{size_download}\\\\n\" \"http://localhost:3000/_next/image?url=%2Fimages%2Fsolutions%2Fsolution-new-joiner-kit.jpeg&w=640&q=75\")",
       "Bash(curl -s -o /dev/null -w \"raw status=%{http_code} type=%{content_type} size=%{size_download}\\\\n\" \"http://localhost:3000/images/solutions/solution-new-joiner-kit.jpeg\")",
       "Bash(cd \"C:/Users/Vaibhav/OneDrive/Desktop/sdv-corporate/frontend\" && echo \"=== corporate-gifting images ===\" && grep -o 'solution-[a-z-]*\\\\.jpeg' /tmp/cg2.html | sort -u | wc -l && echo \"=== uniforms fallback still intact ===\" && curl -s \"http://localhost:3000/uniforms\" -o /tmp/un.html && echo \"gradient overlays: $\\(grep -o 'bg-gradient-to-br' /tmp/un.html | wc -l\\)\" && echo \"'Get Catalogue' buttons: $\\(grep -o '>Get Catalogue<' /tmp/un.html | wc -l\\)\" && echo \"headings: $\\(grep -oc 'Corporate Uniforms' /tmp/un.html\\)\")",
-      "Bash(PYTHONIOENCODING=utf-8 python -c ' *)"
+      "Bash(PYTHONIOENCODING=utf-8 python -c ' *)",
+      "Bash(node -e \"const s=require\\('sharp'\\);s\\('public/images/solutions/solution-luxury-gifting.jpeg'\\).metadata\\(\\).then\\(m=>console.log\\(m.width+'x'+m.height\\)\\).catch\\(e=>console.log\\('sharp NA'\\)\\)\")",
+      "Bash(node -e ' *)",
+      "Bash(node \"C:/Users/Vaibhav/AppData/Local/Temp/claude/C--Users-Vaibhav-OneDrive-Desktop-sdv-corporate/dcff57c8-ad81-4b06-b9f8-b65dcf397d3d/scratchpad/fix-meta.js\" src/app)",
+      "Bash(git --no-pager diff --stat)",
+      "Bash(git --no-pager diff src/app/about-us/page.tsx src/app/solutions/swag-packs/page.tsx)"
     ]
   }
 }

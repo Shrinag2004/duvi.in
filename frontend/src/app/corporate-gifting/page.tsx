@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_DEFAULTS } from "@/lib/utils";
 import { PageHero } from "@/components/shared/PageHero";
 import { CategoryTile } from "@/components/shared/CategoryTile";
 import { CTASection } from "@/components/home/CTASection";
@@ -13,7 +14,8 @@ export const metadata: Metadata = {
     title: "Corporate Gifting Solutions — SDV Ventures",
     description:
       "New joiner kits, curated gift boxes, luxury gifting, sustainable gifts & custom projects. Trusted by 100+ brands.",
-    type: "website",
+    ...OG_DEFAULTS,
+    url: "/corporate-gifting",
   },
   alternates: {
     canonical: "/corporate-gifting",

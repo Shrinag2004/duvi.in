@@ -26,8 +26,8 @@ export function WhyUs() {
               {reasons.map((reason, i) => (
                 <motion.div
                   key={reason}
-                  initial={{ opacity: 0, x: -16 }}
-                  whileInView={{ opacity: 1, x: 0 }}
+                  initial={{ opacity: 0, y: 16 }}
+                  whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.35, delay: i * 0.04 }}
                   className="flex items-start gap-3"
@@ -41,8 +41,8 @@ export function WhyUs() {
 
           {/* Right — image */}
           <motion.div
-            initial={{ opacity: 0, x: 24 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 24 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
             className="relative h-[480px] rounded-2xl overflow-hidden shadow-xl bg-primary/10"

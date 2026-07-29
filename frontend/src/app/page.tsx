@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_DEFAULTS } from "@/lib/utils";
 import { VerticalSplitHero } from "@/components/home/VerticalSplitHero";
 import { ClientLogos } from "@/components/home/ClientLogos";
 import { SolutionsGrid } from "@/components/home/SolutionsGrid";
@@ -22,8 +23,10 @@ export const metadata: Metadata = {
     title: "SDV Ventures — Premium Corporate Gifting & Event Management",
     description:
       "Trusted by 100+ brands. New joiner kits, luxury CXO gifts, swag packs, conference merchandise, and more.",
-    type: "website",
+    ...OG_DEFAULTS,
+    url: "/",
   },
+  alternates: { canonical: "/" },
 };
 
 export default function HomePage() {

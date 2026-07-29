@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_DEFAULTS } from "@/lib/utils";
 import { PageHero } from "@/components/shared/PageHero";
 import { CTASection } from "@/components/home/CTASection";
 
@@ -10,9 +11,10 @@ export const metadata: Metadata = {
     title: "Terms of Use | SDV Ventures",
     description:
       "Read the Terms of Use for SDV Ventures. Understand your rights and responsibilities when using our website.",
-    type: "website",
+    ...OG_DEFAULTS,
+    url: "/terms",
   },
-  alternates: { canonical: "https://sdvventures.com/terms" },
+  alternates: { canonical: "/terms" },
 };
 
 const sections = [

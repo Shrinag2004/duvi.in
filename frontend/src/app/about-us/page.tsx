@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_DEFAULTS } from "@/lib/utils";
 import Image from "next/image";
 import { CheckCircle2, ShieldCheck, Users, Sparkles } from "lucide-react";
 import { PageHero } from "@/components/shared/PageHero";
@@ -24,9 +25,10 @@ export const metadata: Metadata = {
     title: "About Us | SDV Ventures",
     description:
       "Custom apparels, uniforms and gifting solutions. In the garment industry since 2009, with a pan-India customer base.",
-    type: "website",
+    ...OG_DEFAULTS,
+    url: "/about-us",
   },
-  alternates: { canonical: "https://sdvventures.com/about-us" },
+  alternates: { canonical: "/about-us" },
 };
 
 const stats = [

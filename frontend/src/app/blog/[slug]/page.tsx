@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_DEFAULTS } from "@/lib/utils";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import Link from "next/link";
@@ -23,11 +24,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title: post.title,
     description: post.excerpt,
     openGraph: {
+      ...OG_DEFAULTS,
       title: `${post.title} | SDV Ventures Blog`,
       description: post.excerpt,
+      // Overrides the shared default: this route is an article, not a page.
       type: "article",
+      url: `/blog/${post.slug}`,
     },
-    alternates: { canonical: `https://sdvventures.com/blog/${post.slug}` },
+    alternates: { canonical: `/blog/${post.slug}` },
   };
 }
 

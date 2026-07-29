@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_DEFAULTS } from "@/lib/utils";
 import { PageHero } from "@/components/shared/PageHero";
 import { CategoryTile } from "@/components/shared/CategoryTile";
 import { CTASection } from "@/components/home/CTASection";
@@ -12,7 +13,8 @@ export const metadata: Metadata = {
     title: "Uniforms & Custom Apparel — SDV Ventures",
     description:
       "Corporate, medical, school, hospitality & industrial uniforms. Varsity jackets, promotional tees, sublimation printing & more.",
-    type: "website",
+    ...OG_DEFAULTS,
+    url: "/uniforms",
   },
   alternates: {
     canonical: "/uniforms",

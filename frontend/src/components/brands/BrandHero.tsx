@@ -89,8 +89,8 @@ export function BrandHero({ brand, section, sectionLabel }: BrandHeroProps) {
 
           {/* Stats */}
           <motion.div
-            initial={{ opacity: 0, x: 20 }}
-            animate={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
             className="flex-shrink-0 grid grid-cols-3 md:grid-cols-1 gap-3 w-full md:w-auto"
           >

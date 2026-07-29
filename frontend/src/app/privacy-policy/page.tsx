@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_DEFAULTS } from "@/lib/utils";
 import { PageHero } from "@/components/shared/PageHero";
 import { CTASection } from "@/components/home/CTASection";
 
@@ -9,9 +10,10 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Privacy Policy | SDV Ventures",
     description: "Learn how SDV Ventures collects, uses, and protects your personal information.",
-    type: "website",
+    ...OG_DEFAULTS,
+    url: "/privacy-policy",
   },
-  alternates: { canonical: "https://sdvventures.com/privacy-policy" },
+  alternates: { canonical: "/privacy-policy" },
 };
 
 const sections = [

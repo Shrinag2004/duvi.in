@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_DEFAULTS } from "@/lib/utils";
 import { Mail, MapPin, Phone, Clock, User, ExternalLink } from "lucide-react";
 import { PageHero } from "@/components/shared/PageHero";
 import { QuoteForm } from "@/components/shared/QuoteForm";
@@ -12,9 +13,10 @@ export const metadata: Metadata = {
     title: "Contact Us | SDV Ventures",
     description:
       "Get in touch with SDV Ventures for corporate gifting, bulk orders, and bespoke solutions.",
-    type: "website",
+    ...OG_DEFAULTS,
+    url: "/contact-us",
   },
-  alternates: { canonical: "https://sdvventures.com/contact-us" },
+  alternates: { canonical: "/contact-us" },
 };
 
 const offices = [

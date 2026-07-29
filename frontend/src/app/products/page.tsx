@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { OG_DEFAULTS } from "@/lib/utils";
 import { PageHero } from "@/components/shared/PageHero";
 import { ProductCategories } from "@/components/home/ProductCategories";
 import { QuoteForm } from "@/components/shared/QuoteForm";
@@ -11,9 +12,10 @@ export const metadata: Metadata = {
     title: "Products | SDV Ventures",
     description:
       "17 categories of premium corporate gifts — browse our full range and request a custom quote.",
-    type: "website",
+    ...OG_DEFAULTS,
+    url: "/products",
   },
-  alternates: { canonical: "https://sdvventures.com/products" },
+  alternates: { canonical: "/products" },
 };
 
 export default function ProductsPage() {
