@@ -28,3 +28,7 @@ SDV Group Company profile OB (1).pdf
 # frontend/public/images/uniforms/ and are the ones that get deployed
 Uniform/
 WhatsApp Image*.jpeg
+
+# static export output + packaged upload bundle (rebuild with: npm run build:static)
+frontend/out/
+dist/
