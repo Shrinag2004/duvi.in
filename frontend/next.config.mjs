@@ -3,7 +3,8 @@
  *
  *   npm run build            → Vercel. Full Next.js: on-the-fly AVIF/WebP image
  *                              optimisation and HTTP headers served by Vercel.
- *   npm run build:static     → Hostinger. Plain HTML/CSS/JS in out/, uploadable
+ *   npm run build:static     → MilesWeb Cloud (cPanel/Apache). Plain
+ *                              HTML/CSS/JS in out/, uploadable
  *                              to any web host. Apache serves it; the headers
  *                              below are reproduced in out/.htaccess instead,
  *                              because next.config headers() has no effect once

@@ -1,12 +1,14 @@
 # ═══════════════════════════════════════════════════════════════════════════
-#  SDV Ventures — Apache configuration for static hosting (Hostinger)
+#  SDV Ventures — Apache configuration for static hosting
+#  (MilesWeb Cloud / cPanel, or any Apache host)
 #
 #  This file replaces the HTTP headers that next.config.mjs serves on Vercel.
 #  A statically exported site has no Node server, so Apache must send them.
 #
 #  Upload this file alongside index.html inside public_html.
-#  Do NOT force HTTPS here — use hPanel's own "Force HTTPS" toggle, which is
-#  only safe to switch on after the SSL certificate has finished issuing.
+#  Do NOT force HTTPS here — use cPanel's own "Force HTTPS Redirect" toggle
+#  in the Domains section. That is only safe to switch on once the SSL
+#  certificate has finished issuing.
 # ═══════════════════════════════════════════════════════════════════════════
 
 # ── Custom 404 page ────────────────────────────────────────────────────────
