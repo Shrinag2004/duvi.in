@@ -4,9 +4,9 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { useState } from "react";
-import emailjs from "@emailjs/browser";
 import { Send, CheckCircle, AlertCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { sendEnquiry, failureMessage, CONTACT_EMAIL } from "@/lib/email";
 
 const schema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters"),
@@ -17,6 +17,8 @@ const schema = z.object({
   quantity: z.string().min(1, "Please select an approximate quantity"),
   budget: z.string().optional(),
   message: z.string().min(10, "Message must be at least 10 characters"),
+  /* Honeypot — hidden from people, so anything here came from a bot. */
+  website: z.string().optional(),
 });
 
 type FormData = z.infer<typeof schema>;
@@ -71,29 +73,27 @@ export function QuoteForm({ dark = false }: QuoteFormProps) {
   } = useForm<FormData>({ resolver: zodResolver(schema) });
 
   const onSubmit = async (data: FormData) => {
-    try {
-      setSendError(null);
-      await emailjs.send(
-        process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!,
-        process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID!,
-        {
-          from_name: data.name,
-          company: data.company,
-          reply_to: data.email,
-          phone: data.phone,
-          category: data.category,
-          quantity: data.quantity,
-          budget: data.budget || "Not specified",
-          message: data.message,
-        },
-        process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!
-      );
+    setSendError(null);
+    const result = await sendEnquiry(
+      "quote",
+      {
+        from_name: data.name,
+        company: data.company,
+        reply_to: data.email,
+        phone: data.phone,
+        category: data.category,
+        quantity: data.quantity,
+        budget: data.budget || "Not specified",
+        message: data.message,
+      },
+      data.website
+    );
+
+    if (result.ok) {
       setSubmitted(true);
       reset();
-    } catch {
-      setSendError(
-        "Something went wrong sending your request. Please email us directly at design@duvi.in"
-      );
+    } else {
+      setSendError(failureMessage(result.reason));
     }
   };
 
@@ -259,10 +259,34 @@ export function QuoteForm({ dark = false }: QuoteFormProps) {
         {errors.message && <p className={errorCls}>{errors.message.message}</p>}
       </div>
 
+      {/* Honeypot: positioned off-screen rather than display:none, which some
+          bots detect and skip. Hidden from assistive tech and tab order. */}
+      <div className="absolute left-[-9999px] top-auto w-px h-px overflow-hidden" aria-hidden="true">
+        <label htmlFor="qf-website">Do not fill this in</label>
+        <input
+          id="qf-website"
+          type="text"
+          tabIndex={-1}
+          autoComplete="off"
+          {...register("website")}
+        />
+      </div>
+
       {sendError && (
-        <div className="flex items-start gap-2 p-3 rounded-xl bg-red-500/10 border border-red-500/20">
+        <div
+          role="alert"
+          className="flex items-start gap-2 p-3 rounded-xl bg-red-500/10 border border-red-500/20"
+        >
           <AlertCircle size={16} className="text-red-400 mt-0.5 shrink-0" aria-hidden="true" />
-          <p className="text-red-400 text-xs leading-relaxed">{sendError}</p>
+          <p className="text-red-400 text-xs leading-relaxed">
+            {sendError}{" "}
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="underline font-semibold hover:text-red-300"
+            >
+              {CONTACT_EMAIL}
+            </a>
+          </p>
         </div>
       )}
 

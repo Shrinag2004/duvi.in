@@ -6,8 +6,8 @@ import { Phone, Mail, MapPin, AlertCircle } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
-import emailjs from "@emailjs/browser";
 import { solutions } from "@/data/solutions";
+import { sendEnquiry, failureMessage } from "@/lib/email";
 
 // ── Contact details ────────────────────────────────────────────────────────
 const CONTACT = {
@@ -64,6 +64,8 @@ const quoteSchema = z.object({
   name: z.string().min(2, "Name is required"),
   email: z.string().email("Enter a valid email"),
   category: z.string().min(1, "Please select a category"),
+  /* Honeypot — hidden from people, so anything here came from a bot. */
+  website: z.string().optional(),
 });
 
 type QuoteFormValues = z.infer<typeof quoteSchema>;
@@ -81,22 +83,22 @@ function QuickQuoteForm() {
   } = useForm<QuoteFormValues>({ resolver: zodResolver(quoteSchema) });
 
   const onSubmit = async (data: QuoteFormValues) => {
-    try {
-      setSendError(null);
-      await emailjs.send(
-        process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID!,
-        process.env.NEXT_PUBLIC_EMAILJS_QUICK_TEMPLATE_ID!,
-        {
-          from_name: data.name,
-          reply_to: data.email,
-          category: data.category,
-        },
-        process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY!
-      );
+    setSendError(null);
+    const result = await sendEnquiry(
+      "quick",
+      {
+        from_name: data.name,
+        reply_to: data.email,
+        category: data.category,
+      },
+      data.website
+    );
+
+    if (result.ok) {
       setSubmitted(true);
       reset();
-    } catch {
-      setSendError("Couldn't send that request. Please email us at");
+    } else {
+      setSendError(failureMessage(result.reason));
     }
   };
 
@@ -154,6 +156,22 @@ function QuickQuoteForm() {
             {errors.category && (
               <p className="mt-1 text-xs text-accent/90">{errors.category.message}</p>
             )}
+          </div>
+
+          {/* Honeypot: off-screen rather than display:none, which some bots
+              detect and skip. Hidden from assistive tech and tab order. */}
+          <div
+            className="absolute left-[-9999px] top-auto w-px h-px overflow-hidden"
+            aria-hidden="true"
+          >
+            <label htmlFor="fq-website">Do not fill this in</label>
+            <input
+              id="fq-website"
+              type="text"
+              tabIndex={-1}
+              autoComplete="off"
+              {...register("website")}
+            />
           </div>
 
           {sendError && (
