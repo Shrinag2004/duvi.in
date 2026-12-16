@@ -2,6 +2,7 @@
 
 import { useState, useEffect, useRef } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import {
@@ -106,6 +107,16 @@ export function Navbar() {
 
             {/* Logo */}
             <Link href="/" aria-label="SDV Ventures home" className="flex items-center gap-2">
+              {/* alt="" — decorative; the wordmark beside it names the brand
+                  and the link already has an aria-label. */}
+              <Image
+                src="/logo.png"
+                alt=""
+                width={36}
+                height={36}
+                priority
+                className="h-9 w-9 shrink-0"
+              />
               <span className="font-heading font-bold text-primary text-xl leading-none">
                 SDV<span className="text-accent">.</span>
               </span>

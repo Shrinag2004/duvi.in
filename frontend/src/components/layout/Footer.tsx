@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Phone, Mail, MapPin, AlertCircle } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -217,11 +218,22 @@ export function Footer() {
 
           {/* Col 1 — Brand */}
           <div>
-            <Link href="/" aria-label="SDV Ventures home">
-              <span className="font-heading font-bold text-2xl text-white leading-none">
-                SDV<span className="text-accent">.</span>
+            <Link href="/" aria-label="SDV Ventures home" className="flex items-center gap-2.5">
+              {/* alt="" — the wordmark beside it already names the brand, and
+                  the link carries its own aria-label. */}
+              <Image
+                src="/logo.png"
+                alt=""
+                width={40}
+                height={40}
+                className="h-10 w-10 shrink-0"
+              />
+              <span>
+                <span className="font-heading font-bold text-2xl text-white leading-none">
+                  SDV<span className="text-accent">.</span>
+                </span>
+                <span className="font-sans text-white/60 text-sm ml-1">Ventures</span>
               </span>
-              <span className="font-sans text-white/60 text-sm ml-1">Ventures</span>
             </Link>
             <p className="mt-4 text-white/70 text-sm leading-relaxed">
               India&apos;s trusted partner for premium corporate gifting, new joiner kits, luxury CXO gifts, and event merchandise. Serving 100+ brands.

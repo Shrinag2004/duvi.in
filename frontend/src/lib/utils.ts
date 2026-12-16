@@ -7,7 +7,7 @@ import { twMerge } from "tailwind-merge"
  * Override per environment with NEXT_PUBLIC_SITE_URL (no trailing slash).
  */
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://sdvventures.com"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://duvi.in"
 ).replace(/\/$/, "")
 
 /**
@@ -28,11 +28,12 @@ export const OG_DEFAULTS = {
   locale: "en_IN",
   images: [
     {
-      // Placeholder until a purpose-built 1200x630 share card exists.
-      url: "/images/solutions/solution-luxury-gifting.jpeg",
-      width: 2573,
-      height: 1230,
-      alt: "SDV Ventures premium corporate gifting",
+      // Purpose-built share card: the SDV mark, wordmark and domain on the
+      // brand navy. 1200x630 is the size WhatsApp, LinkedIn and X expect.
+      url: "/og-image.png",
+      width: 1200,
+      height: 630,
+      alt: "SDV Ventures — premium corporate gifting and custom apparel",
     },
   ],
 }

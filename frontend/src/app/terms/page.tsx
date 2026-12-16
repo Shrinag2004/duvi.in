@@ -21,7 +21,7 @@ const sections = [
   {
     title: "1. Acceptance of Terms",
     content: [
-      "By accessing or using the SDV Ventures website (sdvventures.com), you agree to be bound by these Terms of Use and all applicable laws and regulations. If you do not agree with any part of these terms, you are prohibited from using our website.",
+      "By accessing or using the SDV Ventures website (duvi.in), you agree to be bound by these Terms of Use and all applicable laws and regulations. If you do not agree with any part of these terms, you are prohibited from using our website.",
       "These Terms of Use apply to all visitors, users, and others who access or use our website or services. We reserve the right to update these terms at any time without prior notice.",
     ],
   },
