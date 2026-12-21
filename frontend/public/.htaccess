@@ -11,6 +11,25 @@
 #  certificate has finished issuing.
 # ═══════════════════════════════════════════════════════════════════════════
 
+# ── Retired catalogue URLs ─────────────────────────────────────────────────
+# The brand catalogue pages and their PDF downloads have been removed, but
+# they were listed in an earlier sitemap, so search engines and old links
+# may still point at them. Send those visitors to the contact page rather
+# than a 404. 301 tells Google the move is permanent so the old URLs drop
+# out of the index.
+#
+# These rules must come before everything else: once a request is served,
+# it is too late to redirect it.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # /corporate-gifting/brands/... and /uniforms/brands/...
+  RewriteRule ^(corporate-gifting|uniforms)/brands(/.*)?$ /contact-us/ [R=301,L]
+
+  # Any catalogue PDF that was served from /pdfs/
+  RewriteRule ^pdfs(/.*)?$ /contact-us/ [R=301,L]
+</IfModule>
+
 # ── Custom 404 page ────────────────────────────────────────────────────────
 ErrorDocument 404 /404.html
 

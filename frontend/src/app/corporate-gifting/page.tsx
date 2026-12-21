@@ -71,9 +71,6 @@ export default function CorporateGiftingPage() {
         </div>
       </section>
 
-      {/* Temporarily hidden — restore when brand logo assets are ready.
-          <BrandsSection section="corporate-gifting" /> */}
-
       <CTASection />
     </>
   );

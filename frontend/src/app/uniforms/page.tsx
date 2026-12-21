@@ -92,9 +92,6 @@ export default function UniformsPage() {
         </div>
       </section>
 
-      {/* Temporarily hidden — restore when brand logo assets are ready.
-          <BrandsSection section="uniforms" /> */}
-
       <CTASection />
     </>
   );
