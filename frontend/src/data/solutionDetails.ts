@@ -3,6 +3,7 @@ import type { SolutionDetail } from "@/types";
 export const solutionDetails: SolutionDetail[] = [
   {
     slug: "new-joiner-kits",
+    overviewHeading: "What Is a New Joiner Kit?",
     metaDescription:
       "SDV Ventures crafts premium new joiner kits that make every first day unforgettable. Custom-branded, thoughtfully curated for Indian corporates.",
     heroSubtitle: "Turn every first day into a moment your new hires will never forget.",
@@ -30,6 +31,7 @@ export const solutionDetails: SolutionDetail[] = [
   },
   {
     slug: "curated-gift-boxes",
+    overviewHeading: "What Is a Curated Gift Box?",
     metaDescription:
       "Premium curated gift boxes for every corporate occasion — festivals, milestones, client gifting, and more. Handpicked by SDV Ventures' experts.",
     heroSubtitle: "Handpicked premium gifts, elegantly presented for every corporate occasion.",
@@ -57,6 +59,7 @@ export const solutionDetails: SolutionDetail[] = [
   },
   {
     slug: "customised-tshirts",
+    overviewHeading: "What Is Customised Apparel?",
     metaDescription:
       "Premium custom-branded T-shirts, polos, and hoodies for corporate teams. 10+ print techniques, full size range, MOQ 50 units. SDV Ventures.",
     heroSubtitle: "Premium branded apparel your team will wear with genuine pride.",
@@ -84,6 +87,7 @@ export const solutionDetails: SolutionDetail[] = [
   },
   {
     slug: "swag-packs",
+    overviewHeading: "What Is The Unified Pack?",
     metaDescription:
       "Branded swag packs for startups, enterprises, and product launches. From 100 to 10,000 units, SDV Ventures manages the full production cycle.",
     heroSubtitle: "Branded merchandise packs that employees and clients actually love.",
@@ -111,6 +115,7 @@ export const solutionDetails: SolutionDetail[] = [
   },
   {
     slug: "luxury-cxo-gifting",
+    overviewHeading: "What Is Luxury Gifting?",
     metaDescription:
       "Luxury CXO gifting by SDV Ventures — bespoke gifts for C-suite executives, board members, and key clients. Premium sourcing, custom engraving, white-glove delivery.",
     heroSubtitle: "Premium gifting experiences crafted for your most important relationships.",
@@ -138,6 +143,7 @@ export const solutionDetails: SolutionDetail[] = [
   },
   {
     slug: "sustainable-eco-friendly",
+    overviewHeading: "What Is Sustainable & Eco-Friendly Gifting?",
     metaDescription:
       "Eco-conscious corporate gifting by SDV Ventures — bamboo, recycled materials, organic cotton, and biodegradable packaging. ESG-aligned gifting for India's responsible brands.",
     heroSubtitle: "ESG-aligned gifting that's as good for the planet as it is for your brand.",
@@ -165,6 +171,7 @@ export const solutionDetails: SolutionDetail[] = [
   },
   {
     slug: "events-conference-gifts",
+    overviewHeading: "What Are Events & Conference Gifts?",
     metaDescription:
       "Corporate event merchandise and conference kits by SDV Ventures. From 10 to 10,000 delegates — branded kits, speaker gifts, and giveaways delivered to your venue.",
     heroSubtitle: "Event merchandise that keeps your brand in hand long after the last session.",
@@ -191,7 +198,39 @@ export const solutionDetails: SolutionDetail[] = [
     ],
   },
   {
+    slug: "travel-gear",
+    overviewHeading: "What Is Travel Gear?",
+    metaDescription:
+      "Branded travel gear for corporate teams — cabin luggage, backpacks, organisers and travel kits, branded and delivered pan-India by SDV Ventures.",
+    heroSubtitle: "Travel essentials your team carries for years, with your brand on them.",
+    overview: [
+      "Travel gear is the rare corporate gift that earns its keep. A well-made cabin bag or laptop backpack goes to the airport, the client meeting and the weekend away, which means your branding travels with it long after the gifting moment has passed. For sales teams, consultants and frequent flyers, it is the gift that gets used rather than stored.",
+      "SDV Ventures sources travel gear across the full range — from practical organisers and toiletry kits to premium cabin luggage and business backpacks — and brands each piece to match how it will actually be used. We advise on where a logo belongs on a bag so it reads as considered rather than promotional, and specify materials that survive baggage handling rather than looking tired after one trip.",
+      "Orders ship pan-India, whether that is a single consignment to your office or individual despatch to employees working remotely. Quantities start small enough for a leadership offsite and scale to full-team rollouts.",
+    ],
+    inclusions: [
+      "Cabin-size trolley luggage, branded on the shell or tag",
+      "Laptop backpack or business tote with embroidered logo",
+      "Weekender or duffel bag for shorter trips",
+      "Packing cubes and compression organisers",
+      "Toiletry and dopp kit in coated canvas or leatherette",
+      "Travel document and passport holder",
+      "Insulated travel flask or collapsible bottle",
+      "Neck pillow, eye mask and universal travel adaptor",
+      "Luggage tags and cable organiser pouch",
+      "Branded gift box or drawstring bag for presentation",
+    ],
+    process: [
+      { step: 1, title: "Travel Profile", description: "Tell us who travels, how often, and whether they fly cabin-only or check bags." },
+      { step: 2, title: "Gear Selection", description: "We propose options at two or three price points with materials and capacity specified." },
+      { step: 3, title: "Branding Mockup", description: "See how your logo sits on each piece — embroidery, debossing, or printed tag." },
+      { step: 4, title: "Sample Approval", description: "Inspect a branded sample for build quality and finish before we produce the full order." },
+      { step: 5, title: "Production & Despatch", description: "Produced, quality-checked, and delivered to one address or despatched individually." },
+    ],
+  },
+  {
     slug: "special-custom-projects",
+    overviewHeading: "What Are Special Custom Projects?",
     metaDescription:
       "Bespoke corporate gifting projects by SDV Ventures — product design from scratch, limited-edition drops, and fully custom gifting experiences for ambitious brands.",
     heroSubtitle: "Fully bespoke gifting solutions designed entirely around your brief.",

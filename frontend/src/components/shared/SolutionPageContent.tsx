@@ -30,7 +30,7 @@ export function SolutionPageContent({ slug }: SolutionPageContentProps) {
             <div>
               <SectionHeader
                 label="Overview"
-                title={`What Are ${solution.title}?`}
+                title={detail.overviewHeading}
                 centered={false}
               />
               <div className="mt-6 space-y-4">

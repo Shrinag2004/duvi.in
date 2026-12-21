@@ -61,6 +61,13 @@ export interface ProcessStep {
 export interface SolutionDetail {
   slug: string;
   metaDescription: string;
+  /**
+   * Heading for the overview section. Set it per solution because the
+   * titles differ in number: "Travel Gear" and "Luxury Gifting" are mass
+   * nouns, "New Joiner Kit" is singular, and only a couple are plural, so
+   * no single generated phrase is grammatical for all of them.
+   */
+  overviewHeading: string;
   heroSubtitle: string;
   overview: string[];
   inclusions: string[];
