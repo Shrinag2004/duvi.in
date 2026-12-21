@@ -10,16 +10,8 @@ export const catalogueBrands: CatalogueBrand[] = [
     id: "adidas",
     name: "Adidas",
     slug: "adidas",
-    logoPath: "/images/brands/adidas/logo.png",
-    hasPage: true,
-    tagline: "Impossible is Nothing",
-  },
-  {
-    id: "adidas-2",
-    name: "Adidas",
-    slug: "adidas-2",
-    logoPath: "/images/brands/adidas/logo.png",
-    hasPage: true,
+    logoPath: "",
+    hasPage: false,
     tagline: "Impossible is Nothing",
   },
   {
