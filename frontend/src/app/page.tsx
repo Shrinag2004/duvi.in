@@ -16,11 +16,11 @@ import { FAQSection } from "@/components/home/FAQSection";
 import { BrandsMarquee } from "@/components/home/BrandsMarquee";
 
 export const metadata: Metadata = {
-  title: "SDV Ventures — Premium Corporate Gifting & Event Management",
+  title: "SDV Group — Premium Corporate Gifting & Event Management",
   description:
-    "SDV Ventures crafts memorable corporate gifting experiences — new joiner kits, luxury CXO gifts, swag packs, and event merchandise for India's leading brands.",
+    "SDV Group crafts memorable corporate gifting experiences — new joiner kits, luxury CXO gifts, swag packs, and event merchandise for India's leading brands.",
   openGraph: {
-    title: "SDV Ventures — Premium Corporate Gifting & Event Management",
+    title: "SDV Group — Premium Corporate Gifting & Event Management",
     description:
       "Trusted by 100+ brands. New joiner kits, luxury CXO gifts, swag packs, conference merchandise, and more.",
     ...OG_DEFAULTS,

@@ -11,7 +11,7 @@ export function generateMetadata(): Metadata {
     title: "Sustainable & Eco-Friendly Gifts",
     description: detail.metaDescription,
     openGraph: {
-      title: "Sustainable & Eco-Friendly Gifts | SDV Ventures",
+      title: "Sustainable & Eco-Friendly Gifts | SDV Group",
       description: detail.metaDescription,
       ...OG_DEFAULTS,
       url: `/solutions/${SLUG}`,

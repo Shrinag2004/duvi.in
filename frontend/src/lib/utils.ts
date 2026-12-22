@@ -24,7 +24,7 @@ export const OG_DEFAULTS = {
   // `as const` only on the literal union field — a whole-object `as const`
   // makes `images` readonly, which Next's OpenGraph type rejects.
   type: "website" as const,
-  siteName: "SDV Ventures",
+  siteName: "SDV Group",
   locale: "en_IN",
   images: [
     {
@@ -33,7 +33,7 @@ export const OG_DEFAULTS = {
       url: "/og-image.png",
       width: 1200,
       height: 630,
-      alt: "SDV Ventures — premium corporate gifting and custom apparel",
+      alt: "SDV Group — premium corporate gifting and custom apparel",
     },
   ],
 }

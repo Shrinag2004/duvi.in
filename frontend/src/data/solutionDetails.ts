@@ -5,10 +5,10 @@ export const solutionDetails: SolutionDetail[] = [
     slug: "new-joiner-kits",
     overviewHeading: "What Is a New Joiner Kit?",
     metaDescription:
-      "SDV Ventures crafts premium new joiner kits that make every first day unforgettable. Custom-branded, thoughtfully curated for Indian corporates.",
+      "SDV Group crafts premium new joiner kits that make every first day unforgettable. Custom-branded, thoughtfully curated for Indian corporates.",
     heroSubtitle: "Turn every first day into a moment your new hires will never forget.",
     overview: [
-      "Your new hire's first day sets the tone for everything that follows. SDV Ventures' new joiner kits are thoughtfully curated bundles of branded essentials — designed to make new team members feel instantly welcomed, valued, and culturally aligned from the moment they walk in.",
+      "Your new hire's first day sets the tone for everything that follows. SDV Group's new joiner kits are thoughtfully curated bundles of branded essentials — designed to make new team members feel instantly welcomed, valued, and culturally aligned from the moment they walk in.",
       "From premium notebooks and branded apparel to tech accessories and artisan confectionery, every item is hand-selected to reflect your company's identity. We handle everything from curation and branding to assembly and delivery — to your office or directly to remote employees across India.",
     ],
     inclusions: [
@@ -33,10 +33,10 @@ export const solutionDetails: SolutionDetail[] = [
     slug: "curated-gift-boxes",
     overviewHeading: "What Is a Curated Gift Box?",
     metaDescription:
-      "Premium curated gift boxes for every corporate occasion — festivals, milestones, client gifting, and more. Handpicked by SDV Ventures' experts.",
+      "Premium curated gift boxes for every corporate occasion — festivals, milestones, client gifting, and more. Handpicked by SDV Group's experts.",
     heroSubtitle: "Handpicked premium gifts, elegantly presented for every corporate occasion.",
     overview: [
-      "Not all gifts are created equal. SDV Ventures' curated gift boxes are carefully assembled collections of premium products — selected for quality, usability, and brand alignment. Whether it's a Diwali hamper for 500 clients, a milestone recognition box for your leadership team, or a thank-you gift for top accounts, we curate each kit with intention.",
+      "Not all gifts are created equal. SDV Group's curated gift boxes are carefully assembled collections of premium products — selected for quality, usability, and brand alignment. Whether it's a Diwali hamper for 500 clients, a milestone recognition box for your leadership team, or a thank-you gift for top accounts, we curate each kit with intention.",
       "Our gifting consultants work with you to understand the occasion, recipient profile, and budget before making product recommendations. Every box is assembled in-house, quality-checked, and dispatched with care.",
     ],
     inclusions: [
@@ -61,10 +61,10 @@ export const solutionDetails: SolutionDetail[] = [
     slug: "customised-tshirts",
     overviewHeading: "What Is Customised Apparel?",
     metaDescription:
-      "Premium custom-branded T-shirts, polos, and hoodies for corporate teams. 10+ print techniques, full size range, MOQ 50 units. SDV Ventures.",
+      "Premium custom-branded T-shirts, polos, and hoodies for corporate teams. 10+ print techniques, full size range, MOQ 50 units. SDV Group.",
     heroSubtitle: "Premium branded apparel your team will wear with genuine pride.",
     overview: [
-      "Branded apparel is the most visible form of corporate identity. SDV Ventures sources high-quality fabrics and applies precise, durable printing and embroidery techniques to create T-shirts, polos, hoodies, and corporate wear that look sharp, feel great, and last.",
+      "Branded apparel is the most visible form of corporate identity. SDV Group sources high-quality fabrics and applies precise, durable printing and embroidery techniques to create T-shirts, polos, hoodies, and corporate wear that look sharp, feel great, and last.",
       "We work with your design team — or ours — to ensure your logo, tagline, and brand colours are reproduced accurately across every garment. Whether you need 50 pieces for a team outing or 5,000 for an enterprise-wide launch, we manage the full production cycle from artwork to delivery.",
     ],
     inclusions: [
@@ -89,10 +89,10 @@ export const solutionDetails: SolutionDetail[] = [
     slug: "swag-packs",
     overviewHeading: "What Is The Unified Pack?",
     metaDescription:
-      "Branded swag packs for startups, enterprises, and product launches. From 100 to 10,000 units, SDV Ventures manages the full production cycle.",
+      "Branded swag packs for startups, enterprises, and product launches. From 100 to 10,000 units, SDV Group manages the full production cycle.",
     heroSubtitle: "Branded merchandise packs that employees and clients actually love.",
     overview: [
-      "Swag packs are more than giveaways — they're brand touchpoints that travel with recipients long after the gifting moment. SDV Ventures curates and produces swag packs for startups, enterprises, and everything in between, combining practicality with genuine brand personality.",
+      "Swag packs are more than giveaways — they're brand touchpoints that travel with recipients long after the gifting moment. SDV Group curates and produces swag packs for startups, enterprises, and everything in between, combining practicality with genuine brand personality.",
       "From product selection and graphic design to branding, packing, and logistics, we manage the full swag program. Whether you need 100 kits for a team off-site or 10,000 for a national product launch, our supply chain and fulfilment capabilities can deliver.",
     ],
     inclusions: [
@@ -117,10 +117,10 @@ export const solutionDetails: SolutionDetail[] = [
     slug: "luxury-cxo-gifting",
     overviewHeading: "What Is Luxury Gifting?",
     metaDescription:
-      "Luxury CXO gifting by SDV Ventures — bespoke gifts for C-suite executives, board members, and key clients. Premium sourcing, custom engraving, white-glove delivery.",
+      "Luxury CXO gifting by SDV Group — bespoke gifts for C-suite executives, board members, and key clients. Premium sourcing, custom engraving, white-glove delivery.",
     heroSubtitle: "Premium gifting experiences crafted for your most important relationships.",
     overview: [
-      "Gifting at the leadership level demands a different standard. SDV Ventures' luxury CXO gifting range is curated for C-suite executives, board members, key clients, and strategic partners — where every detail signals respect, thoughtfulness, and quality.",
+      "Gifting at the leadership level demands a different standard. SDV Group's luxury CXO gifting range is curated for C-suite executives, board members, key clients, and strategic partners — where every detail signals respect, thoughtfulness, and quality.",
       "From single bespoke gifts to annual gifting programs for your top accounts, we source from premium brands, apply custom engraving and personalisation, and present each gift in packaging that reflects the calibre of the relationship.",
     ],
     inclusions: [
@@ -145,10 +145,10 @@ export const solutionDetails: SolutionDetail[] = [
     slug: "sustainable-eco-friendly",
     overviewHeading: "What Is Sustainable & Eco-Friendly Gifting?",
     metaDescription:
-      "Eco-conscious corporate gifting by SDV Ventures — bamboo, recycled materials, organic cotton, and biodegradable packaging. ESG-aligned gifting for India's responsible brands.",
+      "Eco-conscious corporate gifting by SDV Group — bamboo, recycled materials, organic cotton, and biodegradable packaging. ESG-aligned gifting for India's responsible brands.",
     heroSubtitle: "ESG-aligned gifting that's as good for the planet as it is for your brand.",
     overview: [
-      "As sustainability becomes a boardroom priority, the gifts you give say as much about your values as your products. SDV Ventures' sustainable gifting range is built around materials that are kind to the planet — bamboo, recycled plastics, organic cotton, seed paper, and biodegradable packaging.",
+      "As sustainability becomes a boardroom priority, the gifts you give say as much about your values as your products. SDV Group's sustainable gifting range is built around materials that are kind to the planet — bamboo, recycled plastics, organic cotton, seed paper, and biodegradable packaging.",
       "We help you meet ESG commitments without compromising on quality or brand experience. Every product in our sustainable range is verified for eco-credentials, and we provide product origin documentation to support your internal reporting.",
     ],
     inclusions: [
@@ -173,10 +173,10 @@ export const solutionDetails: SolutionDetail[] = [
     slug: "events-conference-gifts",
     overviewHeading: "What Are Events & Conference Gifts?",
     metaDescription:
-      "Corporate event merchandise and conference kits by SDV Ventures. From 10 to 10,000 delegates — branded kits, speaker gifts, and giveaways delivered to your venue.",
+      "Corporate event merchandise and conference kits by SDV Group. From 10 to 10,000 delegates — branded kits, speaker gifts, and giveaways delivered to your venue.",
     heroSubtitle: "Event merchandise that keeps your brand in hand long after the last session.",
     overview: [
-      "Your event is an investment in brand visibility. SDV Ventures creates conference kits, speaker gifts, attendee giveaways, and event merchandise that extend your brand's presence well beyond the venue. We've delivered for intimate leadership summits of 10 and industry conferences of 10,000.",
+      "Your event is an investment in brand visibility. SDV Group creates conference kits, speaker gifts, attendee giveaways, and event merchandise that extend your brand's presence well beyond the venue. We've delivered for intimate leadership summits of 10 and industry conferences of 10,000.",
       "We handle the full logistics — from product sourcing and branding to pre-event delivery at the venue or directly to delegates across India. Our team works to your event timeline, with rush production available for tight schedules.",
     ],
     inclusions: [
@@ -201,11 +201,11 @@ export const solutionDetails: SolutionDetail[] = [
     slug: "travel-gear",
     overviewHeading: "What Is Travel Gear?",
     metaDescription:
-      "Branded travel gear for corporate teams — cabin luggage, backpacks, organisers and travel kits, branded and delivered pan-India by SDV Ventures.",
+      "Branded travel gear for corporate teams — cabin luggage, backpacks, organisers and travel kits, branded and delivered pan-India by SDV Group.",
     heroSubtitle: "Travel essentials your team carries for years, with your brand on them.",
     overview: [
       "Travel gear is the rare corporate gift that earns its keep. A well-made cabin bag or laptop backpack goes to the airport, the client meeting and the weekend away, which means your branding travels with it long after the gifting moment has passed. For sales teams, consultants and frequent flyers, it is the gift that gets used rather than stored.",
-      "SDV Ventures sources travel gear across the full range — from practical organisers and toiletry kits to premium cabin luggage and business backpacks — and brands each piece to match how it will actually be used. We advise on where a logo belongs on a bag so it reads as considered rather than promotional, and specify materials that survive baggage handling rather than looking tired after one trip.",
+      "SDV Group sources travel gear across the full range — from practical organisers and toiletry kits to premium cabin luggage and business backpacks — and brands each piece to match how it will actually be used. We advise on where a logo belongs on a bag so it reads as considered rather than promotional, and specify materials that survive baggage handling rather than looking tired after one trip.",
       "Orders ship pan-India, whether that is a single consignment to your office or individual despatch to employees working remotely. Quantities start small enough for a leadership offsite and scale to full-team rollouts.",
     ],
     inclusions: [
@@ -232,10 +232,10 @@ export const solutionDetails: SolutionDetail[] = [
     slug: "special-custom-projects",
     overviewHeading: "What Are Special Custom Projects?",
     metaDescription:
-      "Bespoke corporate gifting projects by SDV Ventures — product design from scratch, limited-edition drops, and fully custom gifting experiences for ambitious brands.",
+      "Bespoke corporate gifting projects by SDV Group — product design from scratch, limited-edition drops, and fully custom gifting experiences for ambitious brands.",
     heroSubtitle: "Fully bespoke gifting solutions designed entirely around your brief.",
     overview: [
-      "Some gifting needs don't fit into a standard category — and that's exactly where SDV Ventures thrives. Our special projects team takes on fully bespoke briefs: product design from scratch, limited-edition collaborations, multi-part gift experiences, and campaigns that push the boundaries of what corporate gifting can be.",
+      "Some gifting needs don't fit into a standard category — and that's exactly where SDV Group thrives. Our special projects team takes on fully bespoke briefs: product design from scratch, limited-edition collaborations, multi-part gift experiences, and campaigns that push the boundaries of what corporate gifting can be.",
       "Whether you're launching a brand, celebrating a milestone, or creating a cultural moment for your company, we bring the creativity, sourcing capabilities, and production expertise to bring your vision to life — at any scale.",
     ],
     inclusions: [

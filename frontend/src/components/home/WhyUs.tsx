@@ -8,14 +8,14 @@ import { reasons } from "@/data/whyUs";
 
 export function WhyUs() {
   return (
-    <section id="why-us" className="py-16 md:py-24 bg-surface" aria-label="Why choose SDV Ventures">
+    <section id="why-us" className="py-16 md:py-24 bg-surface" aria-label="Why choose SDV Group">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Left — content */}
           <div>
             <SectionHeader
               label="Why SDV"
-              title="The SDV Ventures Difference"
+              title="The SDV Group Difference"
               centered={false}
             />
             <p className="mt-4 text-text-muted text-base leading-relaxed max-w-lg">
@@ -49,7 +49,7 @@ export function WhyUs() {
           >
             <Image
               src="https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=900&q=80"
-              alt="SDV Ventures team curating corporate gifts"
+              alt="SDV Group team curating corporate gifts"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"

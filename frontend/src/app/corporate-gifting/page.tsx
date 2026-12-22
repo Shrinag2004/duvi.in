@@ -7,11 +7,11 @@ import { solutions } from "@/data/solutions";
 // import { BrandsSection } from "@/components/brands/BrandsSection";
 
 export const metadata: Metadata = {
-  title: "Corporate Gifting Solutions — SDV Ventures",
+  title: "Corporate Gifting Solutions",
   description:
-    "Explore SDV Ventures' full range of corporate gifting solutions — new joiner kits, luxury CXO gifts, swag packs, eco-friendly gifts & more for India's leading brands.",
+    "Explore SDV Group's full range of corporate gifting solutions — new joiner kits, luxury CXO gifts, swag packs, eco-friendly gifts & more for India's leading brands.",
   openGraph: {
-    title: "Corporate Gifting Solutions — SDV Ventures",
+    title: "Corporate Gifting Solutions — SDV Group",
     description:
       "New joiner kits, curated gift boxes, luxury gifting, sustainable gifts & custom projects. Trusted by 100+ brands.",
     ...OG_DEFAULTS,

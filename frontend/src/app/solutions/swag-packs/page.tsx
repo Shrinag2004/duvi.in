@@ -11,7 +11,7 @@ export function generateMetadata(): Metadata {
     title: "Swag Packs",
     description: detail.metaDescription,
     openGraph: {
-      title: "Swag Packs | SDV Ventures",
+      title: "Swag Packs | SDV Group",
       description: detail.metaDescription,
       ...OG_DEFAULTS,
       url: `/solutions/${SLUG}`,

@@ -1,5 +1,33 @@
+import Image from "next/image";
 import { brands } from "@/data/brands";
 import { SectionHeader } from "@/components/shared/SectionHeader";
+import { hasPublicAsset } from "@/lib/assets";
+import type { Brand } from "@/types";
+
+/**
+ * One marquee tile. Shows the brand's logo once its file is present under
+ * public/images/brands, and the brand name as styled text until then, so
+ * the row stays complete while artwork is still being collected.
+ */
+function BrandTile({ brand }: { brand: Brand }) {
+  return (
+    <div className="flex items-center justify-center px-6 py-3 bg-background rounded-xl border border-border min-w-[140px] h-14 shadow-sm">
+      {hasPublicAsset(brand.logoPath) ? (
+        <Image
+          src={brand.logoPath}
+          alt={`${brand.name} logo`}
+          width={120}
+          height={40}
+          className="max-h-8 w-auto object-contain"
+        />
+      ) : (
+        <span className="font-sans font-semibold text-text-muted text-sm text-center">
+          {brand.name}
+        </span>
+      )}
+    </div>
+  );
+}
 
 // Split across the two rows so each shows a different set of brands,
 // then duplicate each half — the -50% keyframe needs exactly two copies to loop seamlessly.
@@ -27,14 +55,7 @@ export function BrandsMarquee() {
           aria-hidden="true"
         >
           {rowOne.map((brand, i) => (
-            <div
-              key={`${brand.id}-a-${i}`}
-              className="flex items-center justify-center px-6 py-3 bg-background rounded-xl border border-border min-w-[140px] h-14 shadow-sm"
-            >
-              <span className="font-sans font-semibold text-text-muted text-sm text-center">
-                {brand.name}
-              </span>
-            </div>
+            <BrandTile key={`${brand.id}-a-${i}`} brand={brand} />
           ))}
         </div>
       </div>
@@ -48,14 +69,7 @@ export function BrandsMarquee() {
           aria-hidden="true"
         >
           {rowTwo.map((brand, i) => (
-            <div
-              key={`${brand.id}-b-${i}`}
-              className="flex items-center justify-center px-6 py-3 bg-background rounded-xl border border-border min-w-[140px] h-14 shadow-sm"
-            >
-              <span className="font-sans font-semibold text-text-muted text-sm text-center">
-                {brand.name}
-              </span>
-            </div>
+            <BrandTile key={`${brand.id}-b-${i}`} brand={brand} />
           ))}
         </div>
       </div>

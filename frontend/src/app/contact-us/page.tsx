@@ -8,11 +8,11 @@ import { SectionHeader } from "@/components/shared/SectionHeader";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Reach out to SDV Ventures for corporate gifting enquiries. Get a custom quote within 24 hours. Call, email, or fill out our form.",
+    "Reach out to SDV Group for corporate gifting enquiries. Get a custom quote within 24 hours. Call, email, or fill out our form.",
   openGraph: {
-    title: "Contact Us | SDV Ventures",
+    title: "Contact Us | SDV Group",
     description:
-      "Get in touch with SDV Ventures for corporate gifting, bulk orders, and bespoke solutions.",
+      "Get in touch with SDV Group for corporate gifting, bulk orders, and bespoke solutions.",
     ...OG_DEFAULTS,
     url: "/contact-us",
   },

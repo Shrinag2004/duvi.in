@@ -6,11 +6,11 @@ import { CTASection } from "@/components/home/CTASection";
 // import { BrandsSection } from "@/components/brands/BrandsSection";
 
 export const metadata: Metadata = {
-  title: "Uniforms & Custom Apparel — SDV Ventures",
+  title: "Uniforms & Custom Apparel",
   description:
-    "Premium corporate uniforms, medical wear, hospitality uniforms, sublimation printing & custom apparel solutions by SDV Ventures. Bulk orders welcome.",
+    "Premium corporate uniforms, medical wear, hospitality uniforms, sublimation printing & custom apparel solutions by SDV Group. Bulk orders welcome.",
   openGraph: {
-    title: "Uniforms & Custom Apparel — SDV Ventures",
+    title: "Uniforms & Custom Apparel — SDV Group",
     description:
       "Corporate, medical, school, hospitality & industrial uniforms. Varsity jackets, promotional tees, sublimation printing & more.",
     ...OG_DEFAULTS,

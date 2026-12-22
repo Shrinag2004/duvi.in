@@ -106,7 +106,7 @@ export function Navbar() {
           <div className="h-16 flex items-center justify-between">
 
             {/* Logo */}
-            <Link href="/" aria-label="SDV Ventures home" className="flex items-center gap-2">
+            <Link href="/" aria-label="SDV Group home" className="flex items-center gap-2">
               {/* alt="" — decorative; the wordmark beside it names the brand
                   and the link already has an aria-label. */}
               <Image
@@ -120,7 +120,7 @@ export function Navbar() {
               <span className="font-heading font-bold text-primary text-xl leading-none">
                 SDV<span className="text-accent">.</span>
               </span>
-              <span className="font-sans text-text-muted text-sm hidden sm:block">Ventures</span>
+              <span className="font-sans text-text-muted text-sm hidden sm:block">Group</span>
             </Link>
 
             {/* Desktop Nav */}
@@ -270,7 +270,7 @@ export function Navbar() {
 
               <Link
                 href="/contact-us"
-                aria-label="Get a quote from SDV Ventures"
+                aria-label="Get a quote from SDV Group"
                 className="ml-2 px-5 py-2 bg-accent text-accent-foreground text-sm font-semibold rounded-lg hover:bg-accent/90 transition-colors"
               >
                 Book a Call
@@ -318,7 +318,7 @@ export function Navbar() {
             <div className="flex items-center justify-between px-5 py-4 border-b border-border">
               <span className="font-heading font-bold text-primary text-lg">
                 SDV<span className="text-accent">.</span>
-                <span className="font-sans font-normal text-text-muted text-sm ml-1">Ventures</span>
+                <span className="font-sans font-normal text-text-muted text-sm ml-1">Group</span>
               </span>
               <button
                 aria-label="Close menu"
@@ -444,7 +444,7 @@ export function Navbar() {
             <div className="p-4 border-t border-border">
               <Link
                 href="/contact-us"
-                aria-label="Book a call with SDV Ventures"
+                aria-label="Book a call with SDV Group"
                 className="block w-full text-center px-5 py-3 bg-accent text-accent-foreground text-sm font-semibold rounded-xl hover:bg-accent/90 transition-colors"
               >
                 Book a Call

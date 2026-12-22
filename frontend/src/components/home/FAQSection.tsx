@@ -18,7 +18,7 @@ export function FAQSection() {
         <SectionHeader
           label="FAQs"
           title="Questions We Hear Often"
-          subtitle="Everything you need to know before placing your first order with SDV Ventures."
+          subtitle="Everything you need to know before placing your first order with SDV Group."
         />
 
         <div className="mt-12 max-w-3xl mx-auto space-y-3">

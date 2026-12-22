@@ -11,7 +11,7 @@ export function generateMetadata(): Metadata {
     title: "Customised T-Shirts",
     description: detail.metaDescription,
     openGraph: {
-      title: "Customised T-Shirts | SDV Ventures",
+      title: "Customised T-Shirts | SDV Group",
       description: detail.metaDescription,
       ...OG_DEFAULTS,
       url: `/solutions/${SLUG}`,

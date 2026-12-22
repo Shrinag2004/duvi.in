@@ -11,7 +11,7 @@ export function generateMetadata(): Metadata {
     title: "Travel Gear",
     description: detail.metaDescription,
     openGraph: {
-      title: "Travel Gear | SDV Ventures",
+      title: "Travel Gear | SDV Group",
       description: detail.metaDescription,
       ...OG_DEFAULTS,
       url: `/solutions/${SLUG}`,

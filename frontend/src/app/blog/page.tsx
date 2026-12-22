@@ -10,11 +10,11 @@ import { blogPosts } from "@/data/blogPosts";
 export const metadata: Metadata = {
   title: "Blog",
   description:
-    "Corporate gifting insights, trends, how-to guides, and expert perspectives from the SDV Ventures team. Stay ahead in the gifting game.",
+    "Corporate gifting insights, trends, how-to guides, and expert perspectives from the SDV Group team. Stay ahead in the gifting game.",
   openGraph: {
-    title: "Blog | SDV Ventures",
+    title: "Blog | SDV Group",
     description:
-      "Expert insights on corporate gifting — trends, strategy, sustainability, and more from SDV Ventures.",
+      "Expert insights on corporate gifting — trends, strategy, sustainability, and more from SDV Group.",
     ...OG_DEFAULTS,
     url: "/blog",
   },
@@ -34,7 +34,7 @@ export default function BlogPage() {
     <>
       <PageHero
         title="Insights & Guides"
-        subtitle="Expert perspectives on corporate gifting — trends, strategy, and practical guides from the SDV Ventures team."
+        subtitle="Expert perspectives on corporate gifting — trends, strategy, and practical guides from the SDV Group team."
         breadcrumb={[{ label: "Blog", href: "/blog" }]}
       />
 
@@ -42,7 +42,7 @@ export default function BlogPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             label="Latest Articles"
-            title="From the SDV Ventures Blog"
+            title="From the SDV Group Blog"
             subtitle="Practical insights and expert thinking on the art and strategy of corporate gifting."
           />
 

@@ -10,7 +10,7 @@ import { SITE_URL } from "@/lib/utils";
 const organizationSchema = {
   "@context": "https://schema.org",
   "@type": ["Organization", "LocalBusiness"],
-  name: "SDV Ventures",
+  name: "SDV Group",
   description:
     "India's trusted partner for premium corporate gifting, new joiner kits, luxury CXO gifts, swag packs, and event merchandise.",
   url: SITE_URL,
@@ -28,10 +28,12 @@ const organizationSchema = {
   },
   areaServed: "IN",
   priceRange: "₹₹₹",
+  // Google uses sameAs to tie this site to the same organisation's profiles
+  // elsewhere, so every entry must be a real account. A placeholder here is
+  // worse than an empty list: it points the knowledge panel at a stranger.
   sameAs: [
-    "https://linkedin.com",
-    "https://instagram.com",
-    "https://facebook.com",
+    "https://www.linkedin.com/company/sdv-group-official/",
+    "https://www.instagram.com/duvi_custom_clothing/",
   ],
 };
 
@@ -51,13 +53,13 @@ const playfair = Playfair_Display({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "SDV Ventures — Corporate Gifting & Event Management",
-    template: "%s | SDV Ventures",
+    default: "SDV Group — Corporate Gifting & Event Management",
+    template: "%s | SDV Group",
   },
   description:
-    "SDV Ventures is India's trusted partner for premium corporate gifting, new joiner kits, luxury CXO gifts, and event merchandise. Serving 100+ brands.",
+    "SDV Group is India's trusted partner for premium corporate gifting, new joiner kits, luxury CXO gifts, and event merchandise. Serving 100+ brands.",
   openGraph: {
-    siteName: "SDV Ventures",
+    siteName: "SDV Group",
     type: "website",
     locale: "en_IN",
   },

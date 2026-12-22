@@ -8,7 +8,7 @@ import { SectionHeader } from "@/components/shared/SectionHeader";
 
 export function AboutSection() {
   return (
-    <section id="about" className="py-16 md:py-24 bg-background" aria-label="About SDV Ventures">
+    <section id="about" className="py-16 md:py-24 bg-background" aria-label="About SDV Group">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
           {/* Left — image */}
@@ -21,7 +21,7 @@ export function AboutSection() {
           >
             <Image
               src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80"
-              alt="SDV Ventures — corporate gifting experts"
+              alt="SDV Group — corporate gifting experts"
               fill
               sizes="(max-width: 1024px) 100vw, 50vw"
               className="object-cover"
@@ -48,7 +48,7 @@ export function AboutSection() {
 
             <div className="mt-6 space-y-4 text-text-muted text-base leading-relaxed">
               <p>
-                SDV Ventures was founded with one belief: that a well-chosen gift, delivered at the right moment, has the power to transform a professional relationship.
+                SDV Group was founded with one belief: that a well-chosen gift, delivered at the right moment, has the power to transform a professional relationship.
               </p>
               <p>
                 Over 17 years, we have partnered with 100+ organisations — from fast-growing startups to Fortune 500 enterprises — to design and deliver gifting experiences that reflect their brand values and make recipients feel genuinely valued.
@@ -74,7 +74,7 @@ export function AboutSection() {
             <Link
               href="/about-us"
               className="mt-8 inline-flex items-center gap-2 px-7 py-3.5 bg-primary text-white font-semibold rounded-xl hover:bg-primary/90 transition-colors text-sm"
-              aria-label="Learn more about SDV Ventures"
+              aria-label="Learn more about SDV Group"
             >
               Learn More About Us <ArrowRight size={16} />
             </Link>

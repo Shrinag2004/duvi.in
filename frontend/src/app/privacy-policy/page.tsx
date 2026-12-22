@@ -4,12 +4,15 @@ import { PageHero } from "@/components/shared/PageHero";
 import { CTASection } from "@/components/home/CTASection";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | SDV Ventures",
+  // No brand suffix here: the root layout's title template appends
+  // "| SDV Group" already. The body still names the legal entity.
+  title: "Privacy Policy",
   description:
-    "Learn how SDV Ventures collects, uses, and protects your personal information. Your privacy is important to us.",
+    "Learn how SDV Group collects, uses, and protects your personal information. Your privacy is important to us.",
   openGraph: {
-    title: "Privacy Policy | SDV Ventures",
-    description: "Learn how SDV Ventures collects, uses, and protects your personal information.",
+    // openGraph titles are not run through the template, so this one is written out in full.
+    title: "Privacy Policy | SDV Group",
+    description: "Learn how SDV Group collects, uses, and protects your personal information.",
     ...OG_DEFAULTS,
     url: "/privacy-policy",
   },

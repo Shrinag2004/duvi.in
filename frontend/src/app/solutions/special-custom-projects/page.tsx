@@ -11,7 +11,7 @@ export function generateMetadata(): Metadata {
     title: "Special Custom Projects",
     description: detail.metaDescription,
     openGraph: {
-      title: "Special Custom Projects | SDV Ventures",
+      title: "Special Custom Projects | SDV Group",
       description: detail.metaDescription,
       ...OG_DEFAULTS,
       url: `/solutions/${SLUG}`,

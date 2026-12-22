@@ -60,7 +60,7 @@ export function HeroSlider() {
                   <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
                     <div className="max-w-xl">
                       <p className="text-accent font-semibold text-sm uppercase tracking-widest mb-4">
-                        SDV Ventures
+                        SDV Group
                       </p>
                       <h1 className="font-heading font-bold text-4xl md:text-5xl lg:text-6xl text-white leading-tight mb-5">
                         {slide.headline}

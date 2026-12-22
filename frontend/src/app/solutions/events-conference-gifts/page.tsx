@@ -11,7 +11,7 @@ export function generateMetadata(): Metadata {
     title: "Events & Conference Gifts",
     description: detail.metaDescription,
     openGraph: {
-      title: "Events & Conference Gifts | SDV Ventures",
+      title: "Events & Conference Gifts | SDV Group",
       description: detail.metaDescription,
       ...OG_DEFAULTS,
       url: `/solutions/${SLUG}`,

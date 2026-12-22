@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: post.excerpt,
     openGraph: {
       ...OG_DEFAULTS,
-      title: `${post.title} | SDV Ventures Blog`,
+      title: `${post.title} | SDV Group Blog`,
       description: post.excerpt,
       // Overrides the shared default: this route is an article, not a page.
       type: "article",

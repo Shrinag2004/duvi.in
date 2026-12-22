@@ -11,7 +11,7 @@ export function generateMetadata(): Metadata {
     title: "New Joiner Kits",
     description: detail.metaDescription,
     openGraph: {
-      title: "New Joiner Kits | SDV Ventures",
+      title: "New Joiner Kits | SDV Group",
       description: detail.metaDescription,
       ...OG_DEFAULTS,
       url: `/solutions/${SLUG}`,

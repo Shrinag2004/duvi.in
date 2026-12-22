@@ -7,9 +7,9 @@ import { QuoteForm } from "@/components/shared/QuoteForm";
 export const metadata: Metadata = {
   title: "Products",
   description:
-    "Browse 17 premium corporate gift categories — branded merchandise, luxury hampers, eco-friendly gifts, apparel, tech accessories, and more from SDV Ventures.",
+    "Browse 17 premium corporate gift categories — branded merchandise, luxury hampers, eco-friendly gifts, apparel, tech accessories, and more from SDV Group.",
   openGraph: {
-    title: "Products | SDV Ventures",
+    title: "Products | SDV Group",
     description:
       "17 categories of premium corporate gifts — browse our full range and request a custom quote.",
     ...OG_DEFAULTS,

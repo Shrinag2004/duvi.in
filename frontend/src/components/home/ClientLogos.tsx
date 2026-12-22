@@ -1,4 +1,6 @@
+import Image from "next/image";
 import { clients } from "@/data/clients";
+import { hasPublicAsset } from "@/lib/assets";
 
 // Duplicate for seamless infinite scroll
 const doubled = [...clients, ...clients];
@@ -27,9 +29,19 @@ export function ClientLogos() {
               key={`${client.id}-${i}`}
               className="flex items-center justify-center px-6 py-3 bg-background rounded-xl border border-border min-w-[140px] h-14 shadow-sm"
             >
-              <span className="font-sans font-semibold text-text-muted text-sm text-center leading-tight">
-                {client.name}
-              </span>
+              {hasPublicAsset(client.logoPath) ? (
+                <Image
+                  src={client.logoPath}
+                  alt={`${client.name} logo`}
+                  width={120}
+                  height={40}
+                  className="max-h-8 w-auto object-contain"
+                />
+              ) : (
+                <span className="font-sans font-semibold text-text-muted text-sm text-center leading-tight">
+                  {client.name}
+                </span>
+              )}
             </div>
           ))}
         </div>

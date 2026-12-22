@@ -11,7 +11,7 @@ export function generateMetadata(): Metadata {
     title: "Curated Gift Boxes",
     description: detail.metaDescription,
     openGraph: {
-      title: "Curated Gift Boxes | SDV Ventures",
+      title: "Curated Gift Boxes | SDV Group",
       description: detail.metaDescription,
       ...OG_DEFAULTS,
       url: `/solutions/${SLUG}`,

@@ -4,13 +4,17 @@ import { PageHero } from "@/components/shared/PageHero";
 import { CTASection } from "@/components/home/CTASection";
 
 export const metadata: Metadata = {
-  title: "Terms of Use | SDV Ventures",
+  // No brand suffix here: the root layout's title template appends
+  // "| SDV Group" already, and spelling it out produced a doubled tail.
+  // The body still names SDV Ventures Pvt Ltd as the contracting party.
+  title: "Terms of Use",
   description:
-    "Read the Terms of Use for SDV Ventures. Understand your rights and responsibilities when using our website and services.",
+    "Read the Terms of Use for SDV Group. Understand your rights and responsibilities when using our website and services.",
   openGraph: {
-    title: "Terms of Use | SDV Ventures",
+    // openGraph titles are not run through the template, so this one is written out in full.
+    title: "Terms of Use | SDV Group",
     description:
-      "Read the Terms of Use for SDV Ventures. Understand your rights and responsibilities when using our website.",
+      "Read the Terms of Use for SDV Group. Understand your rights and responsibilities when using our website.",
     ...OG_DEFAULTS,
     url: "/terms",
   },

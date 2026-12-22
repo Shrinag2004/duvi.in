@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   description:
     "SDV Group — customised apparels, uniforms and corporate gifts from Bangalore. Associated with the garment industry since 2009, serving a pan-India client base.",
   openGraph: {
-    title: "About Us | SDV Ventures",
+    title: "About Us | SDV Group",
     description:
       "Custom apparels, uniforms and gifting solutions. In the garment industry since 2009, with a pan-India customer base.",
     ...OG_DEFAULTS,

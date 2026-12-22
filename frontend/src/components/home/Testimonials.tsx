@@ -41,7 +41,7 @@ export function Testimonials() {
         <SectionHeader
           label="Testimonials"
           title="What Our Clients Say"
-          subtitle="Hear from the HR managers, procurement leads, and marketing heads who trust SDV Ventures for their gifting needs."
+          subtitle="Hear from the HR managers, procurement leads, and marketing heads who trust SDV Group for their gifting needs."
         />
 
         <div className="mt-12 relative" ref={containerRef}>

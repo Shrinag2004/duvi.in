@@ -20,7 +20,7 @@ const CONTACT = {
 const SOCIAL_LINKS = [
   {
     label: "LinkedIn",
-    href: "https://linkedin.com",
+    href: "https://www.linkedin.com/company/sdv-group-official/",
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4" aria-hidden="true">
         <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
@@ -31,7 +31,7 @@ const SOCIAL_LINKS = [
   },
   {
     label: "Instagram",
-    href: "https://instagram.com",
+    href: "https://www.instagram.com/duvi_custom_clothing/",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-4 h-4" aria-hidden="true">
         <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
@@ -40,24 +40,9 @@ const SOCIAL_LINKS = [
       </svg>
     ),
   },
-  {
-    label: "Facebook",
-    href: "https://facebook.com",
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4" aria-hidden="true">
-        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
-      </svg>
-    ),
-  },
-  {
-    label: "Twitter / X",
-    href: "https://twitter.com",
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor" className="w-4 h-4" aria-hidden="true">
-        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-      </svg>
-    ),
-  },
+  // Facebook and X are deliberately absent: no accounts were supplied for
+  // them, and an icon pointing at facebook.com's own front page looks
+  // broken to a visitor. Add an entry here if those accounts exist.
 ];
 
 // ── Quick Quote Form schema ────────────────────────────────────────────────
@@ -218,7 +203,7 @@ export function Footer() {
 
           {/* Col 1 — Brand */}
           <div>
-            <Link href="/" aria-label="SDV Ventures home" className="flex items-center gap-2.5">
+            <Link href="/" aria-label="SDV Group home" className="flex items-center gap-2.5">
               {/* alt="" — the wordmark beside it already names the brand, and
                   the link carries its own aria-label. */}
               <Image
@@ -232,7 +217,7 @@ export function Footer() {
                 <span className="font-heading font-bold text-2xl text-white leading-none">
                   SDV<span className="text-accent">.</span>
                 </span>
-                <span className="font-sans text-white/60 text-sm ml-1">Ventures</span>
+                <span className="font-sans text-white/60 text-sm ml-1">Group</span>
               </span>
             </Link>
             <p className="mt-4 text-white/70 text-sm leading-relaxed">
@@ -310,7 +295,7 @@ export function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-white/10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-white/50">
-          <span>&copy; {new Date().getFullYear()} SDV Ventures. All rights reserved.</span>
+          <span>&copy; {new Date().getFullYear()} SDV Group. All rights reserved.</span>
           <div className="flex items-center gap-4">
             <Link href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="/terms" className="hover:text-white transition-colors">Terms of Use</Link>

@@ -11,7 +11,7 @@ export function generateMetadata(): Metadata {
     title: "Luxury CXO Gifting",
     description: detail.metaDescription,
     openGraph: {
-      title: "Luxury CXO Gifting | SDV Ventures",
+      title: "Luxury CXO Gifting | SDV Group",
       description: detail.metaDescription,
       ...OG_DEFAULTS,
       url: `/solutions/${SLUG}`,
