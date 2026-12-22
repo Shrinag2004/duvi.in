@@ -11,14 +11,14 @@ import type { Brand } from "@/types";
  */
 function BrandTile({ brand }: { brand: Brand }) {
   return (
-    <div className="flex items-center justify-center px-6 py-3 bg-background rounded-xl border border-border min-w-[140px] h-14 shadow-sm">
+    <div className="flex items-center justify-center px-6 py-3 bg-background rounded-xl border border-border min-w-[160px] h-16 shadow-sm">
       {hasPublicAsset(brand.logoPath) ? (
         <Image
           src={brand.logoPath}
           alt={`${brand.name} logo`}
           width={120}
           height={40}
-          className="max-h-8 w-auto object-contain"
+          className="max-h-10 w-auto object-contain"
         />
       ) : (
         <span className="font-sans font-semibold text-text-muted text-sm text-center">

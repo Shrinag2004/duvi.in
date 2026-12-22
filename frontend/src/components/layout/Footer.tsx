@@ -219,6 +219,17 @@ export function Footer() {
                 </span>
                 <span className="font-sans text-white/60 text-sm ml-1">Group</span>
               </span>
+
+              {/* The light variant, because the stock DUVI mark is black and
+                  would all but disappear against the navy footer. */}
+              <span className="h-7 w-px bg-white/25 shrink-0" aria-hidden="true" />
+              <Image
+                src="/duvi-logo-light.png"
+                alt="DUVI"
+                width={38}
+                height={38}
+                className="h-9 w-auto shrink-0"
+              />
             </Link>
             <p className="mt-4 text-white/70 text-sm leading-relaxed">
               India&apos;s trusted partner for premium corporate gifting, new joiner kits, luxury CXO gifts, and event merchandise. Serving 100+ brands.

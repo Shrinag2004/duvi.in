@@ -27,7 +27,7 @@ export function ClientLogos() {
           {doubled.map((client, i) => (
             <div
               key={`${client.id}-${i}`}
-              className="flex items-center justify-center px-6 py-3 bg-background rounded-xl border border-border min-w-[140px] h-14 shadow-sm"
+              className="flex items-center justify-center px-6 py-3 bg-background rounded-xl border border-border min-w-[160px] h-16 shadow-sm"
             >
               {hasPublicAsset(client.logoPath) ? (
                 <Image
@@ -35,7 +35,12 @@ export function ClientLogos() {
                   alt={`${client.name} logo`}
                   width={120}
                   height={40}
-                  className="max-h-8 w-auto object-contain"
+                  // The row scrolls sideways, so tiles that start off to the
+                  // right never trip the lazy-load observer in time and show
+                  // up blank as they slide in. Sixteen small logos is a cheap
+                  // enough load to just fetch up front.
+                  loading="eager"
+                  className="max-h-10 w-auto object-contain"
                 />
               ) : (
                 <span className="font-sans font-semibold text-text-muted text-sm text-center leading-tight">

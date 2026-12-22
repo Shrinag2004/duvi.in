@@ -34,7 +34,7 @@ export const brands: Brand[] = [
   { id: "31", name: "Pierre Cardin", logoPath: "/images/brands/pierre-cardin.png" },
   { id: "32", name: "Nasher Miles", logoPath: "/images/brands/nasher-miles.png" },
   { id: "33", name: "Fuzo", logoPath: "/images/brands/fuzo.png" },
-  { id: "34", name: "Stout", logoPath: "/images/brands/stout.png" },
+  { id: "34", name: "Stolt", logoPath: "/images/brands/stolt.png" },
   { id: "35", name: "Skullcandy", logoPath: "/images/brands/skullcandy.png" },
   { id: "36", name: "Titan", logoPath: "/images/brands/titan.png" },
   { id: "37", name: "Wildcraft", logoPath: "/images/brands/wildcraft.png" },

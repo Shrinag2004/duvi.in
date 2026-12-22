@@ -19,14 +19,19 @@ export const metadata: Metadata = {
   alternates: { canonical: "/contact-us" },
 };
 
+// Both companies now operate from the one Sudhama Nagar address. The
+// Vasanthnagar office has been given up, so it appears nowhere on the site.
+// "registered" is optional: it is only shown where it differs from the head
+// office, which is why SDV Ventures carries no separate entry.
+const HEAD_OFFICE =
+  "#132, 1st Floor, “Kantha Court”, Lalbag Main Road, Sudhama Nagar, Bangalore, Karnataka — 560 027";
+
 const offices = [
   {
     name: "SDV Ventures Pvt Ltd",
     phone: { label: "+91 88840 00789", href: "tel:+918884000789" },
     email: { label: "design@duvi.in", href: "mailto:design@duvi.in" },
-    registered:
-      "#23, ‘Ace Space’, 8th Main, Vasanthnagar, Bangalore, Karnataka — 560 052",
-    head: "#132, 1st Floor, “Kantha Court”, Lalbag Main Road, Sudhama Nagar, Bangalore, Karnataka — 560 027",
+    head: HEAD_OFFICE,
     map: "https://maps.app.goo.gl/etBrDLHma5Hz4x9EA",
   },
   {
@@ -34,8 +39,8 @@ const offices = [
     phone: { label: "+91 88840 06400", href: "tel:+918884006400" },
     email: { label: "office@duvi.in", href: "mailto:office@duvi.in" },
     registered: "#8, (8/87), Prabath Complex, KG Road, Bangalore, Karnataka — 560 009",
-    head: "#23, ‘Ace Space’, 8th Main, Vasanthnagar, Bangalore, Karnataka — 560 052",
-    map: "https://maps.app.goo.gl/whxWa1scorLjZkbV9",
+    head: HEAD_OFFICE,
+    map: "https://maps.app.goo.gl/etBrDLHma5Hz4x9EA",
   },
 ];
 
@@ -109,10 +114,12 @@ export default function ContactPage() {
                       <div className="flex items-start gap-3">
                         <MapPin size={16} className="text-accent shrink-0 mt-0.5" aria-hidden="true" />
                         <div className="space-y-2">
-                          <div>
-                            <p className="text-text-primary text-xs font-semibold uppercase tracking-wide">Registered Office</p>
-                            <p className="text-text-muted text-sm leading-relaxed">{office.registered}</p>
-                          </div>
+                          {office.registered && (
+                            <div>
+                              <p className="text-text-primary text-xs font-semibold uppercase tracking-wide">Registered Office</p>
+                              <p className="text-text-muted text-sm leading-relaxed">{office.registered}</p>
+                            </div>
+                          )}
                           <div>
                             <p className="text-text-primary text-xs font-semibold uppercase tracking-wide">Head Office</p>
                             <p className="text-text-muted text-sm leading-relaxed">{office.head}</p>

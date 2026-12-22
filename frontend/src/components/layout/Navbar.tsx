@@ -121,6 +121,17 @@ export function Navbar() {
                 SDV<span className="text-accent">.</span>
               </span>
               <span className="font-sans text-text-muted text-sm hidden sm:block">Group</span>
+
+              {/* DUVI, the retail brand, sits beside the group mark. Both are
+                  hidden below sm so the bar does not crowd on a narrow phone. */}
+              <span className="hidden sm:block h-6 w-px bg-border shrink-0" aria-hidden="true" />
+              <Image
+                src="/duvi-logo.png"
+                alt="DUVI"
+                width={34}
+                height={34}
+                className="hidden sm:block h-9 w-auto shrink-0"
+              />
             </Link>
 
             {/* Desktop Nav */}
@@ -316,9 +327,19 @@ export function Navbar() {
           >
             {/* Drawer header */}
             <div className="flex items-center justify-between px-5 py-4 border-b border-border">
-              <span className="font-heading font-bold text-primary text-lg">
-                SDV<span className="text-accent">.</span>
-                <span className="font-sans font-normal text-text-muted text-sm ml-1">Group</span>
+              <span className="flex items-center gap-2">
+                <span className="font-heading font-bold text-primary text-lg">
+                  SDV<span className="text-accent">.</span>
+                  <span className="font-sans font-normal text-text-muted text-sm ml-1">Group</span>
+                </span>
+                <span className="h-5 w-px bg-border shrink-0" aria-hidden="true" />
+                <Image
+                  src="/duvi-logo.png"
+                  alt="DUVI"
+                  width={30}
+                  height={30}
+                  className="h-7 w-auto shrink-0"
+                />
               </span>
               <button
                 aria-label="Close menu"

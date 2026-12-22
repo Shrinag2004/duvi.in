@@ -15,7 +15,7 @@ export const botEntries: BotEntry[] = [
   {
     keywords: ["location", "address", "where", "office", "bangalore", "bengaluru", "sudhama", "vasanthnagar", "find us", "visit"],
     response:
-      "We are centrally located in Bangalore. Our Head Office is in Sudhama Nagar and our Registered Office is in Vasanthnagar. Feel free to reach out before visiting — call us at +91 88840 00789.",
+      "We are centrally located in Bangalore — our office is at #132, 1st Floor, “Kantha Court”, Lalbag Main Road, Sudhama Nagar. Feel free to reach out before visiting — call us at +91 88840 00789.",
   },
   {
     keywords: ["contact", "phone", "call", "email", "reach", "touch", "number", "mail", "write"],
