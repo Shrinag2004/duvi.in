@@ -11,11 +11,12 @@
 @layer base {
   :root {
     /* ── SDV Group Brand Tokens ─────────────────────────────────── */
-    --sdv-primary: #124A5B;
+    --sdv-primary: #221206;
     --sdv-primary-foreground: #FFFFFF;
     --sdv-accent: #FAAC40;
-    /* Dark teal on amber = 5.1:1 (WCAG AA). White would only reach 1.9:1. */
-    --sdv-accent-foreground: #124A5B;
+    /* Primary on amber = 9.5:1 (WCAG AA). White would only reach 1.9:1.
+       Kept in step with --sdv-primary: it is the same ink, on amber. */
+    --sdv-accent-foreground: #221206;
     --sdv-background: #FFFFFF;
     --sdv-surface: #F6F3EE;
     --sdv-text-primary: #111827;
