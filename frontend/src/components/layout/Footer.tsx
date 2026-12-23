@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { Phone, Mail, MapPin, AlertCircle } from "lucide-react";
+import { Phone, Mail, MapPin, AlertCircle, Store } from "lucide-react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
@@ -39,6 +39,13 @@ const SOCIAL_LINKS = [
         <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
       </svg>
     ),
+  },
+  {
+    // The company's IndiaMART storefront, where a lot of B2B buyers start.
+    // Lucide's Store mark stands in because IndiaMART has no standard glyph.
+    label: "IndiaMART",
+    href: "https://www.indiamart.com/duvi/",
+    icon: <Store className="w-4 h-4" aria-hidden="true" />,
   },
   // Facebook and X are deliberately absent: no accounts were supplied for
   // them, and an icon pointing at facebook.com's own front page looks

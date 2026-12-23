@@ -42,7 +42,7 @@ export function AboutSection() {
           >
             <SectionHeader
               label="About Us"
-              title="Gifting Excellence, Built Over 17+ Years"
+              title="Gifting Excellence, Built Over 15+ Years"
               centered={false}
             />
 
@@ -51,7 +51,7 @@ export function AboutSection() {
                 SDV Group was founded with one belief: that a well-chosen gift, delivered at the right moment, has the power to transform a professional relationship.
               </p>
               <p>
-                Over 17 years, we have partnered with 100+ organisations — from fast-growing startups to Fortune 500 enterprises — to design and deliver gifting experiences that reflect their brand values and make recipients feel genuinely valued.
+                Over 15 years, we have partnered with 100+ organisations — from fast-growing startups to Fortune 500 enterprises — to design and deliver gifting experiences that reflect their brand values and make recipients feel genuinely valued.
               </p>
               <p>
                 Our team of gifting consultants, designers, and logistics specialists work together to ensure every order — whether it&apos;s 25 kits or 25,000 — meets the same standard of precision and care.
@@ -61,7 +61,7 @@ export function AboutSection() {
             <div className="mt-8 grid grid-cols-3 gap-6">
               {[
                 { value: "100+", label: "Brands Served" },
-                { value: "17+", label: "Years Experience" },
+                { value: "15+", label: "Years Experience" },
                 { value: "1M+", label: "Products Delivered" },
               ].map((stat) => (
                 <div key={stat.label} className="text-center">
