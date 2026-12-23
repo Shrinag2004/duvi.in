@@ -106,32 +106,39 @@ export function Navbar() {
           <div className="h-16 flex items-center justify-between">
 
             {/* Logo */}
-            <Link href="/" aria-label="SDV Group home" className="flex items-center gap-2">
-              {/* alt="" — decorative; the wordmark beside it names the brand
-                  and the link already has an aria-label. */}
-              <Image
-                src="/logo.png"
-                alt=""
-                width={36}
-                height={36}
-                priority
-                className="h-9 w-9 shrink-0"
-              />
+            <Link href="/" aria-label="SDV Group home" className="flex items-center gap-3">
+              {/* The two marks sit together as a pair, with the wordmark after
+                  them. alt="" on both — they are decorative here, because the
+                  wordmark names the brand and the link carries an aria-label.
+                  DUVI is hidden below sm so the bar does not crowd on a phone. */}
+              <span className="flex items-center gap-2 shrink-0">
+                <Image
+                  src="/logo.png"
+                  alt=""
+                  width={36}
+                  height={36}
+                  priority
+                  className="h-9 w-9 shrink-0"
+                />
+                <Image
+                  src="/duvi-logo.png"
+                  alt=""
+                  width={34}
+                  height={34}
+                  className="hidden sm:block h-9 w-auto shrink-0"
+                />
+              </span>
+
+              {/* Hidden below sm along with the DUVI mark, so a narrow phone
+                  does not show a rule with a single mark beside it. */}
+              <span className="hidden sm:block h-6 w-px bg-border shrink-0" aria-hidden="true" />
+
               <span className="font-heading font-bold text-primary text-xl leading-none">
                 SDV<span className="text-accent">.</span>
+                <span className="font-sans font-normal text-text-muted text-sm ml-1.5 hidden sm:inline">
+                  Group
+                </span>
               </span>
-              <span className="font-sans text-text-muted text-sm hidden sm:block">Group</span>
-
-              {/* DUVI, the retail brand, sits beside the group mark. Both are
-                  hidden below sm so the bar does not crowd on a narrow phone. */}
-              <span className="hidden sm:block h-6 w-px bg-border shrink-0" aria-hidden="true" />
-              <Image
-                src="/duvi-logo.png"
-                alt="DUVI"
-                width={34}
-                height={34}
-                className="hidden sm:block h-9 w-auto shrink-0"
-              />
             </Link>
 
             {/* Desktop Nav */}
@@ -327,19 +334,29 @@ export function Navbar() {
           >
             {/* Drawer header */}
             <div className="flex items-center justify-between px-5 py-4 border-b border-border">
-              <span className="flex items-center gap-2">
+              <span className="flex items-center gap-2.5">
+                {/* Same lockup as the bar: both marks, then the wordmark. */}
+                <span className="flex items-center gap-1.5 shrink-0">
+                  <Image
+                    src="/logo.png"
+                    alt=""
+                    width={28}
+                    height={28}
+                    className="h-7 w-7 shrink-0"
+                  />
+                  <Image
+                    src="/duvi-logo.png"
+                    alt=""
+                    width={28}
+                    height={28}
+                    className="h-7 w-auto shrink-0"
+                  />
+                </span>
+                <span className="h-5 w-px bg-border shrink-0" aria-hidden="true" />
                 <span className="font-heading font-bold text-primary text-lg">
                   SDV<span className="text-accent">.</span>
                   <span className="font-sans font-normal text-text-muted text-sm ml-1">Group</span>
                 </span>
-                <span className="h-5 w-px bg-border shrink-0" aria-hidden="true" />
-                <Image
-                  src="/duvi-logo.png"
-                  alt="DUVI"
-                  width={30}
-                  height={30}
-                  className="h-7 w-auto shrink-0"
-                />
               </span>
               <button
                 aria-label="Close menu"

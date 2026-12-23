@@ -210,33 +210,37 @@ export function Footer() {
 
           {/* Col 1 — Brand */}
           <div>
-            <Link href="/" aria-label="SDV Group home" className="flex items-center gap-2.5">
-              {/* alt="" — the wordmark beside it already names the brand, and
-                  the link carries its own aria-label. */}
-              <Image
-                src="/logo.png"
-                alt=""
-                width={40}
-                height={40}
-                className="h-10 w-10 shrink-0"
-              />
-              <span>
+            <Link href="/" aria-label="SDV Group home" className="flex items-center gap-3">
+              {/* The two marks sit together as a pair, wordmark after them.
+                  alt="" on both — the wordmark names the brand and the link
+                  carries its own aria-label. DUVI uses the light variant,
+                  because the stock mark is black and would all but disappear
+                  against the dark footer. */}
+              <span className="flex items-center gap-2 shrink-0">
+                <Image
+                  src="/logo.png"
+                  alt=""
+                  width={40}
+                  height={40}
+                  className="h-10 w-10 shrink-0"
+                />
+                <Image
+                  src="/duvi-logo-light.png"
+                  alt=""
+                  width={38}
+                  height={38}
+                  className="h-10 w-auto shrink-0"
+                />
+              </span>
+
+              <span className="h-7 w-px bg-white/25 shrink-0" aria-hidden="true" />
+
+              <span className="leading-none">
                 <span className="font-heading font-bold text-2xl text-white leading-none">
                   SDV<span className="text-accent">.</span>
                 </span>
-                <span className="font-sans text-white/60 text-sm ml-1">Group</span>
+                <span className="font-sans text-white/60 text-sm ml-1.5">Group</span>
               </span>
-
-              {/* The light variant, because the stock DUVI mark is black and
-                  would all but disappear against the navy footer. */}
-              <span className="h-7 w-px bg-white/25 shrink-0" aria-hidden="true" />
-              <Image
-                src="/duvi-logo-light.png"
-                alt="DUVI"
-                width={38}
-                height={38}
-                className="h-9 w-auto shrink-0"
-              />
             </Link>
             <p className="mt-4 text-white/70 text-sm leading-relaxed">
               India&apos;s trusted partner for premium corporate gifting, new joiner kits, luxury CXO gifts, and event merchandise. Serving 100+ brands.
