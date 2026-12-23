@@ -43,7 +43,7 @@ export function VerticalSplitHero() {
               key={tile.id}
               href={tile.href}
               aria-label={`Explore ${tile.title}`}
-              className="group relative overflow-hidden bg-brand-from flex items-center justify-center min-h-[440px] md:min-h-[600px]"
+              className="group relative overflow-hidden bg-brand-to flex items-center justify-center min-h-[440px] md:min-h-[600px]"
             >
               {/* Dotted halftone overlay */}
               <div
@@ -55,8 +55,17 @@ export function VerticalSplitHero() {
               <div
                 className={[
                   "absolute inset-0 transition-opacity duration-500",
+                  "bg-gradient-to-b from-brand-to via-brand-to via-15% to-brand-from",
+                ].join(" ")}
+                aria-hidden="true"
+              />
+
+              {/* A mirrored diagonal so the two tiles are not identical. */}
+              <div
+                className={[
+                  "absolute inset-0 opacity-45 transition-opacity duration-500",
                   tile.gradientDir,
-                  "from-transparent via-brand-to/50 to-brand-to",
+                  "from-brand-to via-transparent to-transparent",
                 ].join(" ")}
                 aria-hidden="true"
               />
@@ -92,7 +101,7 @@ export function VerticalSplitHero() {
                   />
                 </div>
 
-                <p className="text-white/85 text-xs font-semibold uppercase tracking-widest mb-3">
+                <p className="inline-block bg-primary/85 px-3.5 py-1.5 rounded-full text-white text-xs font-semibold uppercase tracking-widest mb-4">
                   {tile.eyebrow}
                 </p>
 
@@ -100,7 +109,7 @@ export function VerticalSplitHero() {
                   {tile.title}
                 </h2>
 
-                <p className="text-white/80 text-base leading-relaxed max-w-sm mb-8">
+                <p className="text-white text-base leading-relaxed max-w-sm mb-8 [text-shadow:0_1px_3px_rgba(34,18,6,0.55)]">
                   {tile.subtitle}
                 </p>
 

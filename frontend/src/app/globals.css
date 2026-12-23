@@ -10,24 +10,30 @@
 
 @layer base {
   :root {
+    /* Held as "R G B" channels, not hex, so Tailwind's alpha modifier
+       works: bg-primary/10 compiles to rgb(var(--sdv-primary) / 0.1).
+       With a hex in the variable that modifier produces invalid CSS and
+       the element renders fully transparent. */
     /* ── SDV Group Brand Tokens ─────────────────────────────────── */
-    --sdv-primary: #221206;
-    --sdv-primary-foreground: #FFFFFF;
-    --sdv-accent: #FAAC40;
+    --sdv-primary: 34 18 6;
+    --sdv-primary-foreground: 255 255 255;
+    --sdv-accent: 250 172 64;
     /* Primary on amber = 9.5:1 (WCAG AA). White would only reach 1.9:1.
        Kept in step with --sdv-primary: it is the same ink, on amber. */
-    --sdv-accent-foreground: #221206;
-    /* The SDV mark's own red-to-orange run. It stops at #CE4B1D rather
-       than the mark's brightest tip (#E86B1B), because white text drops to
-       3.2:1 there — fine for a heading, not for body copy. At #CE4B1D it
-       still clears 4.5:1 across the whole sweep. */
-    --sdv-brand-from: #A81A21;
-    --sdv-brand-to: #CE4B1D;
-    --sdv-background: #FFFFFF;
-    --sdv-surface: #F6F3EE;
-    --sdv-text-primary: #111827;
-    --sdv-text-muted: #64748B;
-    --sdv-border: #E2DDD6;
+    --sdv-accent-foreground: 34 18 6;
+    /* The SDV mark's red-to-orange run. The mark is red-dominant by area,
+       but its strokes are thin, so it reads far lighter than a solid field
+       of the same ink -- the band is pitched to match how the logo LOOKS,
+       orange with red only at the edges, rather than its literal average.
+       The band runs brand-to at the top down to brand-from at the foot, so
+       the smaller copy lands on the deeper end. */
+    --sdv-brand-from: 184 50 30;
+    --sdv-brand-to: 236 122 28;
+    --sdv-background: 255 255 255;
+    --sdv-surface: 246 243 238;
+    --sdv-text-primary: 17 24 39;
+    --sdv-text-muted: 100 116 139;
+    --sdv-border: 226 221 214;
 
     /* ── shadcn/ui CSS Variable Tokens ────────────────────────────── */
     --background: 0 0% 100%;
@@ -61,7 +67,7 @@
 
   body {
     @apply bg-background font-sans antialiased;
-    color: var(--sdv-text-primary);
+    color: rgb(var(--sdv-text-primary));
   }
 }
 
