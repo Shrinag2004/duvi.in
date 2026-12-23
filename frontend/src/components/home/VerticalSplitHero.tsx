@@ -104,7 +104,7 @@ export function VerticalSplitHero() {
                   {tile.subtitle}
                 </p>
 
-                <span className="inline-flex items-center gap-2 px-7 py-3.5 bg-background text-primary font-semibold rounded-xl text-sm shadow-lg group-hover:bg-background/90 group-hover:shadow-xl transition-all duration-300">
+                <span className="inline-flex items-center gap-2 px-7 py-3.5 bg-primary text-primary-foreground font-semibold rounded-xl text-sm shadow-xl ring-1 ring-white/25 group-hover:bg-primary/90 group-hover:ring-white/40 group-hover:shadow-2xl transition-all duration-300">
                   Explore Range
                   <ArrowRight
                     size={16}
