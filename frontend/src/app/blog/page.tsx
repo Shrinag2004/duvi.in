@@ -23,7 +23,7 @@ export const metadata: Metadata = {
 
 const categoryColors: Record<string, string> = {
   Insights: "bg-primary/10 text-primary",
-  "How-To": "bg-accent/10 text-accent",
+  "How-To": "bg-brand-from/10 text-brand-from",
   Trends: "bg-surface text-text-muted",
   Strategy: "bg-primary/10 text-primary",
   Sustainability: "bg-accent/10 text-accent",

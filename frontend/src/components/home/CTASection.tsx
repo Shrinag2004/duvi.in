@@ -20,7 +20,7 @@ export function CTASection() {
         <div className="flex flex-wrap justify-center gap-4">
           <Link
             href="/contact-us"
-            className="px-8 py-4 bg-background text-accent-foreground font-bold rounded-xl hover:bg-background/90 transition-colors text-sm shadow-md"
+            className="px-8 py-4 bg-primary text-primary-foreground font-bold rounded-xl hover:bg-primary/90 transition-colors text-sm shadow-md"
             aria-label="Request a quote"
           >
             Request a Quote

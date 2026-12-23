@@ -51,7 +51,7 @@ export function ProductCategories() {
                 <Link
                   href="/products"
                   aria-label={`View ${product.title}`}
-                  className="inline-flex items-center gap-1 text-accent text-xs font-semibold group-hover:gap-1.5 transition-all"
+                  className="inline-flex items-center gap-1 text-brand-from text-xs font-semibold group-hover:gap-1.5 transition-all"
                 >
                   View More <ArrowRight size={12} />
                 </Link>

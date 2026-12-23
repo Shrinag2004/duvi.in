@@ -43,7 +43,7 @@ export function VerticalSplitHero() {
               key={tile.id}
               href={tile.href}
               aria-label={`Explore ${tile.title}`}
-              className="group relative overflow-hidden bg-primary flex items-center justify-center min-h-[440px] md:min-h-[600px]"
+              className="group relative overflow-hidden bg-brand-from flex items-center justify-center min-h-[440px] md:min-h-[600px]"
             >
               {/* Dotted halftone overlay */}
               <div
@@ -56,14 +56,14 @@ export function VerticalSplitHero() {
                 className={[
                   "absolute inset-0 transition-opacity duration-500",
                   tile.gradientDir,
-                  "from-primary/95 via-primary/75 to-primary/50",
+                  "from-transparent via-brand-to/50 to-brand-to",
                 ].join(" ")}
                 aria-hidden="true"
               />
 
               {/* Accent bottom line */}
               <div
-                className="absolute bottom-0 left-0 right-0 h-1 bg-accent opacity-75 group-hover:opacity-100 transition-opacity duration-300"
+                className="absolute bottom-0 left-0 right-0 h-1 bg-white/50 group-hover:bg-white/80 transition-colors duration-300"
                 aria-hidden="true"
               />
 
@@ -83,7 +83,7 @@ export function VerticalSplitHero() {
                 className="relative z-10 flex flex-col items-center text-center px-8 py-16"
               >
                 {/* Icon badge */}
-                <div className="mb-6 p-4 rounded-2xl bg-white/10 border border-white/20 group-hover:bg-accent/20 group-hover:border-accent/30 transition-all duration-300">
+                <div className="mb-6 p-4 rounded-2xl bg-white/10 border border-white/25 group-hover:bg-white/20 group-hover:border-white/45 transition-all duration-300">
                   <Icon
                     size={40}
                     className="text-white"
@@ -92,7 +92,7 @@ export function VerticalSplitHero() {
                   />
                 </div>
 
-                <p className="text-accent text-xs font-semibold uppercase tracking-widest mb-3">
+                <p className="text-white/85 text-xs font-semibold uppercase tracking-widest mb-3">
                   {tile.eyebrow}
                 </p>
 
@@ -100,11 +100,11 @@ export function VerticalSplitHero() {
                   {tile.title}
                 </h2>
 
-                <p className="text-white/65 text-base leading-relaxed max-w-sm mb-8">
+                <p className="text-white/80 text-base leading-relaxed max-w-sm mb-8">
                   {tile.subtitle}
                 </p>
 
-                <span className="inline-flex items-center gap-2 px-7 py-3.5 bg-accent text-accent-foreground font-semibold rounded-xl text-sm shadow-lg group-hover:bg-accent/90 group-hover:shadow-xl transition-all duration-300">
+                <span className="inline-flex items-center gap-2 px-7 py-3.5 bg-background text-primary font-semibold rounded-xl text-sm shadow-lg group-hover:bg-background/90 group-hover:shadow-xl transition-all duration-300">
                   Explore Range
                   <ArrowRight
                     size={16}

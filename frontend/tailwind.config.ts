@@ -21,6 +21,10 @@ const config: Config = {
         },
         background: "var(--sdv-background)",
         surface: "var(--sdv-surface)",
+        // The logo's gradient, for the hero band and anything else that
+        // should carry the mark's colour rather than the flat brand dark.
+        "brand-from": "var(--sdv-brand-from)",
+        "brand-to": "var(--sdv-brand-to)",
         "text-primary": "var(--sdv-text-primary)",
         "text-muted": "var(--sdv-text-muted)",
         border: "var(--sdv-border)",

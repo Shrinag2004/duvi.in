@@ -17,6 +17,12 @@
     /* Primary on amber = 9.5:1 (WCAG AA). White would only reach 1.9:1.
        Kept in step with --sdv-primary: it is the same ink, on amber. */
     --sdv-accent-foreground: #221206;
+    /* The SDV mark's own red-to-orange run. It stops at #CE4B1D rather
+       than the mark's brightest tip (#E86B1B), because white text drops to
+       3.2:1 there — fine for a heading, not for body copy. At #CE4B1D it
+       still clears 4.5:1 across the whole sweep. */
+    --sdv-brand-from: #A81A21;
+    --sdv-brand-to: #CE4B1D;
     --sdv-background: #FFFFFF;
     --sdv-surface: #F6F3EE;
     --sdv-text-primary: #111827;

@@ -145,7 +145,7 @@ export default function ContactPage() {
               {/* Managing Director + Business hours */}
               <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div className="flex items-start gap-4">
-                  <span className="p-3 rounded-xl bg-accent/10 text-accent shrink-0 mt-0.5">
+                  <span className="p-3 rounded-xl bg-brand-from/10 text-brand-from shrink-0 mt-0.5">
                     <User size={18} aria-hidden="true" />
                   </span>
                   <div>
@@ -167,7 +167,7 @@ export default function ContactPage() {
                 </div>
 
                 <div className="flex items-start gap-4">
-                  <span className="p-3 rounded-xl bg-accent/10 text-accent shrink-0 mt-0.5">
+                  <span className="p-3 rounded-xl bg-brand-from/10 text-brand-from shrink-0 mt-0.5">
                     <Clock size={18} aria-hidden="true" />
                   </span>
                   <div>

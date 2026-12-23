@@ -98,8 +98,8 @@ export function Navbar() {
     <>
       <nav
         className={cn(
-          "sticky top-0 z-50 bg-background transition-shadow duration-300",
-          scrolled ? "shadow-md" : "border-b border-border"
+          "sticky top-0 z-50 bg-primary transition-shadow duration-300",
+          scrolled ? "shadow-lg" : "border-b border-white/10"
         )}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -121,7 +121,7 @@ export function Navbar() {
                   className="h-9 w-9 shrink-0"
                 />
                 <Image
-                  src="/duvi-logo.png"
+                  src="/duvi-logo-light.png"
                   alt=""
                   width={34}
                   height={34}
@@ -131,11 +131,11 @@ export function Navbar() {
 
               {/* Hidden below sm along with the DUVI mark, so a narrow phone
                   does not show a rule with a single mark beside it. */}
-              <span className="hidden sm:block h-6 w-px bg-border shrink-0" aria-hidden="true" />
+              <span className="hidden sm:block h-6 w-px bg-white/25 shrink-0" aria-hidden="true" />
 
-              <span className="font-heading font-bold text-primary text-xl leading-none">
+              <span className="font-heading font-bold text-white text-xl leading-none">
                 SDV<span className="text-accent">.</span>
-                <span className="font-sans font-normal text-text-muted text-sm ml-1.5 hidden sm:inline">
+                <span className="font-sans font-normal text-white/60 text-sm ml-1.5 hidden sm:inline">
                   Group
                 </span>
               </span>
@@ -147,7 +147,7 @@ export function Navbar() {
                 href="/"
                 className={cn(
                   "px-3 py-2 rounded-lg text-sm font-medium transition-colors",
-                  pathname === "/" ? "text-primary bg-surface" : "text-text-primary hover:text-primary hover:bg-surface"
+                  pathname === "/" ? "text-white bg-white/15" : "text-white/75 hover:text-white hover:bg-white/10"
                 )}
               >
                 Home
@@ -163,8 +163,8 @@ export function Navbar() {
                   className={cn(
                     "flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium transition-colors",
                     pathname.startsWith("/solutions")
-                      ? "text-primary bg-surface"
-                      : "text-text-primary hover:text-primary hover:bg-surface"
+                      ? "text-white bg-white/15"
+                      : "text-white/75 hover:text-white hover:bg-white/10"
                   )}
                 >
                   Solutions
@@ -222,8 +222,8 @@ export function Navbar() {
                   className={cn(
                     "flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium transition-colors",
                     pathname.startsWith("/corporate-gifting") || pathname.startsWith("/uniforms")
-                      ? "text-primary bg-surface"
-                      : "text-text-primary hover:text-primary hover:bg-surface"
+                      ? "text-white bg-white/15"
+                      : "text-white/75 hover:text-white hover:bg-white/10"
                   )}
                 >
                   Brands
@@ -278,8 +278,8 @@ export function Navbar() {
                   className={cn(
                     "px-3 py-2 rounded-lg text-sm font-medium transition-colors",
                     pathname === link.href
-                      ? "text-primary bg-surface"
-                      : "text-text-primary hover:text-primary hover:bg-surface"
+                      ? "text-white bg-white/15"
+                      : "text-white/75 hover:text-white hover:bg-white/10"
                   )}
                 >
                   {link.label}
@@ -289,7 +289,7 @@ export function Navbar() {
               <Link
                 href="/contact-us"
                 aria-label="Get a quote from SDV Group"
-                className="ml-2 px-5 py-2 bg-accent text-accent-foreground text-sm font-semibold rounded-lg hover:bg-accent/90 transition-colors"
+                className="ml-2 px-5 py-2 bg-accent text-accent-foreground text-sm font-semibold rounded-lg hover:bg-accent/90 transition-colors shadow-sm"
               >
                 Book a Call
               </Link>
@@ -299,7 +299,7 @@ export function Navbar() {
             <button
               aria-label={mobileOpen ? "Close menu" : "Open menu"}
               onClick={() => setMobileOpen((v) => !v)}
-              className="lg:hidden p-2 rounded-lg text-text-primary hover:bg-surface transition-colors"
+              className="lg:hidden p-2 rounded-lg text-white hover:bg-white/10 transition-colors"
             >
               {mobileOpen ? <X size={22} aria-hidden="true" /> : <Menu size={22} aria-hidden="true" />}
             </button>

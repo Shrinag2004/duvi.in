@@ -32,7 +32,7 @@ export function WhyUs() {
                   transition={{ duration: 0.35, delay: i * 0.04 }}
                   className="flex items-start gap-3"
                 >
-                  <CheckCircle2 size={18} className="text-accent mt-0.5 shrink-0" />
+                  <CheckCircle2 size={18} className="text-brand-from mt-0.5 shrink-0" />
                   <span className="text-text-primary text-sm leading-relaxed">{reason}</span>
                 </motion.div>
               ))}
